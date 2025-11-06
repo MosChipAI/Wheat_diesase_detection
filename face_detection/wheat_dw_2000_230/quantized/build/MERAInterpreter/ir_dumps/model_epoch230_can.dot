@@ -1,0 +1,337 @@
+digraph g {
+subgraph cluster_graph{
+label = "graph";
+color = red;
+graphFloatVecConstant_70000 [shape=cylinder, fillcolor=antiquewhite, fontsize="12pt", style=filled, label="FloatVecConstant_70000\nFloat32(1)"];
+graphFloatVecConstant_70001 [shape=cylinder, fillcolor=antiquewhite, fontsize="12pt", style=filled, label="FloatVecConstant_70001\nFloat32(8)"];
+graphFloatVecConstant_70002 [shape=cylinder, fillcolor=antiquewhite, fontsize="12pt", style=filled, label="FloatVecConstant_70002\nFloat32(8)"];
+graphFloatVecConstant_70003 [shape=cylinder, fillcolor=antiquewhite, fontsize="12pt", style=filled, label="FloatVecConstant_70003\nFloat32(16)"];
+graphFloatVecConstant_70004 [shape=cylinder, fillcolor=antiquewhite, fontsize="12pt", style=filled, label="FloatVecConstant_70004\nFloat32(16)"];
+graphFloatVecConstant_70005 [shape=cylinder, fillcolor=antiquewhite, fontsize="12pt", style=filled, label="FloatVecConstant_70005\nFloat32(24)"];
+graphFloatVecConstant_70006 [shape=cylinder, fillcolor=antiquewhite, fontsize="12pt", style=filled, label="FloatVecConstant_70006\nFloat32(24)"];
+graphFloatVecConstant_70007 [shape=cylinder, fillcolor=antiquewhite, fontsize="12pt", style=filled, label="FloatVecConstant_70007\nFloat32(32)"];
+graphFloatVecConstant_70008 [shape=cylinder, fillcolor=antiquewhite, fontsize="12pt", style=filled, label="FloatVecConstant_70008\nFloat32(32)"];
+graphFloatVecConstant_70009 [shape=cylinder, fillcolor=antiquewhite, fontsize="12pt", style=filled, label="FloatVecConstant_70009\nFloat32(48)"];
+graphFloatVecConstant_70010 [shape=cylinder, fillcolor=antiquewhite, fontsize="12pt", style=filled, label="FloatVecConstant_70010\nFloat32(48)"];
+graphFloatVecConstant_70011 [shape=cylinder, fillcolor=antiquewhite, fontsize="12pt", style=filled, label="FloatVecConstant_70011\nFloat32(64)"];
+graphFloatVecConstant_70012 [shape=cylinder, fillcolor=antiquewhite, fontsize="12pt", style=filled, label="FloatVecConstant_70012\nFloat32(64)"];
+graphFloatVecConstant_70013 [shape=cylinder, fillcolor=antiquewhite, fontsize="12pt", style=filled, label="FloatVecConstant_70013\nFloat32(64)"];
+graphFloatVecConstant_70014 [shape=cylinder, fillcolor=antiquewhite, fontsize="12pt", style=filled, label="FloatVecConstant_70014\nFloat32(64)"];
+graphFloatVecConstant_70015 [shape=cylinder, fillcolor=antiquewhite, fontsize="12pt", style=filled, label="FloatVecConstant_70015\nFloat32(96)"];
+graphFloatVecConstant_70016 [shape=cylinder, fillcolor=antiquewhite, fontsize="12pt", style=filled, label="FloatVecConstant_70016\nFloat32(96)"];
+graphFloatVecConstant_70017 [shape=cylinder, fillcolor=antiquewhite, fontsize="12pt", style=filled, label="FloatVecConstant_70017\nFloat32(128)"];
+graphFloatVecConstant_70018 [shape=cylinder, fillcolor=antiquewhite, fontsize="12pt", style=filled, label="FloatVecConstant_70018\nFloat32(1x3x3x1)"];
+graphFloatVecConstant_70018_transposed_70106 [shape=cylinder, fillcolor=antiquewhite, fontsize="12pt", style=filled, label="FloatVecConstant_70018_transposed_70106\nFloat32(1x3x3x1)"];
+graphFloatVecConstant_70019 [shape=cylinder, fillcolor=antiquewhite, fontsize="12pt", style=filled, label="FloatVecConstant_70019\nFloat32(1x3x3x8)"];
+graphFloatVecConstant_70019_transposed_70086 [shape=cylinder, fillcolor=antiquewhite, fontsize="12pt", style=filled, label="FloatVecConstant_70019_transposed_70086\nFloat32(1x3x3x8)"];
+graphFloatVecConstant_70020 [shape=cylinder, fillcolor=antiquewhite, fontsize="12pt", style=filled, label="FloatVecConstant_70020\nFloat32(1x3x3x16)"];
+graphFloatVecConstant_70020_transposed_70091 [shape=cylinder, fillcolor=antiquewhite, fontsize="12pt", style=filled, label="FloatVecConstant_70020_transposed_70091\nFloat32(1x3x3x16)"];
+graphFloatVecConstant_70021 [shape=cylinder, fillcolor=antiquewhite, fontsize="12pt", style=filled, label="FloatVecConstant_70021\nFloat32(1x3x3x24)"];
+graphFloatVecConstant_70021_transposed_70096 [shape=cylinder, fillcolor=antiquewhite, fontsize="12pt", style=filled, label="FloatVecConstant_70021_transposed_70096\nFloat32(1x3x3x24)"];
+graphFloatVecConstant_70022 [shape=cylinder, fillcolor=antiquewhite, fontsize="12pt", style=filled, label="FloatVecConstant_70022\nFloat32(1x3x3x32)"];
+graphFloatVecConstant_70022_transposed_70101 [shape=cylinder, fillcolor=antiquewhite, fontsize="12pt", style=filled, label="FloatVecConstant_70022_transposed_70101\nFloat32(1x3x3x32)"];
+graphFloatVecConstant_70023 [shape=cylinder, fillcolor=antiquewhite, fontsize="12pt", style=filled, label="FloatVecConstant_70023\nFloat32(1x3x3x48)"];
+graphFloatVecConstant_70023_transposed_70064 [shape=cylinder, fillcolor=antiquewhite, fontsize="12pt", style=filled, label="FloatVecConstant_70023_transposed_70064\nFloat32(1x3x3x48)"];
+graphFloatVecConstant_70024 [shape=cylinder, fillcolor=antiquewhite, fontsize="12pt", style=filled, label="FloatVecConstant_70024\nFloat32(1x3x3x64)"];
+graphFloatVecConstant_70024_transposed_70069 [shape=cylinder, fillcolor=antiquewhite, fontsize="12pt", style=filled, label="FloatVecConstant_70024_transposed_70069\nFloat32(1x3x3x64)"];
+graphFloatVecConstant_70025 [shape=cylinder, fillcolor=antiquewhite, fontsize="12pt", style=filled, label="FloatVecConstant_70025\nFloat32(1x3x3x64)"];
+graphFloatVecConstant_70025_transposed_70074 [shape=cylinder, fillcolor=antiquewhite, fontsize="12pt", style=filled, label="FloatVecConstant_70025_transposed_70074\nFloat32(1x3x3x64)"];
+graphFloatVecConstant_70026 [shape=cylinder, fillcolor=antiquewhite, fontsize="12pt", style=filled, label="FloatVecConstant_70026\nFloat32(1x3x3x96)"];
+graphFloatVecConstant_70026_transposed_70079 [shape=cylinder, fillcolor=antiquewhite, fontsize="12pt", style=filled, label="FloatVecConstant_70026_transposed_70079\nFloat32(1x3x3x96)"];
+graphFloatVecConstant_70027 [shape=cylinder, fillcolor=antiquewhite, fontsize="12pt", style=filled, label="FloatVecConstant_70027\nFloat32(30)"];
+graphFloatVecConstant_70028 [shape=cylinder, fillcolor=antiquewhite, fontsize="12pt", style=filled, label="FloatVecConstant_70028\nFloat32(30)"];
+graphFloatVecConstant_70029 [shape=cylinder, fillcolor=antiquewhite, fontsize="12pt", style=filled, label="FloatVecConstant_70029\nFloat32(8x1x1x1)"];
+graphFloatVecConstant_70030 [shape=cylinder, fillcolor=antiquewhite, fontsize="12pt", style=filled, label="FloatVecConstant_70030\nFloat32(16x1x1x8)"];
+graphFloatVecConstant_70031 [shape=cylinder, fillcolor=antiquewhite, fontsize="12pt", style=filled, label="FloatVecConstant_70031\nFloat32(24x1x1x16)"];
+graphFloatVecConstant_70032 [shape=cylinder, fillcolor=antiquewhite, fontsize="12pt", style=filled, label="FloatVecConstant_70032\nFloat32(32x1x1x24)"];
+graphFloatVecConstant_70033 [shape=cylinder, fillcolor=antiquewhite, fontsize="12pt", style=filled, label="FloatVecConstant_70033\nFloat32(48x1x1x32)"];
+graphFloatVecConstant_70034 [shape=cylinder, fillcolor=antiquewhite, fontsize="12pt", style=filled, label="FloatVecConstant_70034\nFloat32(64x1x1x48)"];
+graphFloatVecConstant_70035 [shape=cylinder, fillcolor=antiquewhite, fontsize="12pt", style=filled, label="FloatVecConstant_70035\nFloat32(64x1x1x64)"];
+graphFloatVecConstant_70036 [shape=cylinder, fillcolor=antiquewhite, fontsize="12pt", style=filled, label="FloatVecConstant_70036\nFloat32(96x1x1x64)"];
+graphFloatVecConstant_70037 [shape=cylinder, fillcolor=antiquewhite, fontsize="12pt", style=filled, label="FloatVecConstant_70037\nFloat32(128x1x1x96)"];
+graphFloatVecConstant_70038 [shape=cylinder, fillcolor=antiquewhite, fontsize="12pt", style=filled, label="FloatVecConstant_70038\nFloat32(30x1x1x96)"];
+graphFloatVecConstant_70039 [shape=cylinder, fillcolor=antiquewhite, fontsize="12pt", style=filled, label="FloatVecConstant_70039\nFloat32(30x1x1x128)"];
+graphGraphOutputs [shape=none, label=<<TABLE BGCOLOR="coral" BORDER="2">
+<TR><TD PORT="StatefulPartitionedCall_0_70059" BGCOLOR="white">StatefulPartitionedCall_0_70059 f32(1x12x12x30)[NHWC]</TD><TD PORT="StatefulPartitionedCall_1_70060" BGCOLOR="white">StatefulPartitionedCall_1_70060 f32(1x6x6x30)[NHWC]</TD></TR>
+</TABLE>>];
+graphStatefulPartitionedCall_0_70059 [shape=none, label=<<TABLE BGCOLOR="gray90">
+<TR><TD PORT="x" BGCOLOR="white">x f32(1x12x12x96)[NHWC]</TD><TD PORT="w" BGCOLOR="white">w f32(30x1x1x96)[OHWI]</TD><TD PORT="b" BGCOLOR="white">b f32(30)[C]</TD></TR>
+<TR><TD COLSPAN="3" BORDER="0">CanConv, StatefulPartitionedCall_0_70059</TD></TR>
+<TR><TD COLSPAN="3" BGCOLOR="white" PORT="out"> Output f32(1x12x12x30)[NHWC]</TD></TR>
+</TABLE>>];
+graphStatefulPartitionedCall_1_70060 [shape=none, label=<<TABLE BGCOLOR="gray90">
+<TR><TD PORT="x" BGCOLOR="white">x f32(1x6x6x128)[NHWC]</TD><TD PORT="w" BGCOLOR="white">w f32(30x1x1x128)[OHWI]</TD><TD PORT="b" BGCOLOR="white">b f32(30)[C]</TD></TR>
+<TR><TD COLSPAN="3" BORDER="0">CanConv, StatefulPartitionedCall_1_70060</TD></TR>
+<TR><TD COLSPAN="3" BGCOLOR="white" PORT="out"> Output f32(1x6x6x30)[NHWC]</TD></TR>
+</TABLE>>];
+graphserving_default_input1_0 [shape=none, label=<<TABLE BGCOLOR="coral" BORDER="2">
+<TR><TD BORDER="0">serving_default_input1_0</TD></TR>
+<TR><TD PORT="out" BGCOLOR="white" BORDER="1">Output f32(1x192x192x1)[NHWC]</TD></TR>
+</TABLE>>];
+graphyolo_mera_wheat_192x192_tiny_max_pooling2d_MaxPool_70056 [shape=none, label=<<TABLE BGCOLOR="gray90">
+<TR><TD PORT="x" BGCOLOR="white">x f32(1x12x12x96)[NHWC]</TD></TR>
+<TR><TD COLSPAN="1" BORDER="0">CanMaxPool, yolo_mera_wheat_192x192_tiny_max_pooling2d_MaxPool_70056</TD></TR>
+<TR><TD COLSPAN="1" BGCOLOR="white" PORT="out"> Output f32(1x6x6x96)[NHWC]</TD></TR>
+</TABLE>>];
+graphyolo_mera_wheat_192x192_tiny_re_lu_10_Relu_yolo_mera_wheat_192x192_tiny_batch_normalization_10_FusedBatchNormV3_yolo_mera_wheat_192x192_tiny_depthwise_conv2d_5_depthwise_70050 [shape=none, label=<<TABLE BGCOLOR="gray90">
+<TR><TD PORT="input" BGCOLOR="white">input f32(1x24x24x48)[NHWC]</TD></TR>
+<TR><TD COLSPAN="1" BORDER="0">CanReLU, yolo_mera_wheat_192x192_tiny_re_lu_10_Relu_yolo_mera_wheat_192x192_tiny_batch_normalization_10_FusedBatchNormV3_yolo_mera_wheat_192x192_tiny_depthwise_conv2d_5_depthwise_70050</TD></TR>
+<TR><TD COLSPAN="1" BGCOLOR="white" PORT="out"> Output f32(1x24x24x48)[NHWC]</TD></TR>
+</TABLE>>];
+graphyolo_mera_wheat_192x192_tiny_re_lu_10_Relu_yolo_mera_wheat_192x192_tiny_batch_normalization_10_FusedBatchNormV3_yolo_mera_wheat_192x192_tiny_depthwise_conv2d_5_depthwise_70050_70065 [shape=none, label=<<TABLE BGCOLOR="gray90">
+<TR><TD PORT="x" BGCOLOR="white">x f32(1x48x48x48)[NHWC]</TD><TD PORT="w" BGCOLOR="white">w f32(1x3x3x48)[OHWI]</TD><TD PORT="b" BGCOLOR="white">b f32(48)[C]</TD></TR>
+<TR><TD COLSPAN="3" BORDER="0">CanConv, yolo_mera_wheat_192x192_tiny_re_lu_10_Relu_yolo_mera_wheat_192x192_tiny_batch_normalization_10_FusedBatchNormV3_yolo_mera_wheat_192x192_tiny_depthwise_conv2d_5_depthwise_70050_70065</TD></TR>
+<TR><TD COLSPAN="3" BGCOLOR="white" PORT="out"> Output f32(1x24x24x48)[NHWC]</TD></TR>
+</TABLE>>];
+graphyolo_mera_wheat_192x192_tiny_re_lu_11_Relu_yolo_mera_wheat_192x192_tiny_batch_normalization_11_FusedBatchNormV3_yolo_mera_wheat_192x192_tiny_depthwise_conv2d_7_depthwise_yolo_mera_wheat_192x192_tiny_conv2d_5_Conv2D_70051 [shape=none, label=<<TABLE BGCOLOR="gray90">
+<TR><TD PORT="input" BGCOLOR="white">input f32(1x24x24x64)[NHWC]</TD></TR>
+<TR><TD COLSPAN="1" BORDER="0">CanReLU, yolo_mera_wheat_192x192_tiny_re_lu_11_Relu_yolo_mera_wheat_192x192_tiny_batch_normalization_11_FusedBatchNormV3_yolo_mera_wheat_192x192_tiny_depthwise_conv2d_7_depthwise_yolo_mera_wheat_192x192_tiny_conv2d_5_Conv2D_70051</TD></TR>
+<TR><TD COLSPAN="1" BGCOLOR="white" PORT="out"> Output f32(1x24x24x64)[NHWC]</TD></TR>
+</TABLE>>];
+graphyolo_mera_wheat_192x192_tiny_re_lu_11_Relu_yolo_mera_wheat_192x192_tiny_batch_normalization_11_FusedBatchNormV3_yolo_mera_wheat_192x192_tiny_depthwise_conv2d_7_depthwise_yolo_mera_wheat_192x192_tiny_conv2d_5_Conv2D_70051_70067 [shape=none, label=<<TABLE BGCOLOR="gray90">
+<TR><TD PORT="x" BGCOLOR="white">x f32(1x24x24x48)[NHWC]</TD><TD PORT="w" BGCOLOR="white">w f32(64x1x1x48)[OHWI]</TD><TD PORT="b" BGCOLOR="white">b f32(64)[C]</TD></TR>
+<TR><TD COLSPAN="3" BORDER="0">CanConv, yolo_mera_wheat_192x192_tiny_re_lu_11_Relu_yolo_mera_wheat_192x192_tiny_batch_normalization_11_FusedBatchNormV3_yolo_mera_wheat_192x192_tiny_depthwise_conv2d_7_depthwise_yolo_mera_wheat_192x192_tiny_conv2d_5_Conv2D_70051_70067</TD></TR>
+<TR><TD COLSPAN="3" BGCOLOR="white" PORT="out"> Output f32(1x24x24x64)[NHWC]</TD></TR>
+</TABLE>>];
+graphyolo_mera_wheat_192x192_tiny_re_lu_12_Relu_yolo_mera_wheat_192x192_tiny_batch_normalization_12_FusedBatchNormV3_yolo_mera_wheat_192x192_tiny_depthwise_conv2d_7_depthwise_yolo_mera_wheat_192x192_tiny_depthwise_conv2d_6_depthwise_70052 [shape=none, label=<<TABLE BGCOLOR="gray90">
+<TR><TD PORT="input" BGCOLOR="white">input f32(1x24x24x64)[NHWC]</TD></TR>
+<TR><TD COLSPAN="1" BORDER="0">CanReLU, yolo_mera_wheat_192x192_tiny_re_lu_12_Relu_yolo_mera_wheat_192x192_tiny_batch_normalization_12_FusedBatchNormV3_yolo_mera_wheat_192x192_tiny_depthwise_conv2d_7_depthwise_yolo_mera_wheat_192x192_tiny_depthwise_conv2d_6_depthwise_70052</TD></TR>
+<TR><TD COLSPAN="1" BGCOLOR="white" PORT="out"> Output f32(1x24x24x64)[NHWC]</TD></TR>
+</TABLE>>];
+graphyolo_mera_wheat_192x192_tiny_re_lu_12_Relu_yolo_mera_wheat_192x192_tiny_batch_normalization_12_FusedBatchNormV3_yolo_mera_wheat_192x192_tiny_depthwise_conv2d_7_depthwise_yolo_mera_wheat_192x192_tiny_depthwise_conv2d_6_depthwise_70052_70070 [shape=none, label=<<TABLE BGCOLOR="gray90">
+<TR><TD PORT="x" BGCOLOR="white">x f32(1x24x24x64)[NHWC]</TD><TD PORT="w" BGCOLOR="white">w f32(1x3x3x64)[OHWI]</TD><TD PORT="b" BGCOLOR="white">b f32(64)[C]</TD></TR>
+<TR><TD COLSPAN="3" BORDER="0">CanConv, yolo_mera_wheat_192x192_tiny_re_lu_12_Relu_yolo_mera_wheat_192x192_tiny_batch_normalization_12_FusedBatchNormV3_yolo_mera_wheat_192x192_tiny_depthwise_conv2d_7_depthwise_yolo_mera_wheat_192x192_tiny_depthwise_conv2d_6_depthwise_70052_70070</TD></TR>
+<TR><TD COLSPAN="3" BGCOLOR="white" PORT="out"> Output f32(1x24x24x64)[NHWC]</TD></TR>
+</TABLE>>];
+graphyolo_mera_wheat_192x192_tiny_re_lu_13_Relu_yolo_mera_wheat_192x192_tiny_batch_normalization_13_FusedBatchNormV3_yolo_mera_wheat_192x192_tiny_depthwise_conv2d_7_depthwise_yolo_mera_wheat_192x192_tiny_conv2d_6_Conv2D_70053 [shape=none, label=<<TABLE BGCOLOR="gray90">
+<TR><TD PORT="input" BGCOLOR="white">input f32(1x24x24x64)[NHWC]</TD></TR>
+<TR><TD COLSPAN="1" BORDER="0">CanReLU, yolo_mera_wheat_192x192_tiny_re_lu_13_Relu_yolo_mera_wheat_192x192_tiny_batch_normalization_13_FusedBatchNormV3_yolo_mera_wheat_192x192_tiny_depthwise_conv2d_7_depthwise_yolo_mera_wheat_192x192_tiny_conv2d_6_Conv2D_70053</TD></TR>
+<TR><TD COLSPAN="1" BGCOLOR="white" PORT="out"> Output f32(1x24x24x64)[NHWC]</TD></TR>
+</TABLE>>];
+graphyolo_mera_wheat_192x192_tiny_re_lu_13_Relu_yolo_mera_wheat_192x192_tiny_batch_normalization_13_FusedBatchNormV3_yolo_mera_wheat_192x192_tiny_depthwise_conv2d_7_depthwise_yolo_mera_wheat_192x192_tiny_conv2d_6_Conv2D_70053_70072 [shape=none, label=<<TABLE BGCOLOR="gray90">
+<TR><TD PORT="x" BGCOLOR="white">x f32(1x24x24x64)[NHWC]</TD><TD PORT="w" BGCOLOR="white">w f32(64x1x1x64)[OHWI]</TD><TD PORT="b" BGCOLOR="white">b f32(64)[C]</TD></TR>
+<TR><TD COLSPAN="3" BORDER="0">CanConv, yolo_mera_wheat_192x192_tiny_re_lu_13_Relu_yolo_mera_wheat_192x192_tiny_batch_normalization_13_FusedBatchNormV3_yolo_mera_wheat_192x192_tiny_depthwise_conv2d_7_depthwise_yolo_mera_wheat_192x192_tiny_conv2d_6_Conv2D_70053_70072</TD></TR>
+<TR><TD COLSPAN="3" BGCOLOR="white" PORT="out"> Output f32(1x24x24x64)[NHWC]</TD></TR>
+</TABLE>>];
+graphyolo_mera_wheat_192x192_tiny_re_lu_14_Relu_yolo_mera_wheat_192x192_tiny_batch_normalization_14_FusedBatchNormV3_yolo_mera_wheat_192x192_tiny_depthwise_conv2d_7_depthwise_70054 [shape=none, label=<<TABLE BGCOLOR="gray90">
+<TR><TD PORT="input" BGCOLOR="white">input f32(1x12x12x64)[NHWC]</TD></TR>
+<TR><TD COLSPAN="1" BORDER="0">CanReLU, yolo_mera_wheat_192x192_tiny_re_lu_14_Relu_yolo_mera_wheat_192x192_tiny_batch_normalization_14_FusedBatchNormV3_yolo_mera_wheat_192x192_tiny_depthwise_conv2d_7_depthwise_70054</TD></TR>
+<TR><TD COLSPAN="1" BGCOLOR="white" PORT="out"> Output f32(1x12x12x64)[NHWC]</TD></TR>
+</TABLE>>];
+graphyolo_mera_wheat_192x192_tiny_re_lu_14_Relu_yolo_mera_wheat_192x192_tiny_batch_normalization_14_FusedBatchNormV3_yolo_mera_wheat_192x192_tiny_depthwise_conv2d_7_depthwise_70054_70075 [shape=none, label=<<TABLE BGCOLOR="gray90">
+<TR><TD PORT="x" BGCOLOR="white">x f32(1x24x24x64)[NHWC]</TD><TD PORT="w" BGCOLOR="white">w f32(1x3x3x64)[OHWI]</TD><TD PORT="b" BGCOLOR="white">b f32(64)[C]</TD></TR>
+<TR><TD COLSPAN="3" BORDER="0">CanConv, yolo_mera_wheat_192x192_tiny_re_lu_14_Relu_yolo_mera_wheat_192x192_tiny_batch_normalization_14_FusedBatchNormV3_yolo_mera_wheat_192x192_tiny_depthwise_conv2d_7_depthwise_70054_70075</TD></TR>
+<TR><TD COLSPAN="3" BGCOLOR="white" PORT="out"> Output f32(1x12x12x64)[NHWC]</TD></TR>
+</TABLE>>];
+graphyolo_mera_wheat_192x192_tiny_re_lu_15_Relu_yolo_mera_wheat_192x192_tiny_batch_normalization_15_FusedBatchNormV3_yolo_mera_wheat_192x192_tiny_depthwise_conv2d_8_depthwise_yolo_mera_wheat_192x192_tiny_conv2d_7_Conv2D_70055 [shape=none, label=<<TABLE BGCOLOR="gray90">
+<TR><TD PORT="input" BGCOLOR="white">input f32(1x12x12x96)[NHWC]</TD></TR>
+<TR><TD COLSPAN="1" BORDER="0">CanReLU, yolo_mera_wheat_192x192_tiny_re_lu_15_Relu_yolo_mera_wheat_192x192_tiny_batch_normalization_15_FusedBatchNormV3_yolo_mera_wheat_192x192_tiny_depthwise_conv2d_8_depthwise_yolo_mera_wheat_192x192_tiny_conv2d_7_Conv2D_70055</TD></TR>
+<TR><TD COLSPAN="1" BGCOLOR="white" PORT="out"> Output f32(1x12x12x96)[NHWC]</TD></TR>
+</TABLE>>];
+graphyolo_mera_wheat_192x192_tiny_re_lu_15_Relu_yolo_mera_wheat_192x192_tiny_batch_normalization_15_FusedBatchNormV3_yolo_mera_wheat_192x192_tiny_depthwise_conv2d_8_depthwise_yolo_mera_wheat_192x192_tiny_conv2d_7_Conv2D_70055_70077 [shape=none, label=<<TABLE BGCOLOR="gray90">
+<TR><TD PORT="x" BGCOLOR="white">x f32(1x12x12x64)[NHWC]</TD><TD PORT="w" BGCOLOR="white">w f32(96x1x1x64)[OHWI]</TD><TD PORT="b" BGCOLOR="white">b f32(96)[C]</TD></TR>
+<TR><TD COLSPAN="3" BORDER="0">CanConv, yolo_mera_wheat_192x192_tiny_re_lu_15_Relu_yolo_mera_wheat_192x192_tiny_batch_normalization_15_FusedBatchNormV3_yolo_mera_wheat_192x192_tiny_depthwise_conv2d_8_depthwise_yolo_mera_wheat_192x192_tiny_conv2d_7_Conv2D_70055_70077</TD></TR>
+<TR><TD COLSPAN="3" BGCOLOR="white" PORT="out"> Output f32(1x12x12x96)[NHWC]</TD></TR>
+</TABLE>>];
+graphyolo_mera_wheat_192x192_tiny_re_lu_16_Relu_yolo_mera_wheat_192x192_tiny_batch_normalization_16_FusedBatchNormV3_yolo_mera_wheat_192x192_tiny_depthwise_conv2d_8_depthwise_70057 [shape=none, label=<<TABLE BGCOLOR="gray90">
+<TR><TD PORT="input" BGCOLOR="white">input f32(1x6x6x96)[NHWC]</TD></TR>
+<TR><TD COLSPAN="1" BORDER="0">CanReLU, yolo_mera_wheat_192x192_tiny_re_lu_16_Relu_yolo_mera_wheat_192x192_tiny_batch_normalization_16_FusedBatchNormV3_yolo_mera_wheat_192x192_tiny_depthwise_conv2d_8_depthwise_70057</TD></TR>
+<TR><TD COLSPAN="1" BGCOLOR="white" PORT="out"> Output f32(1x6x6x96)[NHWC]</TD></TR>
+</TABLE>>];
+graphyolo_mera_wheat_192x192_tiny_re_lu_16_Relu_yolo_mera_wheat_192x192_tiny_batch_normalization_16_FusedBatchNormV3_yolo_mera_wheat_192x192_tiny_depthwise_conv2d_8_depthwise_70057_70080 [shape=none, label=<<TABLE BGCOLOR="gray90">
+<TR><TD PORT="x" BGCOLOR="white">x f32(1x6x6x96)[NHWC]</TD><TD PORT="w" BGCOLOR="white">w f32(1x3x3x96)[OHWI]</TD><TD PORT="b" BGCOLOR="white">b f32(96)[C]</TD></TR>
+<TR><TD COLSPAN="3" BORDER="0">CanConv, yolo_mera_wheat_192x192_tiny_re_lu_16_Relu_yolo_mera_wheat_192x192_tiny_batch_normalization_16_FusedBatchNormV3_yolo_mera_wheat_192x192_tiny_depthwise_conv2d_8_depthwise_70057_70080</TD></TR>
+<TR><TD COLSPAN="3" BGCOLOR="white" PORT="out"> Output f32(1x6x6x96)[NHWC]</TD></TR>
+</TABLE>>];
+graphyolo_mera_wheat_192x192_tiny_re_lu_17_Relu_yolo_mera_wheat_192x192_tiny_batch_normalization_17_FusedBatchNormV3_yolo_mera_wheat_192x192_tiny_conv2d_8_Conv2D_70058 [shape=none, label=<<TABLE BGCOLOR="gray90">
+<TR><TD PORT="input" BGCOLOR="white">input f32(1x6x6x128)[NHWC]</TD></TR>
+<TR><TD COLSPAN="1" BORDER="0">CanReLU, yolo_mera_wheat_192x192_tiny_re_lu_17_Relu_yolo_mera_wheat_192x192_tiny_batch_normalization_17_FusedBatchNormV3_yolo_mera_wheat_192x192_tiny_conv2d_8_Conv2D_70058</TD></TR>
+<TR><TD COLSPAN="1" BGCOLOR="white" PORT="out"> Output f32(1x6x6x128)[NHWC]</TD></TR>
+</TABLE>>];
+graphyolo_mera_wheat_192x192_tiny_re_lu_17_Relu_yolo_mera_wheat_192x192_tiny_batch_normalization_17_FusedBatchNormV3_yolo_mera_wheat_192x192_tiny_conv2d_8_Conv2D_70058_70082 [shape=none, label=<<TABLE BGCOLOR="gray90">
+<TR><TD PORT="x" BGCOLOR="white">x f32(1x6x6x96)[NHWC]</TD><TD PORT="w" BGCOLOR="white">w f32(128x1x1x96)[OHWI]</TD><TD PORT="b" BGCOLOR="white">b f32(128)[C]</TD></TR>
+<TR><TD COLSPAN="3" BORDER="0">CanConv, yolo_mera_wheat_192x192_tiny_re_lu_17_Relu_yolo_mera_wheat_192x192_tiny_batch_normalization_17_FusedBatchNormV3_yolo_mera_wheat_192x192_tiny_conv2d_8_Conv2D_70058_70082</TD></TR>
+<TR><TD COLSPAN="3" BGCOLOR="white" PORT="out"> Output f32(1x6x6x128)[NHWC]</TD></TR>
+</TABLE>>];
+graphyolo_mera_wheat_192x192_tiny_re_lu_1_Relu_yolo_mera_wheat_192x192_tiny_batch_normalization_1_FusedBatchNormV3_yolo_mera_wheat_192x192_tiny_depthwise_conv2d_1_depthwise_yolo_mera_wheat_192x192_tiny_conv2d_Conv2D_70041 [shape=none, label=<<TABLE BGCOLOR="gray90">
+<TR><TD PORT="input" BGCOLOR="white">input f32(1x192x192x8)[NHWC]</TD></TR>
+<TR><TD COLSPAN="1" BORDER="0">CanReLU, yolo_mera_wheat_192x192_tiny_re_lu_1_Relu_yolo_mera_wheat_192x192_tiny_batch_normalization_1_FusedBatchNormV3_yolo_mera_wheat_192x192_tiny_depthwise_conv2d_1_depthwise_yolo_mera_wheat_192x192_tiny_conv2d_Conv2D_70041</TD></TR>
+<TR><TD COLSPAN="1" BGCOLOR="white" PORT="out"> Output f32(1x192x192x8)[NHWC]</TD></TR>
+</TABLE>>];
+graphyolo_mera_wheat_192x192_tiny_re_lu_1_Relu_yolo_mera_wheat_192x192_tiny_batch_normalization_1_FusedBatchNormV3_yolo_mera_wheat_192x192_tiny_depthwise_conv2d_1_depthwise_yolo_mera_wheat_192x192_tiny_conv2d_Conv2D_70041_70084 [shape=none, label=<<TABLE BGCOLOR="gray90">
+<TR><TD PORT="x" BGCOLOR="white">x f32(1x192x192x1)[NHWC]</TD><TD PORT="w" BGCOLOR="white">w f32(8x1x1x1)[OHWI]</TD><TD PORT="b" BGCOLOR="white">b f32(8)[C]</TD></TR>
+<TR><TD COLSPAN="3" BORDER="0">CanConv, yolo_mera_wheat_192x192_tiny_re_lu_1_Relu_yolo_mera_wheat_192x192_tiny_batch_normalization_1_FusedBatchNormV3_yolo_mera_wheat_192x192_tiny_depthwise_conv2d_1_depthwise_yolo_mera_wheat_192x192_tiny_conv2d_Conv2D_70041_70084</TD></TR>
+<TR><TD COLSPAN="3" BGCOLOR="white" PORT="out"> Output f32(1x192x192x8)[NHWC]</TD></TR>
+</TABLE>>];
+graphyolo_mera_wheat_192x192_tiny_re_lu_2_Relu_yolo_mera_wheat_192x192_tiny_batch_normalization_2_FusedBatchNormV3_yolo_mera_wheat_192x192_tiny_depthwise_conv2d_1_depthwise_70042 [shape=none, label=<<TABLE BGCOLOR="gray90">
+<TR><TD PORT="input" BGCOLOR="white">input f32(1x96x96x8)[NHWC]</TD></TR>
+<TR><TD COLSPAN="1" BORDER="0">CanReLU, yolo_mera_wheat_192x192_tiny_re_lu_2_Relu_yolo_mera_wheat_192x192_tiny_batch_normalization_2_FusedBatchNormV3_yolo_mera_wheat_192x192_tiny_depthwise_conv2d_1_depthwise_70042</TD></TR>
+<TR><TD COLSPAN="1" BGCOLOR="white" PORT="out"> Output f32(1x96x96x8)[NHWC]</TD></TR>
+</TABLE>>];
+graphyolo_mera_wheat_192x192_tiny_re_lu_2_Relu_yolo_mera_wheat_192x192_tiny_batch_normalization_2_FusedBatchNormV3_yolo_mera_wheat_192x192_tiny_depthwise_conv2d_1_depthwise_70042_70087 [shape=none, label=<<TABLE BGCOLOR="gray90">
+<TR><TD PORT="x" BGCOLOR="white">x f32(1x192x192x8)[NHWC]</TD><TD PORT="w" BGCOLOR="white">w f32(1x3x3x8)[OHWI]</TD><TD PORT="b" BGCOLOR="white">b f32(8)[C]</TD></TR>
+<TR><TD COLSPAN="3" BORDER="0">CanConv, yolo_mera_wheat_192x192_tiny_re_lu_2_Relu_yolo_mera_wheat_192x192_tiny_batch_normalization_2_FusedBatchNormV3_yolo_mera_wheat_192x192_tiny_depthwise_conv2d_1_depthwise_70042_70087</TD></TR>
+<TR><TD COLSPAN="3" BGCOLOR="white" PORT="out"> Output f32(1x96x96x8)[NHWC]</TD></TR>
+</TABLE>>];
+graphyolo_mera_wheat_192x192_tiny_re_lu_3_Relu_yolo_mera_wheat_192x192_tiny_batch_normalization_3_FusedBatchNormV3_yolo_mera_wheat_192x192_tiny_depthwise_conv2d_2_depthwise_yolo_mera_wheat_192x192_tiny_conv2d_1_Conv2D_70043 [shape=none, label=<<TABLE BGCOLOR="gray90">
+<TR><TD PORT="input" BGCOLOR="white">input f32(1x96x96x16)[NHWC]</TD></TR>
+<TR><TD COLSPAN="1" BORDER="0">CanReLU, yolo_mera_wheat_192x192_tiny_re_lu_3_Relu_yolo_mera_wheat_192x192_tiny_batch_normalization_3_FusedBatchNormV3_yolo_mera_wheat_192x192_tiny_depthwise_conv2d_2_depthwise_yolo_mera_wheat_192x192_tiny_conv2d_1_Conv2D_70043</TD></TR>
+<TR><TD COLSPAN="1" BGCOLOR="white" PORT="out"> Output f32(1x96x96x16)[NHWC]</TD></TR>
+</TABLE>>];
+graphyolo_mera_wheat_192x192_tiny_re_lu_3_Relu_yolo_mera_wheat_192x192_tiny_batch_normalization_3_FusedBatchNormV3_yolo_mera_wheat_192x192_tiny_depthwise_conv2d_2_depthwise_yolo_mera_wheat_192x192_tiny_conv2d_1_Conv2D_70043_70089 [shape=none, label=<<TABLE BGCOLOR="gray90">
+<TR><TD PORT="x" BGCOLOR="white">x f32(1x96x96x8)[NHWC]</TD><TD PORT="w" BGCOLOR="white">w f32(16x1x1x8)[OHWI]</TD><TD PORT="b" BGCOLOR="white">b f32(16)[C]</TD></TR>
+<TR><TD COLSPAN="3" BORDER="0">CanConv, yolo_mera_wheat_192x192_tiny_re_lu_3_Relu_yolo_mera_wheat_192x192_tiny_batch_normalization_3_FusedBatchNormV3_yolo_mera_wheat_192x192_tiny_depthwise_conv2d_2_depthwise_yolo_mera_wheat_192x192_tiny_conv2d_1_Conv2D_70043_70089</TD></TR>
+<TR><TD COLSPAN="3" BGCOLOR="white" PORT="out"> Output f32(1x96x96x16)[NHWC]</TD></TR>
+</TABLE>>];
+graphyolo_mera_wheat_192x192_tiny_re_lu_4_Relu_yolo_mera_wheat_192x192_tiny_batch_normalization_4_FusedBatchNormV3_yolo_mera_wheat_192x192_tiny_depthwise_conv2d_2_depthwise_70044 [shape=none, label=<<TABLE BGCOLOR="gray90">
+<TR><TD PORT="input" BGCOLOR="white">input f32(1x96x96x16)[NHWC]</TD></TR>
+<TR><TD COLSPAN="1" BORDER="0">CanReLU, yolo_mera_wheat_192x192_tiny_re_lu_4_Relu_yolo_mera_wheat_192x192_tiny_batch_normalization_4_FusedBatchNormV3_yolo_mera_wheat_192x192_tiny_depthwise_conv2d_2_depthwise_70044</TD></TR>
+<TR><TD COLSPAN="1" BGCOLOR="white" PORT="out"> Output f32(1x96x96x16)[NHWC]</TD></TR>
+</TABLE>>];
+graphyolo_mera_wheat_192x192_tiny_re_lu_4_Relu_yolo_mera_wheat_192x192_tiny_batch_normalization_4_FusedBatchNormV3_yolo_mera_wheat_192x192_tiny_depthwise_conv2d_2_depthwise_70044_70092 [shape=none, label=<<TABLE BGCOLOR="gray90">
+<TR><TD PORT="x" BGCOLOR="white">x f32(1x96x96x16)[NHWC]</TD><TD PORT="w" BGCOLOR="white">w f32(1x3x3x16)[OHWI]</TD><TD PORT="b" BGCOLOR="white">b f32(16)[C]</TD></TR>
+<TR><TD COLSPAN="3" BORDER="0">CanConv, yolo_mera_wheat_192x192_tiny_re_lu_4_Relu_yolo_mera_wheat_192x192_tiny_batch_normalization_4_FusedBatchNormV3_yolo_mera_wheat_192x192_tiny_depthwise_conv2d_2_depthwise_70044_70092</TD></TR>
+<TR><TD COLSPAN="3" BGCOLOR="white" PORT="out"> Output f32(1x96x96x16)[NHWC]</TD></TR>
+</TABLE>>];
+graphyolo_mera_wheat_192x192_tiny_re_lu_5_Relu_yolo_mera_wheat_192x192_tiny_batch_normalization_5_FusedBatchNormV3_yolo_mera_wheat_192x192_tiny_depthwise_conv2d_3_depthwise_yolo_mera_wheat_192x192_tiny_conv2d_2_Conv2D_70045 [shape=none, label=<<TABLE BGCOLOR="gray90">
+<TR><TD PORT="input" BGCOLOR="white">input f32(1x96x96x24)[NHWC]</TD></TR>
+<TR><TD COLSPAN="1" BORDER="0">CanReLU, yolo_mera_wheat_192x192_tiny_re_lu_5_Relu_yolo_mera_wheat_192x192_tiny_batch_normalization_5_FusedBatchNormV3_yolo_mera_wheat_192x192_tiny_depthwise_conv2d_3_depthwise_yolo_mera_wheat_192x192_tiny_conv2d_2_Conv2D_70045</TD></TR>
+<TR><TD COLSPAN="1" BGCOLOR="white" PORT="out"> Output f32(1x96x96x24)[NHWC]</TD></TR>
+</TABLE>>];
+graphyolo_mera_wheat_192x192_tiny_re_lu_5_Relu_yolo_mera_wheat_192x192_tiny_batch_normalization_5_FusedBatchNormV3_yolo_mera_wheat_192x192_tiny_depthwise_conv2d_3_depthwise_yolo_mera_wheat_192x192_tiny_conv2d_2_Conv2D_70045_70094 [shape=none, label=<<TABLE BGCOLOR="gray90">
+<TR><TD PORT="x" BGCOLOR="white">x f32(1x96x96x16)[NHWC]</TD><TD PORT="w" BGCOLOR="white">w f32(24x1x1x16)[OHWI]</TD><TD PORT="b" BGCOLOR="white">b f32(24)[C]</TD></TR>
+<TR><TD COLSPAN="3" BORDER="0">CanConv, yolo_mera_wheat_192x192_tiny_re_lu_5_Relu_yolo_mera_wheat_192x192_tiny_batch_normalization_5_FusedBatchNormV3_yolo_mera_wheat_192x192_tiny_depthwise_conv2d_3_depthwise_yolo_mera_wheat_192x192_tiny_conv2d_2_Conv2D_70045_70094</TD></TR>
+<TR><TD COLSPAN="3" BGCOLOR="white" PORT="out"> Output f32(1x96x96x24)[NHWC]</TD></TR>
+</TABLE>>];
+graphyolo_mera_wheat_192x192_tiny_re_lu_6_Relu_yolo_mera_wheat_192x192_tiny_batch_normalization_6_FusedBatchNormV3_yolo_mera_wheat_192x192_tiny_depthwise_conv2d_3_depthwise_70046 [shape=none, label=<<TABLE BGCOLOR="gray90">
+<TR><TD PORT="input" BGCOLOR="white">input f32(1x48x48x24)[NHWC]</TD></TR>
+<TR><TD COLSPAN="1" BORDER="0">CanReLU, yolo_mera_wheat_192x192_tiny_re_lu_6_Relu_yolo_mera_wheat_192x192_tiny_batch_normalization_6_FusedBatchNormV3_yolo_mera_wheat_192x192_tiny_depthwise_conv2d_3_depthwise_70046</TD></TR>
+<TR><TD COLSPAN="1" BGCOLOR="white" PORT="out"> Output f32(1x48x48x24)[NHWC]</TD></TR>
+</TABLE>>];
+graphyolo_mera_wheat_192x192_tiny_re_lu_6_Relu_yolo_mera_wheat_192x192_tiny_batch_normalization_6_FusedBatchNormV3_yolo_mera_wheat_192x192_tiny_depthwise_conv2d_3_depthwise_70046_70097 [shape=none, label=<<TABLE BGCOLOR="gray90">
+<TR><TD PORT="x" BGCOLOR="white">x f32(1x96x96x24)[NHWC]</TD><TD PORT="w" BGCOLOR="white">w f32(1x3x3x24)[OHWI]</TD><TD PORT="b" BGCOLOR="white">b f32(24)[C]</TD></TR>
+<TR><TD COLSPAN="3" BORDER="0">CanConv, yolo_mera_wheat_192x192_tiny_re_lu_6_Relu_yolo_mera_wheat_192x192_tiny_batch_normalization_6_FusedBatchNormV3_yolo_mera_wheat_192x192_tiny_depthwise_conv2d_3_depthwise_70046_70097</TD></TR>
+<TR><TD COLSPAN="3" BGCOLOR="white" PORT="out"> Output f32(1x48x48x24)[NHWC]</TD></TR>
+</TABLE>>];
+graphyolo_mera_wheat_192x192_tiny_re_lu_7_Relu_yolo_mera_wheat_192x192_tiny_batch_normalization_7_FusedBatchNormV3_yolo_mera_wheat_192x192_tiny_depthwise_conv2d_4_depthwise_yolo_mera_wheat_192x192_tiny_conv2d_3_Conv2D_70047 [shape=none, label=<<TABLE BGCOLOR="gray90">
+<TR><TD PORT="input" BGCOLOR="white">input f32(1x48x48x32)[NHWC]</TD></TR>
+<TR><TD COLSPAN="1" BORDER="0">CanReLU, yolo_mera_wheat_192x192_tiny_re_lu_7_Relu_yolo_mera_wheat_192x192_tiny_batch_normalization_7_FusedBatchNormV3_yolo_mera_wheat_192x192_tiny_depthwise_conv2d_4_depthwise_yolo_mera_wheat_192x192_tiny_conv2d_3_Conv2D_70047</TD></TR>
+<TR><TD COLSPAN="1" BGCOLOR="white" PORT="out"> Output f32(1x48x48x32)[NHWC]</TD></TR>
+</TABLE>>];
+graphyolo_mera_wheat_192x192_tiny_re_lu_7_Relu_yolo_mera_wheat_192x192_tiny_batch_normalization_7_FusedBatchNormV3_yolo_mera_wheat_192x192_tiny_depthwise_conv2d_4_depthwise_yolo_mera_wheat_192x192_tiny_conv2d_3_Conv2D_70047_70099 [shape=none, label=<<TABLE BGCOLOR="gray90">
+<TR><TD PORT="x" BGCOLOR="white">x f32(1x48x48x24)[NHWC]</TD><TD PORT="w" BGCOLOR="white">w f32(32x1x1x24)[OHWI]</TD><TD PORT="b" BGCOLOR="white">b f32(32)[C]</TD></TR>
+<TR><TD COLSPAN="3" BORDER="0">CanConv, yolo_mera_wheat_192x192_tiny_re_lu_7_Relu_yolo_mera_wheat_192x192_tiny_batch_normalization_7_FusedBatchNormV3_yolo_mera_wheat_192x192_tiny_depthwise_conv2d_4_depthwise_yolo_mera_wheat_192x192_tiny_conv2d_3_Conv2D_70047_70099</TD></TR>
+<TR><TD COLSPAN="3" BGCOLOR="white" PORT="out"> Output f32(1x48x48x32)[NHWC]</TD></TR>
+</TABLE>>];
+graphyolo_mera_wheat_192x192_tiny_re_lu_8_Relu_yolo_mera_wheat_192x192_tiny_batch_normalization_8_FusedBatchNormV3_yolo_mera_wheat_192x192_tiny_depthwise_conv2d_4_depthwise_70048 [shape=none, label=<<TABLE BGCOLOR="gray90">
+<TR><TD PORT="input" BGCOLOR="white">input f32(1x48x48x32)[NHWC]</TD></TR>
+<TR><TD COLSPAN="1" BORDER="0">CanReLU, yolo_mera_wheat_192x192_tiny_re_lu_8_Relu_yolo_mera_wheat_192x192_tiny_batch_normalization_8_FusedBatchNormV3_yolo_mera_wheat_192x192_tiny_depthwise_conv2d_4_depthwise_70048</TD></TR>
+<TR><TD COLSPAN="1" BGCOLOR="white" PORT="out"> Output f32(1x48x48x32)[NHWC]</TD></TR>
+</TABLE>>];
+graphyolo_mera_wheat_192x192_tiny_re_lu_8_Relu_yolo_mera_wheat_192x192_tiny_batch_normalization_8_FusedBatchNormV3_yolo_mera_wheat_192x192_tiny_depthwise_conv2d_4_depthwise_70048_70102 [shape=none, label=<<TABLE BGCOLOR="gray90">
+<TR><TD PORT="x" BGCOLOR="white">x f32(1x48x48x32)[NHWC]</TD><TD PORT="w" BGCOLOR="white">w f32(1x3x3x32)[OHWI]</TD><TD PORT="b" BGCOLOR="white">b f32(32)[C]</TD></TR>
+<TR><TD COLSPAN="3" BORDER="0">CanConv, yolo_mera_wheat_192x192_tiny_re_lu_8_Relu_yolo_mera_wheat_192x192_tiny_batch_normalization_8_FusedBatchNormV3_yolo_mera_wheat_192x192_tiny_depthwise_conv2d_4_depthwise_70048_70102</TD></TR>
+<TR><TD COLSPAN="3" BGCOLOR="white" PORT="out"> Output f32(1x48x48x32)[NHWC]</TD></TR>
+</TABLE>>];
+graphyolo_mera_wheat_192x192_tiny_re_lu_9_Relu_yolo_mera_wheat_192x192_tiny_batch_normalization_9_FusedBatchNormV3_yolo_mera_wheat_192x192_tiny_depthwise_conv2d_5_depthwise_yolo_mera_wheat_192x192_tiny_conv2d_4_Conv2D_70049 [shape=none, label=<<TABLE BGCOLOR="gray90">
+<TR><TD PORT="input" BGCOLOR="white">input f32(1x48x48x48)[NHWC]</TD></TR>
+<TR><TD COLSPAN="1" BORDER="0">CanReLU, yolo_mera_wheat_192x192_tiny_re_lu_9_Relu_yolo_mera_wheat_192x192_tiny_batch_normalization_9_FusedBatchNormV3_yolo_mera_wheat_192x192_tiny_depthwise_conv2d_5_depthwise_yolo_mera_wheat_192x192_tiny_conv2d_4_Conv2D_70049</TD></TR>
+<TR><TD COLSPAN="1" BGCOLOR="white" PORT="out"> Output f32(1x48x48x48)[NHWC]</TD></TR>
+</TABLE>>];
+graphyolo_mera_wheat_192x192_tiny_re_lu_9_Relu_yolo_mera_wheat_192x192_tiny_batch_normalization_9_FusedBatchNormV3_yolo_mera_wheat_192x192_tiny_depthwise_conv2d_5_depthwise_yolo_mera_wheat_192x192_tiny_conv2d_4_Conv2D_70049_70104 [shape=none, label=<<TABLE BGCOLOR="gray90">
+<TR><TD PORT="x" BGCOLOR="white">x f32(1x48x48x32)[NHWC]</TD><TD PORT="w" BGCOLOR="white">w f32(48x1x1x32)[OHWI]</TD><TD PORT="b" BGCOLOR="white">b f32(48)[C]</TD></TR>
+<TR><TD COLSPAN="3" BORDER="0">CanConv, yolo_mera_wheat_192x192_tiny_re_lu_9_Relu_yolo_mera_wheat_192x192_tiny_batch_normalization_9_FusedBatchNormV3_yolo_mera_wheat_192x192_tiny_depthwise_conv2d_5_depthwise_yolo_mera_wheat_192x192_tiny_conv2d_4_Conv2D_70049_70104</TD></TR>
+<TR><TD COLSPAN="3" BGCOLOR="white" PORT="out"> Output f32(1x48x48x48)[NHWC]</TD></TR>
+</TABLE>>];
+graphyolo_mera_wheat_192x192_tiny_re_lu_Relu_yolo_mera_wheat_192x192_tiny_batch_normalization_FusedBatchNormV3_yolo_mera_wheat_192x192_tiny_depthwise_conv2d_depthwise_70040 [shape=none, label=<<TABLE BGCOLOR="gray90">
+<TR><TD PORT="input" BGCOLOR="white">input f32(1x192x192x1)[NHWC]</TD></TR>
+<TR><TD COLSPAN="1" BORDER="0">CanReLU, yolo_mera_wheat_192x192_tiny_re_lu_Relu_yolo_mera_wheat_192x192_tiny_batch_normalization_FusedBatchNormV3_yolo_mera_wheat_192x192_tiny_depthwise_conv2d_depthwise_70040</TD></TR>
+<TR><TD COLSPAN="1" BGCOLOR="white" PORT="out"> Output f32(1x192x192x1)[NHWC]</TD></TR>
+</TABLE>>];
+graphyolo_mera_wheat_192x192_tiny_re_lu_Relu_yolo_mera_wheat_192x192_tiny_batch_normalization_FusedBatchNormV3_yolo_mera_wheat_192x192_tiny_depthwise_conv2d_depthwise_70040_70107 [shape=none, label=<<TABLE BGCOLOR="gray90">
+<TR><TD PORT="x" BGCOLOR="white">x f32(1x192x192x1)[NHWC]</TD><TD PORT="w" BGCOLOR="white">w f32(1x3x3x1)[OHWI]</TD><TD PORT="b" BGCOLOR="white">b f32(1)[C]</TD></TR>
+<TR><TD COLSPAN="3" BORDER="0">CanConv, yolo_mera_wheat_192x192_tiny_re_lu_Relu_yolo_mera_wheat_192x192_tiny_batch_normalization_FusedBatchNormV3_yolo_mera_wheat_192x192_tiny_depthwise_conv2d_depthwise_70040_70107</TD></TR>
+<TR><TD COLSPAN="3" BGCOLOR="white" PORT="out"> Output f32(1x192x192x1)[NHWC]</TD></TR>
+</TABLE>>];
+graphFloatVecConstant_70000:out:s -> graphyolo_mera_wheat_192x192_tiny_re_lu_Relu_yolo_mera_wheat_192x192_tiny_batch_normalization_FusedBatchNormV3_yolo_mera_wheat_192x192_tiny_depthwise_conv2d_depthwise_70040_70107:b:n;
+graphFloatVecConstant_70001:out:s -> graphyolo_mera_wheat_192x192_tiny_re_lu_1_Relu_yolo_mera_wheat_192x192_tiny_batch_normalization_1_FusedBatchNormV3_yolo_mera_wheat_192x192_tiny_depthwise_conv2d_1_depthwise_yolo_mera_wheat_192x192_tiny_conv2d_Conv2D_70041_70084:b:n;
+graphFloatVecConstant_70002:out:s -> graphyolo_mera_wheat_192x192_tiny_re_lu_2_Relu_yolo_mera_wheat_192x192_tiny_batch_normalization_2_FusedBatchNormV3_yolo_mera_wheat_192x192_tiny_depthwise_conv2d_1_depthwise_70042_70087:b:n;
+graphFloatVecConstant_70003:out:s -> graphyolo_mera_wheat_192x192_tiny_re_lu_3_Relu_yolo_mera_wheat_192x192_tiny_batch_normalization_3_FusedBatchNormV3_yolo_mera_wheat_192x192_tiny_depthwise_conv2d_2_depthwise_yolo_mera_wheat_192x192_tiny_conv2d_1_Conv2D_70043_70089:b:n;
+graphFloatVecConstant_70004:out:s -> graphyolo_mera_wheat_192x192_tiny_re_lu_4_Relu_yolo_mera_wheat_192x192_tiny_batch_normalization_4_FusedBatchNormV3_yolo_mera_wheat_192x192_tiny_depthwise_conv2d_2_depthwise_70044_70092:b:n;
+graphFloatVecConstant_70005:out:s -> graphyolo_mera_wheat_192x192_tiny_re_lu_5_Relu_yolo_mera_wheat_192x192_tiny_batch_normalization_5_FusedBatchNormV3_yolo_mera_wheat_192x192_tiny_depthwise_conv2d_3_depthwise_yolo_mera_wheat_192x192_tiny_conv2d_2_Conv2D_70045_70094:b:n;
+graphFloatVecConstant_70006:out:s -> graphyolo_mera_wheat_192x192_tiny_re_lu_6_Relu_yolo_mera_wheat_192x192_tiny_batch_normalization_6_FusedBatchNormV3_yolo_mera_wheat_192x192_tiny_depthwise_conv2d_3_depthwise_70046_70097:b:n;
+graphFloatVecConstant_70007:out:s -> graphyolo_mera_wheat_192x192_tiny_re_lu_7_Relu_yolo_mera_wheat_192x192_tiny_batch_normalization_7_FusedBatchNormV3_yolo_mera_wheat_192x192_tiny_depthwise_conv2d_4_depthwise_yolo_mera_wheat_192x192_tiny_conv2d_3_Conv2D_70047_70099:b:n;
+graphFloatVecConstant_70008:out:s -> graphyolo_mera_wheat_192x192_tiny_re_lu_8_Relu_yolo_mera_wheat_192x192_tiny_batch_normalization_8_FusedBatchNormV3_yolo_mera_wheat_192x192_tiny_depthwise_conv2d_4_depthwise_70048_70102:b:n;
+graphFloatVecConstant_70009:out:s -> graphyolo_mera_wheat_192x192_tiny_re_lu_9_Relu_yolo_mera_wheat_192x192_tiny_batch_normalization_9_FusedBatchNormV3_yolo_mera_wheat_192x192_tiny_depthwise_conv2d_5_depthwise_yolo_mera_wheat_192x192_tiny_conv2d_4_Conv2D_70049_70104:b:n;
+graphFloatVecConstant_70010:out:s -> graphyolo_mera_wheat_192x192_tiny_re_lu_10_Relu_yolo_mera_wheat_192x192_tiny_batch_normalization_10_FusedBatchNormV3_yolo_mera_wheat_192x192_tiny_depthwise_conv2d_5_depthwise_70050_70065:b:n;
+graphFloatVecConstant_70011:out:s -> graphyolo_mera_wheat_192x192_tiny_re_lu_11_Relu_yolo_mera_wheat_192x192_tiny_batch_normalization_11_FusedBatchNormV3_yolo_mera_wheat_192x192_tiny_depthwise_conv2d_7_depthwise_yolo_mera_wheat_192x192_tiny_conv2d_5_Conv2D_70051_70067:b:n;
+graphFloatVecConstant_70012:out:s -> graphyolo_mera_wheat_192x192_tiny_re_lu_12_Relu_yolo_mera_wheat_192x192_tiny_batch_normalization_12_FusedBatchNormV3_yolo_mera_wheat_192x192_tiny_depthwise_conv2d_7_depthwise_yolo_mera_wheat_192x192_tiny_depthwise_conv2d_6_depthwise_70052_70070:b:n;
+graphFloatVecConstant_70013:out:s -> graphyolo_mera_wheat_192x192_tiny_re_lu_13_Relu_yolo_mera_wheat_192x192_tiny_batch_normalization_13_FusedBatchNormV3_yolo_mera_wheat_192x192_tiny_depthwise_conv2d_7_depthwise_yolo_mera_wheat_192x192_tiny_conv2d_6_Conv2D_70053_70072:b:n;
+graphFloatVecConstant_70014:out:s -> graphyolo_mera_wheat_192x192_tiny_re_lu_14_Relu_yolo_mera_wheat_192x192_tiny_batch_normalization_14_FusedBatchNormV3_yolo_mera_wheat_192x192_tiny_depthwise_conv2d_7_depthwise_70054_70075:b:n;
+graphFloatVecConstant_70015:out:s -> graphyolo_mera_wheat_192x192_tiny_re_lu_15_Relu_yolo_mera_wheat_192x192_tiny_batch_normalization_15_FusedBatchNormV3_yolo_mera_wheat_192x192_tiny_depthwise_conv2d_8_depthwise_yolo_mera_wheat_192x192_tiny_conv2d_7_Conv2D_70055_70077:b:n;
+graphFloatVecConstant_70016:out:s -> graphyolo_mera_wheat_192x192_tiny_re_lu_16_Relu_yolo_mera_wheat_192x192_tiny_batch_normalization_16_FusedBatchNormV3_yolo_mera_wheat_192x192_tiny_depthwise_conv2d_8_depthwise_70057_70080:b:n;
+graphFloatVecConstant_70017:out:s -> graphyolo_mera_wheat_192x192_tiny_re_lu_17_Relu_yolo_mera_wheat_192x192_tiny_batch_normalization_17_FusedBatchNormV3_yolo_mera_wheat_192x192_tiny_conv2d_8_Conv2D_70058_70082:b:n;
+graphFloatVecConstant_70018_transposed_70106:out:s -> graphyolo_mera_wheat_192x192_tiny_re_lu_Relu_yolo_mera_wheat_192x192_tiny_batch_normalization_FusedBatchNormV3_yolo_mera_wheat_192x192_tiny_depthwise_conv2d_depthwise_70040_70107:w:n;
+graphFloatVecConstant_70019_transposed_70086:out:s -> graphyolo_mera_wheat_192x192_tiny_re_lu_2_Relu_yolo_mera_wheat_192x192_tiny_batch_normalization_2_FusedBatchNormV3_yolo_mera_wheat_192x192_tiny_depthwise_conv2d_1_depthwise_70042_70087:w:n;
+graphFloatVecConstant_70020_transposed_70091:out:s -> graphyolo_mera_wheat_192x192_tiny_re_lu_4_Relu_yolo_mera_wheat_192x192_tiny_batch_normalization_4_FusedBatchNormV3_yolo_mera_wheat_192x192_tiny_depthwise_conv2d_2_depthwise_70044_70092:w:n;
+graphFloatVecConstant_70021_transposed_70096:out:s -> graphyolo_mera_wheat_192x192_tiny_re_lu_6_Relu_yolo_mera_wheat_192x192_tiny_batch_normalization_6_FusedBatchNormV3_yolo_mera_wheat_192x192_tiny_depthwise_conv2d_3_depthwise_70046_70097:w:n;
+graphFloatVecConstant_70022_transposed_70101:out:s -> graphyolo_mera_wheat_192x192_tiny_re_lu_8_Relu_yolo_mera_wheat_192x192_tiny_batch_normalization_8_FusedBatchNormV3_yolo_mera_wheat_192x192_tiny_depthwise_conv2d_4_depthwise_70048_70102:w:n;
+graphFloatVecConstant_70023_transposed_70064:out:s -> graphyolo_mera_wheat_192x192_tiny_re_lu_10_Relu_yolo_mera_wheat_192x192_tiny_batch_normalization_10_FusedBatchNormV3_yolo_mera_wheat_192x192_tiny_depthwise_conv2d_5_depthwise_70050_70065:w:n;
+graphFloatVecConstant_70024_transposed_70069:out:s -> graphyolo_mera_wheat_192x192_tiny_re_lu_12_Relu_yolo_mera_wheat_192x192_tiny_batch_normalization_12_FusedBatchNormV3_yolo_mera_wheat_192x192_tiny_depthwise_conv2d_7_depthwise_yolo_mera_wheat_192x192_tiny_depthwise_conv2d_6_depthwise_70052_70070:w:n;
+graphFloatVecConstant_70025_transposed_70074:out:s -> graphyolo_mera_wheat_192x192_tiny_re_lu_14_Relu_yolo_mera_wheat_192x192_tiny_batch_normalization_14_FusedBatchNormV3_yolo_mera_wheat_192x192_tiny_depthwise_conv2d_7_depthwise_70054_70075:w:n;
+graphFloatVecConstant_70026_transposed_70079:out:s -> graphyolo_mera_wheat_192x192_tiny_re_lu_16_Relu_yolo_mera_wheat_192x192_tiny_batch_normalization_16_FusedBatchNormV3_yolo_mera_wheat_192x192_tiny_depthwise_conv2d_8_depthwise_70057_70080:w:n;
+graphFloatVecConstant_70027:out:s -> graphStatefulPartitionedCall_0_70059:b:n;
+graphFloatVecConstant_70028:out:s -> graphStatefulPartitionedCall_1_70060:b:n;
+graphFloatVecConstant_70029:out:s -> graphyolo_mera_wheat_192x192_tiny_re_lu_1_Relu_yolo_mera_wheat_192x192_tiny_batch_normalization_1_FusedBatchNormV3_yolo_mera_wheat_192x192_tiny_depthwise_conv2d_1_depthwise_yolo_mera_wheat_192x192_tiny_conv2d_Conv2D_70041_70084:w:n;
+graphFloatVecConstant_70030:out:s -> graphyolo_mera_wheat_192x192_tiny_re_lu_3_Relu_yolo_mera_wheat_192x192_tiny_batch_normalization_3_FusedBatchNormV3_yolo_mera_wheat_192x192_tiny_depthwise_conv2d_2_depthwise_yolo_mera_wheat_192x192_tiny_conv2d_1_Conv2D_70043_70089:w:n;
+graphFloatVecConstant_70031:out:s -> graphyolo_mera_wheat_192x192_tiny_re_lu_5_Relu_yolo_mera_wheat_192x192_tiny_batch_normalization_5_FusedBatchNormV3_yolo_mera_wheat_192x192_tiny_depthwise_conv2d_3_depthwise_yolo_mera_wheat_192x192_tiny_conv2d_2_Conv2D_70045_70094:w:n;
+graphFloatVecConstant_70032:out:s -> graphyolo_mera_wheat_192x192_tiny_re_lu_7_Relu_yolo_mera_wheat_192x192_tiny_batch_normalization_7_FusedBatchNormV3_yolo_mera_wheat_192x192_tiny_depthwise_conv2d_4_depthwise_yolo_mera_wheat_192x192_tiny_conv2d_3_Conv2D_70047_70099:w:n;
+graphFloatVecConstant_70033:out:s -> graphyolo_mera_wheat_192x192_tiny_re_lu_9_Relu_yolo_mera_wheat_192x192_tiny_batch_normalization_9_FusedBatchNormV3_yolo_mera_wheat_192x192_tiny_depthwise_conv2d_5_depthwise_yolo_mera_wheat_192x192_tiny_conv2d_4_Conv2D_70049_70104:w:n;
+graphFloatVecConstant_70034:out:s -> graphyolo_mera_wheat_192x192_tiny_re_lu_11_Relu_yolo_mera_wheat_192x192_tiny_batch_normalization_11_FusedBatchNormV3_yolo_mera_wheat_192x192_tiny_depthwise_conv2d_7_depthwise_yolo_mera_wheat_192x192_tiny_conv2d_5_Conv2D_70051_70067:w:n;
+graphFloatVecConstant_70035:out:s -> graphyolo_mera_wheat_192x192_tiny_re_lu_13_Relu_yolo_mera_wheat_192x192_tiny_batch_normalization_13_FusedBatchNormV3_yolo_mera_wheat_192x192_tiny_depthwise_conv2d_7_depthwise_yolo_mera_wheat_192x192_tiny_conv2d_6_Conv2D_70053_70072:w:n;
+graphFloatVecConstant_70036:out:s -> graphyolo_mera_wheat_192x192_tiny_re_lu_15_Relu_yolo_mera_wheat_192x192_tiny_batch_normalization_15_FusedBatchNormV3_yolo_mera_wheat_192x192_tiny_depthwise_conv2d_8_depthwise_yolo_mera_wheat_192x192_tiny_conv2d_7_Conv2D_70055_70077:w:n;
+graphFloatVecConstant_70037:out:s -> graphyolo_mera_wheat_192x192_tiny_re_lu_17_Relu_yolo_mera_wheat_192x192_tiny_batch_normalization_17_FusedBatchNormV3_yolo_mera_wheat_192x192_tiny_conv2d_8_Conv2D_70058_70082:w:n;
+graphFloatVecConstant_70038:out:s -> graphStatefulPartitionedCall_0_70059:w:n;
+graphFloatVecConstant_70039:out:s -> graphStatefulPartitionedCall_1_70060:w:n;
+graphStatefulPartitionedCall_0_70059:out:s -> graphGraphOutputs:StatefulPartitionedCall_0_70059:n;
+graphStatefulPartitionedCall_1_70060:out:s -> graphGraphOutputs:StatefulPartitionedCall_1_70060:n;
+graphserving_default_input1_0:out:s -> graphyolo_mera_wheat_192x192_tiny_re_lu_Relu_yolo_mera_wheat_192x192_tiny_batch_normalization_FusedBatchNormV3_yolo_mera_wheat_192x192_tiny_depthwise_conv2d_depthwise_70040_70107:x:n;
+graphyolo_mera_wheat_192x192_tiny_max_pooling2d_MaxPool_70056:out:s -> graphyolo_mera_wheat_192x192_tiny_re_lu_16_Relu_yolo_mera_wheat_192x192_tiny_batch_normalization_16_FusedBatchNormV3_yolo_mera_wheat_192x192_tiny_depthwise_conv2d_8_depthwise_70057_70080:x:n;
+graphyolo_mera_wheat_192x192_tiny_re_lu_10_Relu_yolo_mera_wheat_192x192_tiny_batch_normalization_10_FusedBatchNormV3_yolo_mera_wheat_192x192_tiny_depthwise_conv2d_5_depthwise_70050:out:s -> graphyolo_mera_wheat_192x192_tiny_re_lu_11_Relu_yolo_mera_wheat_192x192_tiny_batch_normalization_11_FusedBatchNormV3_yolo_mera_wheat_192x192_tiny_depthwise_conv2d_7_depthwise_yolo_mera_wheat_192x192_tiny_conv2d_5_Conv2D_70051_70067:x:n;
+graphyolo_mera_wheat_192x192_tiny_re_lu_10_Relu_yolo_mera_wheat_192x192_tiny_batch_normalization_10_FusedBatchNormV3_yolo_mera_wheat_192x192_tiny_depthwise_conv2d_5_depthwise_70050_70065:out:s -> graphyolo_mera_wheat_192x192_tiny_re_lu_10_Relu_yolo_mera_wheat_192x192_tiny_batch_normalization_10_FusedBatchNormV3_yolo_mera_wheat_192x192_tiny_depthwise_conv2d_5_depthwise_70050:input:n;
+graphyolo_mera_wheat_192x192_tiny_re_lu_11_Relu_yolo_mera_wheat_192x192_tiny_batch_normalization_11_FusedBatchNormV3_yolo_mera_wheat_192x192_tiny_depthwise_conv2d_7_depthwise_yolo_mera_wheat_192x192_tiny_conv2d_5_Conv2D_70051:out:s -> graphyolo_mera_wheat_192x192_tiny_re_lu_12_Relu_yolo_mera_wheat_192x192_tiny_batch_normalization_12_FusedBatchNormV3_yolo_mera_wheat_192x192_tiny_depthwise_conv2d_7_depthwise_yolo_mera_wheat_192x192_tiny_depthwise_conv2d_6_depthwise_70052_70070:x:n;
+graphyolo_mera_wheat_192x192_tiny_re_lu_11_Relu_yolo_mera_wheat_192x192_tiny_batch_normalization_11_FusedBatchNormV3_yolo_mera_wheat_192x192_tiny_depthwise_conv2d_7_depthwise_yolo_mera_wheat_192x192_tiny_conv2d_5_Conv2D_70051_70067:out:s -> graphyolo_mera_wheat_192x192_tiny_re_lu_11_Relu_yolo_mera_wheat_192x192_tiny_batch_normalization_11_FusedBatchNormV3_yolo_mera_wheat_192x192_tiny_depthwise_conv2d_7_depthwise_yolo_mera_wheat_192x192_tiny_conv2d_5_Conv2D_70051:input:n;
+graphyolo_mera_wheat_192x192_tiny_re_lu_12_Relu_yolo_mera_wheat_192x192_tiny_batch_normalization_12_FusedBatchNormV3_yolo_mera_wheat_192x192_tiny_depthwise_conv2d_7_depthwise_yolo_mera_wheat_192x192_tiny_depthwise_conv2d_6_depthwise_70052:out:s -> graphyolo_mera_wheat_192x192_tiny_re_lu_13_Relu_yolo_mera_wheat_192x192_tiny_batch_normalization_13_FusedBatchNormV3_yolo_mera_wheat_192x192_tiny_depthwise_conv2d_7_depthwise_yolo_mera_wheat_192x192_tiny_conv2d_6_Conv2D_70053_70072:x:n;
+graphyolo_mera_wheat_192x192_tiny_re_lu_12_Relu_yolo_mera_wheat_192x192_tiny_batch_normalization_12_FusedBatchNormV3_yolo_mera_wheat_192x192_tiny_depthwise_conv2d_7_depthwise_yolo_mera_wheat_192x192_tiny_depthwise_conv2d_6_depthwise_70052_70070:out:s -> graphyolo_mera_wheat_192x192_tiny_re_lu_12_Relu_yolo_mera_wheat_192x192_tiny_batch_normalization_12_FusedBatchNormV3_yolo_mera_wheat_192x192_tiny_depthwise_conv2d_7_depthwise_yolo_mera_wheat_192x192_tiny_depthwise_conv2d_6_depthwise_70052:input:n;
+graphyolo_mera_wheat_192x192_tiny_re_lu_13_Relu_yolo_mera_wheat_192x192_tiny_batch_normalization_13_FusedBatchNormV3_yolo_mera_wheat_192x192_tiny_depthwise_conv2d_7_depthwise_yolo_mera_wheat_192x192_tiny_conv2d_6_Conv2D_70053:out:s -> graphyolo_mera_wheat_192x192_tiny_re_lu_14_Relu_yolo_mera_wheat_192x192_tiny_batch_normalization_14_FusedBatchNormV3_yolo_mera_wheat_192x192_tiny_depthwise_conv2d_7_depthwise_70054_70075:x:n;
+graphyolo_mera_wheat_192x192_tiny_re_lu_13_Relu_yolo_mera_wheat_192x192_tiny_batch_normalization_13_FusedBatchNormV3_yolo_mera_wheat_192x192_tiny_depthwise_conv2d_7_depthwise_yolo_mera_wheat_192x192_tiny_conv2d_6_Conv2D_70053_70072:out:s -> graphyolo_mera_wheat_192x192_tiny_re_lu_13_Relu_yolo_mera_wheat_192x192_tiny_batch_normalization_13_FusedBatchNormV3_yolo_mera_wheat_192x192_tiny_depthwise_conv2d_7_depthwise_yolo_mera_wheat_192x192_tiny_conv2d_6_Conv2D_70053:input:n;
+graphyolo_mera_wheat_192x192_tiny_re_lu_14_Relu_yolo_mera_wheat_192x192_tiny_batch_normalization_14_FusedBatchNormV3_yolo_mera_wheat_192x192_tiny_depthwise_conv2d_7_depthwise_70054:out:s -> graphyolo_mera_wheat_192x192_tiny_re_lu_15_Relu_yolo_mera_wheat_192x192_tiny_batch_normalization_15_FusedBatchNormV3_yolo_mera_wheat_192x192_tiny_depthwise_conv2d_8_depthwise_yolo_mera_wheat_192x192_tiny_conv2d_7_Conv2D_70055_70077:x:n;
+graphyolo_mera_wheat_192x192_tiny_re_lu_14_Relu_yolo_mera_wheat_192x192_tiny_batch_normalization_14_FusedBatchNormV3_yolo_mera_wheat_192x192_tiny_depthwise_conv2d_7_depthwise_70054_70075:out:s -> graphyolo_mera_wheat_192x192_tiny_re_lu_14_Relu_yolo_mera_wheat_192x192_tiny_batch_normalization_14_FusedBatchNormV3_yolo_mera_wheat_192x192_tiny_depthwise_conv2d_7_depthwise_70054:input:n;
+graphyolo_mera_wheat_192x192_tiny_re_lu_15_Relu_yolo_mera_wheat_192x192_tiny_batch_normalization_15_FusedBatchNormV3_yolo_mera_wheat_192x192_tiny_depthwise_conv2d_8_depthwise_yolo_mera_wheat_192x192_tiny_conv2d_7_Conv2D_70055:out:s -> graphyolo_mera_wheat_192x192_tiny_max_pooling2d_MaxPool_70056:x:n;
+graphyolo_mera_wheat_192x192_tiny_re_lu_15_Relu_yolo_mera_wheat_192x192_tiny_batch_normalization_15_FusedBatchNormV3_yolo_mera_wheat_192x192_tiny_depthwise_conv2d_8_depthwise_yolo_mera_wheat_192x192_tiny_conv2d_7_Conv2D_70055:out:s -> graphStatefulPartitionedCall_0_70059:x:n;
+graphyolo_mera_wheat_192x192_tiny_re_lu_15_Relu_yolo_mera_wheat_192x192_tiny_batch_normalization_15_FusedBatchNormV3_yolo_mera_wheat_192x192_tiny_depthwise_conv2d_8_depthwise_yolo_mera_wheat_192x192_tiny_conv2d_7_Conv2D_70055_70077:out:s -> graphyolo_mera_wheat_192x192_tiny_re_lu_15_Relu_yolo_mera_wheat_192x192_tiny_batch_normalization_15_FusedBatchNormV3_yolo_mera_wheat_192x192_tiny_depthwise_conv2d_8_depthwise_yolo_mera_wheat_192x192_tiny_conv2d_7_Conv2D_70055:input:n;
+graphyolo_mera_wheat_192x192_tiny_re_lu_16_Relu_yolo_mera_wheat_192x192_tiny_batch_normalization_16_FusedBatchNormV3_yolo_mera_wheat_192x192_tiny_depthwise_conv2d_8_depthwise_70057:out:s -> graphyolo_mera_wheat_192x192_tiny_re_lu_17_Relu_yolo_mera_wheat_192x192_tiny_batch_normalization_17_FusedBatchNormV3_yolo_mera_wheat_192x192_tiny_conv2d_8_Conv2D_70058_70082:x:n;
+graphyolo_mera_wheat_192x192_tiny_re_lu_16_Relu_yolo_mera_wheat_192x192_tiny_batch_normalization_16_FusedBatchNormV3_yolo_mera_wheat_192x192_tiny_depthwise_conv2d_8_depthwise_70057_70080:out:s -> graphyolo_mera_wheat_192x192_tiny_re_lu_16_Relu_yolo_mera_wheat_192x192_tiny_batch_normalization_16_FusedBatchNormV3_yolo_mera_wheat_192x192_tiny_depthwise_conv2d_8_depthwise_70057:input:n;
+graphyolo_mera_wheat_192x192_tiny_re_lu_17_Relu_yolo_mera_wheat_192x192_tiny_batch_normalization_17_FusedBatchNormV3_yolo_mera_wheat_192x192_tiny_conv2d_8_Conv2D_70058:out:s -> graphStatefulPartitionedCall_1_70060:x:n;
+graphyolo_mera_wheat_192x192_tiny_re_lu_17_Relu_yolo_mera_wheat_192x192_tiny_batch_normalization_17_FusedBatchNormV3_yolo_mera_wheat_192x192_tiny_conv2d_8_Conv2D_70058_70082:out:s -> graphyolo_mera_wheat_192x192_tiny_re_lu_17_Relu_yolo_mera_wheat_192x192_tiny_batch_normalization_17_FusedBatchNormV3_yolo_mera_wheat_192x192_tiny_conv2d_8_Conv2D_70058:input:n;
+graphyolo_mera_wheat_192x192_tiny_re_lu_1_Relu_yolo_mera_wheat_192x192_tiny_batch_normalization_1_FusedBatchNormV3_yolo_mera_wheat_192x192_tiny_depthwise_conv2d_1_depthwise_yolo_mera_wheat_192x192_tiny_conv2d_Conv2D_70041:out:s -> graphyolo_mera_wheat_192x192_tiny_re_lu_2_Relu_yolo_mera_wheat_192x192_tiny_batch_normalization_2_FusedBatchNormV3_yolo_mera_wheat_192x192_tiny_depthwise_conv2d_1_depthwise_70042_70087:x:n;
+graphyolo_mera_wheat_192x192_tiny_re_lu_1_Relu_yolo_mera_wheat_192x192_tiny_batch_normalization_1_FusedBatchNormV3_yolo_mera_wheat_192x192_tiny_depthwise_conv2d_1_depthwise_yolo_mera_wheat_192x192_tiny_conv2d_Conv2D_70041_70084:out:s -> graphyolo_mera_wheat_192x192_tiny_re_lu_1_Relu_yolo_mera_wheat_192x192_tiny_batch_normalization_1_FusedBatchNormV3_yolo_mera_wheat_192x192_tiny_depthwise_conv2d_1_depthwise_yolo_mera_wheat_192x192_tiny_conv2d_Conv2D_70041:input:n;
+graphyolo_mera_wheat_192x192_tiny_re_lu_2_Relu_yolo_mera_wheat_192x192_tiny_batch_normalization_2_FusedBatchNormV3_yolo_mera_wheat_192x192_tiny_depthwise_conv2d_1_depthwise_70042:out:s -> graphyolo_mera_wheat_192x192_tiny_re_lu_3_Relu_yolo_mera_wheat_192x192_tiny_batch_normalization_3_FusedBatchNormV3_yolo_mera_wheat_192x192_tiny_depthwise_conv2d_2_depthwise_yolo_mera_wheat_192x192_tiny_conv2d_1_Conv2D_70043_70089:x:n;
+graphyolo_mera_wheat_192x192_tiny_re_lu_2_Relu_yolo_mera_wheat_192x192_tiny_batch_normalization_2_FusedBatchNormV3_yolo_mera_wheat_192x192_tiny_depthwise_conv2d_1_depthwise_70042_70087:out:s -> graphyolo_mera_wheat_192x192_tiny_re_lu_2_Relu_yolo_mera_wheat_192x192_tiny_batch_normalization_2_FusedBatchNormV3_yolo_mera_wheat_192x192_tiny_depthwise_conv2d_1_depthwise_70042:input:n;
+graphyolo_mera_wheat_192x192_tiny_re_lu_3_Relu_yolo_mera_wheat_192x192_tiny_batch_normalization_3_FusedBatchNormV3_yolo_mera_wheat_192x192_tiny_depthwise_conv2d_2_depthwise_yolo_mera_wheat_192x192_tiny_conv2d_1_Conv2D_70043:out:s -> graphyolo_mera_wheat_192x192_tiny_re_lu_4_Relu_yolo_mera_wheat_192x192_tiny_batch_normalization_4_FusedBatchNormV3_yolo_mera_wheat_192x192_tiny_depthwise_conv2d_2_depthwise_70044_70092:x:n;
+graphyolo_mera_wheat_192x192_tiny_re_lu_3_Relu_yolo_mera_wheat_192x192_tiny_batch_normalization_3_FusedBatchNormV3_yolo_mera_wheat_192x192_tiny_depthwise_conv2d_2_depthwise_yolo_mera_wheat_192x192_tiny_conv2d_1_Conv2D_70043_70089:out:s -> graphyolo_mera_wheat_192x192_tiny_re_lu_3_Relu_yolo_mera_wheat_192x192_tiny_batch_normalization_3_FusedBatchNormV3_yolo_mera_wheat_192x192_tiny_depthwise_conv2d_2_depthwise_yolo_mera_wheat_192x192_tiny_conv2d_1_Conv2D_70043:input:n;
+graphyolo_mera_wheat_192x192_tiny_re_lu_4_Relu_yolo_mera_wheat_192x192_tiny_batch_normalization_4_FusedBatchNormV3_yolo_mera_wheat_192x192_tiny_depthwise_conv2d_2_depthwise_70044:out:s -> graphyolo_mera_wheat_192x192_tiny_re_lu_5_Relu_yolo_mera_wheat_192x192_tiny_batch_normalization_5_FusedBatchNormV3_yolo_mera_wheat_192x192_tiny_depthwise_conv2d_3_depthwise_yolo_mera_wheat_192x192_tiny_conv2d_2_Conv2D_70045_70094:x:n;
+graphyolo_mera_wheat_192x192_tiny_re_lu_4_Relu_yolo_mera_wheat_192x192_tiny_batch_normalization_4_FusedBatchNormV3_yolo_mera_wheat_192x192_tiny_depthwise_conv2d_2_depthwise_70044_70092:out:s -> graphyolo_mera_wheat_192x192_tiny_re_lu_4_Relu_yolo_mera_wheat_192x192_tiny_batch_normalization_4_FusedBatchNormV3_yolo_mera_wheat_192x192_tiny_depthwise_conv2d_2_depthwise_70044:input:n;
+graphyolo_mera_wheat_192x192_tiny_re_lu_5_Relu_yolo_mera_wheat_192x192_tiny_batch_normalization_5_FusedBatchNormV3_yolo_mera_wheat_192x192_tiny_depthwise_conv2d_3_depthwise_yolo_mera_wheat_192x192_tiny_conv2d_2_Conv2D_70045:out:s -> graphyolo_mera_wheat_192x192_tiny_re_lu_6_Relu_yolo_mera_wheat_192x192_tiny_batch_normalization_6_FusedBatchNormV3_yolo_mera_wheat_192x192_tiny_depthwise_conv2d_3_depthwise_70046_70097:x:n;
+graphyolo_mera_wheat_192x192_tiny_re_lu_5_Relu_yolo_mera_wheat_192x192_tiny_batch_normalization_5_FusedBatchNormV3_yolo_mera_wheat_192x192_tiny_depthwise_conv2d_3_depthwise_yolo_mera_wheat_192x192_tiny_conv2d_2_Conv2D_70045_70094:out:s -> graphyolo_mera_wheat_192x192_tiny_re_lu_5_Relu_yolo_mera_wheat_192x192_tiny_batch_normalization_5_FusedBatchNormV3_yolo_mera_wheat_192x192_tiny_depthwise_conv2d_3_depthwise_yolo_mera_wheat_192x192_tiny_conv2d_2_Conv2D_70045:input:n;
+graphyolo_mera_wheat_192x192_tiny_re_lu_6_Relu_yolo_mera_wheat_192x192_tiny_batch_normalization_6_FusedBatchNormV3_yolo_mera_wheat_192x192_tiny_depthwise_conv2d_3_depthwise_70046:out:s -> graphyolo_mera_wheat_192x192_tiny_re_lu_7_Relu_yolo_mera_wheat_192x192_tiny_batch_normalization_7_FusedBatchNormV3_yolo_mera_wheat_192x192_tiny_depthwise_conv2d_4_depthwise_yolo_mera_wheat_192x192_tiny_conv2d_3_Conv2D_70047_70099:x:n;
+graphyolo_mera_wheat_192x192_tiny_re_lu_6_Relu_yolo_mera_wheat_192x192_tiny_batch_normalization_6_FusedBatchNormV3_yolo_mera_wheat_192x192_tiny_depthwise_conv2d_3_depthwise_70046_70097:out:s -> graphyolo_mera_wheat_192x192_tiny_re_lu_6_Relu_yolo_mera_wheat_192x192_tiny_batch_normalization_6_FusedBatchNormV3_yolo_mera_wheat_192x192_tiny_depthwise_conv2d_3_depthwise_70046:input:n;
+graphyolo_mera_wheat_192x192_tiny_re_lu_7_Relu_yolo_mera_wheat_192x192_tiny_batch_normalization_7_FusedBatchNormV3_yolo_mera_wheat_192x192_tiny_depthwise_conv2d_4_depthwise_yolo_mera_wheat_192x192_tiny_conv2d_3_Conv2D_70047:out:s -> graphyolo_mera_wheat_192x192_tiny_re_lu_8_Relu_yolo_mera_wheat_192x192_tiny_batch_normalization_8_FusedBatchNormV3_yolo_mera_wheat_192x192_tiny_depthwise_conv2d_4_depthwise_70048_70102:x:n;
+graphyolo_mera_wheat_192x192_tiny_re_lu_7_Relu_yolo_mera_wheat_192x192_tiny_batch_normalization_7_FusedBatchNormV3_yolo_mera_wheat_192x192_tiny_depthwise_conv2d_4_depthwise_yolo_mera_wheat_192x192_tiny_conv2d_3_Conv2D_70047_70099:out:s -> graphyolo_mera_wheat_192x192_tiny_re_lu_7_Relu_yolo_mera_wheat_192x192_tiny_batch_normalization_7_FusedBatchNormV3_yolo_mera_wheat_192x192_tiny_depthwise_conv2d_4_depthwise_yolo_mera_wheat_192x192_tiny_conv2d_3_Conv2D_70047:input:n;
+graphyolo_mera_wheat_192x192_tiny_re_lu_8_Relu_yolo_mera_wheat_192x192_tiny_batch_normalization_8_FusedBatchNormV3_yolo_mera_wheat_192x192_tiny_depthwise_conv2d_4_depthwise_70048:out:s -> graphyolo_mera_wheat_192x192_tiny_re_lu_9_Relu_yolo_mera_wheat_192x192_tiny_batch_normalization_9_FusedBatchNormV3_yolo_mera_wheat_192x192_tiny_depthwise_conv2d_5_depthwise_yolo_mera_wheat_192x192_tiny_conv2d_4_Conv2D_70049_70104:x:n;
+graphyolo_mera_wheat_192x192_tiny_re_lu_8_Relu_yolo_mera_wheat_192x192_tiny_batch_normalization_8_FusedBatchNormV3_yolo_mera_wheat_192x192_tiny_depthwise_conv2d_4_depthwise_70048_70102:out:s -> graphyolo_mera_wheat_192x192_tiny_re_lu_8_Relu_yolo_mera_wheat_192x192_tiny_batch_normalization_8_FusedBatchNormV3_yolo_mera_wheat_192x192_tiny_depthwise_conv2d_4_depthwise_70048:input:n;
+graphyolo_mera_wheat_192x192_tiny_re_lu_9_Relu_yolo_mera_wheat_192x192_tiny_batch_normalization_9_FusedBatchNormV3_yolo_mera_wheat_192x192_tiny_depthwise_conv2d_5_depthwise_yolo_mera_wheat_192x192_tiny_conv2d_4_Conv2D_70049:out:s -> graphyolo_mera_wheat_192x192_tiny_re_lu_10_Relu_yolo_mera_wheat_192x192_tiny_batch_normalization_10_FusedBatchNormV3_yolo_mera_wheat_192x192_tiny_depthwise_conv2d_5_depthwise_70050_70065:x:n;
+graphyolo_mera_wheat_192x192_tiny_re_lu_9_Relu_yolo_mera_wheat_192x192_tiny_batch_normalization_9_FusedBatchNormV3_yolo_mera_wheat_192x192_tiny_depthwise_conv2d_5_depthwise_yolo_mera_wheat_192x192_tiny_conv2d_4_Conv2D_70049_70104:out:s -> graphyolo_mera_wheat_192x192_tiny_re_lu_9_Relu_yolo_mera_wheat_192x192_tiny_batch_normalization_9_FusedBatchNormV3_yolo_mera_wheat_192x192_tiny_depthwise_conv2d_5_depthwise_yolo_mera_wheat_192x192_tiny_conv2d_4_Conv2D_70049:input:n;
+graphyolo_mera_wheat_192x192_tiny_re_lu_Relu_yolo_mera_wheat_192x192_tiny_batch_normalization_FusedBatchNormV3_yolo_mera_wheat_192x192_tiny_depthwise_conv2d_depthwise_70040:out:s -> graphyolo_mera_wheat_192x192_tiny_re_lu_1_Relu_yolo_mera_wheat_192x192_tiny_batch_normalization_1_FusedBatchNormV3_yolo_mera_wheat_192x192_tiny_depthwise_conv2d_1_depthwise_yolo_mera_wheat_192x192_tiny_conv2d_Conv2D_70041_70084:x:n;
+graphyolo_mera_wheat_192x192_tiny_re_lu_Relu_yolo_mera_wheat_192x192_tiny_batch_normalization_FusedBatchNormV3_yolo_mera_wheat_192x192_tiny_depthwise_conv2d_depthwise_70040_70107:out:s -> graphyolo_mera_wheat_192x192_tiny_re_lu_Relu_yolo_mera_wheat_192x192_tiny_batch_normalization_FusedBatchNormV3_yolo_mera_wheat_192x192_tiny_depthwise_conv2d_depthwise_70040:input:n;
+}}

@@ -1,0 +1,197 @@
+{
+  "execution": {
+    "stages": [
+      [
+        [
+          [
+            {
+              "backend": "mera_c99_source_cpu",
+              "binaries_location": "sub_0000__CPU_C_CODEGEN",
+              "name": "sub_0000"
+            },
+            {
+              "input_buffers": {
+                "serving_default_input_0": 0
+              },
+              "input_order": [
+                "serving_default_input_0"
+              ],
+              "output_buffers": {
+                "serving_default_input_0_10237": 1
+              },
+              "output_order": [
+                "serving_default_input_0_10237"
+              ]
+            }
+          ]
+        ]
+      ],
+      [
+        [
+          [
+            {
+              "backend": "mera_c99_source_ethos_u55",
+              "binaries_location": "sub_0001__ARM_ETHOS_U55_C_CODEGEN",
+              "name": "sub_0001"
+            },
+            {
+              "input_buffers": {
+                "serving_default_input_0_10237": 1
+              },
+              "input_order": [
+                "serving_default_input_0_10237"
+              ],
+              "output_buffers": {
+                "StatefulPartitionedCall_0_70079_10119": 2,
+                "StatefulPartitionedCall_1_70076_10124": 3
+              },
+              "output_order": [
+                "StatefulPartitionedCall_0_70079_10119",
+                "StatefulPartitionedCall_1_70076_10124"
+              ]
+            }
+          ]
+        ]
+      ],
+      [
+        [
+          [
+            {
+              "backend": "mera_c99_source_cpu",
+              "binaries_location": "sub_0002__CPU_C_CODEGEN",
+              "name": "sub_0002"
+            },
+            {
+              "input_buffers": {
+                "StatefulPartitionedCall_0_70079_10119": 2,
+                "StatefulPartitionedCall_1_70076_10124": 3
+              },
+              "input_order": [
+                "StatefulPartitionedCall_0_70079_10119",
+                "StatefulPartitionedCall_1_70076_10124"
+              ],
+              "output_buffers": {
+                "StatefulPartitionedCall_0_70079": 5,
+                "StatefulPartitionedCall_1_70076": 4
+              },
+              "output_order": [
+                "StatefulPartitionedCall_0_70079",
+                "StatefulPartitionedCall_1_70076"
+              ]
+            }
+          ]
+        ]
+      ]
+    ]
+  },
+  "memory": {
+    "buffers": [
+      {
+        "alignment": 256,
+        "alloc_mode": "linux_malloc",
+        "bytes_size": 147456,
+        "data_type": "float32",
+        "name": "serving_default_input_0",
+        "offset": 0,
+        "shape": [
+          1,
+          192,
+          192,
+          1
+        ],
+        "size": 36864
+      },
+      {
+        "alignment": 256,
+        "alloc_mode": "linux_malloc",
+        "bytes_size": 36864,
+        "data_type": "int8",
+        "name": "serving_default_input_0_10237",
+        "offset": 0,
+        "shape": [
+          1,
+          192,
+          192,
+          1
+        ],
+        "size": 36864
+      },
+      {
+        "alignment": 256,
+        "alloc_mode": "linux_malloc",
+        "bytes_size": 3456,
+        "data_type": "int8",
+        "name": "StatefulPartitionedCall_0_70079_10119",
+        "offset": 0,
+        "shape": [
+          1,
+          12,
+          12,
+          24
+        ],
+        "size": 3456
+      },
+      {
+        "alignment": 256,
+        "alloc_mode": "linux_malloc",
+        "bytes_size": 864,
+        "data_type": "int8",
+        "name": "StatefulPartitionedCall_1_70076_10124",
+        "offset": 0,
+        "shape": [
+          1,
+          6,
+          6,
+          24
+        ],
+        "size": 864
+      },
+      {
+        "alignment": 256,
+        "alloc_mode": "linux_malloc",
+        "bytes_size": 3456,
+        "data_type": "float32",
+        "name": "StatefulPartitionedCall_1_70076",
+        "offset": 0,
+        "shape": [
+          1,
+          6,
+          6,
+          24
+        ],
+        "size": 864
+      },
+      {
+        "alignment": 256,
+        "alloc_mode": "linux_malloc",
+        "bytes_size": 13824,
+        "data_type": "float32",
+        "name": "StatefulPartitionedCall_0_70079",
+        "offset": 0,
+        "shape": [
+          1,
+          12,
+          12,
+          24
+        ],
+        "size": 3456
+      }
+    ],
+    "input_buffers": [
+      [
+        "serving_default_input_0",
+        0
+      ]
+    ],
+    "output_buffers": [
+      [
+        "StatefulPartitionedCall_1_70076",
+        4
+      ],
+      [
+        "StatefulPartitionedCall_0_70079",
+        5
+      ]
+    ]
+  }
+}

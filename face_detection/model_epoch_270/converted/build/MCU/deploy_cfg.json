@@ -1,0 +1,29 @@
+{
+    "schema": 2,
+    "metadata": {},
+    "checksums": {},
+    "devices": [
+        "CPU",
+        "EC_C_CODEGEN"
+    ],
+    "model_path": "C:\\Users\\Rajarajeswari\\e2_studio\\work\\ruhmi-framework-mcu-release-2025-06-30\\application_examples\\face_detection\\face_detection\\model_epoch_270\\quantized\\model.mera",
+    "output_dir": "C:\\Users\\Rajarajeswari\\e2_studio\\work\\ruhmi-framework-mcu-release-2025-06-30\\application_examples\\face_detection\\face_detection\\model_epoch_270\\converted\\build\\MCU",
+    "symbolic_dimensions": {},
+    "model_info": {},
+    "backend_options": {
+        "cpu": {
+            "host_arch": "x86"
+        },
+        "dna": {
+            "arch_cfg": "ALT2",
+            "ccfg": "{}"
+        },
+        "ccodegen": {
+            "enable_ethos": true,
+            "enable_ospi": false,
+            "enable_ref_data": false,
+            "convert_canonical": false
+        }
+    },
+    "fe_mode": "FULL"
+}

@@ -1,0 +1,139 @@
+CMD:[C:/Users/Rajarajeswari/e2_studio/work/.metadata/.plugins/com.renesas.ai.translator/py.bat C:/Users/Rajarajeswari/e2_studio/work/ruhmi-framework-mcu-release-2025-06-30/application_examples/face_detection/face_detection/.settings/.plugin/com.renesas.ai.translator/drpai_tvm_plug_eng/cli.py comm get_model_info --framework tflite --input_model C:\Users\Rajarajeswari\Desktop\wheat_classification_models\best_model_tl_270.tflite --output_shape_dict_jsonpath C:/Users/Rajarajeswari/e2_studio/work/ruhmi-framework-mcu-release-2025-06-30/application_examples/face_detection/face_detection/best_model_tl_270/conversion_tool_settings/best_model_tl_270.tflite_input_shape.json --output_model_info_jsonpath C:/Users/Rajarajeswari/e2_studio/work/ruhmi-framework-mcu-release-2025-06-30/application_examples/face_detection/face_detection/best_model_tl_270/conversion_tool_settings/best_model_tl_270.tflite_model_info.json --accelerator_type ethos-u55 ]
+2025-10-29 11:19:18,026 [INFO] (environment_check.py #245, exec_environment_check): Execute environment check ...
+2025-10-29 11:19:18,383 [DEBUG] (__init__.py #342, wrapper): matplotlib data path: C:\Users\Rajarajeswari\work\.venv\lib\site-packages\matplotlib\mpl-data
+2025-10-29 11:19:18,390 [DEBUG] (__init__.py #342, wrapper): CONFIGDIR=C:\Users\Rajarajeswari\.matplotlib
+2025-10-29 11:19:18,392 [DEBUG] (__init__.py #1557, <module>): interactive is False
+2025-10-29 11:19:18,392 [DEBUG] (__init__.py #1558, <module>): platform is win32
+2025-10-29 11:19:18,464 [DEBUG] (__init__.py #342, wrapper): CACHEDIR=C:\Users\Rajarajeswari\.matplotlib
+2025-10-29 11:19:18,468 [DEBUG] (font_manager.py #1635, _load_fontmanager): Using fontManager instance from C:\Users\Rajarajeswari\.matplotlib\fontlist-v390.json
+2025-10-29 11:19:19,165 [INFO] (environment_check.py #189, _check_python_deps_for_windows): mera version 2.4.0+pkg.179 released on 2025-06-20
+2025-10-29 11:19:19,173 [INFO] (environment_check.py #175, _check_python_package_and_version): 'mera' version 2.4.0+pkg.179 is installed.
+2025-10-29 11:19:19,174 [INFO] (environment_check.py #175, _check_python_package_and_version): 'ethos-u-vela' version 4.2.0 is installed.
+2025-10-29 11:19:19,175 [INFO] (environment_check.py #175, _check_python_package_and_version): 'tflite' version 2.18.0 is installed.
+2025-10-29 11:19:19,176 [INFO] (environment_check.py #175, _check_python_package_and_version): 'onnx' version 1.17.0 is installed.
+2025-10-29 11:19:19,176 [INFO] (environment_check.py #175, _check_python_package_and_version): 'typing_extensions' version 4.5.0 is installed.
+2025-10-29 11:19:19,227 [INFO] (get_model_info.py #468, main): [Parsing input model node start...]
+2025-10-29 11:19:19,227 [INFO] (get_model_info.py #379, make_shape_dict_from_model): Make shape_dict from model.
+2025-10-29 11:19:19,385 [INFO] (get_model_info.py #355, get_tflite_shape_dict): tflite_shape_dict: {'serving_default_input:0': (1, 192, 192, 1)}
+2025-10-29 11:19:19,385 [INFO] (get_model_info.py #361, get_tflite_shape_dict): shape_dict: {'serving_default_input:0': [1, 192, 192, 1]}
+2025-10-29 11:19:20,433 [DEBUG] (tpu_cluster_resolver.py #32, <module>): Falling back to TensorFlow client; we recommended you install the Cloud TPU client directly with pip install cloud-tpu-client.
+2025-10-29 11:19:20,704 [DEBUG] (__init__.py #47, <module>): Creating converter from 7 to 5
+2025-10-29 11:19:20,704 [DEBUG] (__init__.py #47, <module>): Creating converter from 5 to 7
+2025-10-29 11:19:20,704 [DEBUG] (__init__.py #47, <module>): Creating converter from 7 to 5
+2025-10-29 11:19:20,704 [DEBUG] (__init__.py #47, <module>): Creating converter from 5 to 7
+INFO: Created TensorFlow Lite XNNPACK delegate for CPU.
+2025-10-29 11:19:21,698 [INFO] (get_model_info.py #217, is_tflite_quantized): === Input Details ===
+2025-10-29 11:19:21,698 [INFO] (get_model_info.py #219, is_tflite_quantized): Input tensor 0:
+2025-10-29 11:19:21,698 [INFO] (get_model_info.py #220, is_tflite_quantized):   name: serving_default_input:0
+2025-10-29 11:19:21,698 [INFO] (get_model_info.py #221, is_tflite_quantized):   index: 0
+2025-10-29 11:19:21,698 [INFO] (get_model_info.py #222, is_tflite_quantized):   shape: [  1 192 192   1]
+2025-10-29 11:19:21,699 [INFO] (get_model_info.py #223, is_tflite_quantized):   dtype: <class 'numpy.float32'>
+2025-10-29 11:19:21,699 [INFO] (get_model_info.py #225, is_tflite_quantized):   quantization (deprecated)_soon): (0.0, 0)
+2025-10-29 11:19:21,699 [INFO] (get_model_info.py #226, is_tflite_quantized):   quantization_parameters: {'scales': array([], dtype=float32), 'zero_points': array([], dtype=int32), 'quantized_dimension': 0}
+2025-10-29 11:19:21,699 [INFO] (get_model_info.py #227, is_tflite_quantized):   sparsity_parameters: {}
+2025-10-29 11:19:21,699 [INFO] (get_model_info.py #229, is_tflite_quantized): === Output Details ===
+2025-10-29 11:19:21,699 [INFO] (get_model_info.py #231, is_tflite_quantized): Output tensor 0:
+2025-10-29 11:19:21,699 [INFO] (get_model_info.py #232, is_tflite_quantized):   name: StatefulPartitionedCall:1
+2025-10-29 11:19:21,699 [INFO] (get_model_info.py #233, is_tflite_quantized):   index: 77
+2025-10-29 11:19:21,699 [INFO] (get_model_info.py #234, is_tflite_quantized):   shape: [ 1  6  6 24]
+2025-10-29 11:19:21,699 [INFO] (get_model_info.py #235, is_tflite_quantized):   dtype: <class 'numpy.float32'>
+2025-10-29 11:19:21,699 [INFO] (get_model_info.py #237, is_tflite_quantized):   quantization (deprecated_soon): (0.0, 0)
+2025-10-29 11:19:21,699 [INFO] (get_model_info.py #238, is_tflite_quantized):   quantization_parameters: {'scales': array([], dtype=float32), 'zero_points': array([], dtype=int32), 'quantized_dimension': 0}
+2025-10-29 11:19:21,699 [INFO] (get_model_info.py #239, is_tflite_quantized):   sparsity_parameters: {}
+2025-10-29 11:19:21,699 [INFO] (get_model_info.py #231, is_tflite_quantized): Output tensor 1:
+2025-10-29 11:19:21,699 [INFO] (get_model_info.py #232, is_tflite_quantized):   name: StatefulPartitionedCall:0
+2025-10-29 11:19:21,699 [INFO] (get_model_info.py #233, is_tflite_quantized):   index: 80
+2025-10-29 11:19:21,699 [INFO] (get_model_info.py #234, is_tflite_quantized):   shape: [ 1 12 12 24]
+2025-10-29 11:19:21,699 [INFO] (get_model_info.py #235, is_tflite_quantized):   dtype: <class 'numpy.float32'>
+2025-10-29 11:19:21,699 [INFO] (get_model_info.py #237, is_tflite_quantized):   quantization (deprecated_soon): (0.0, 0)
+2025-10-29 11:19:21,699 [INFO] (get_model_info.py #238, is_tflite_quantized):   quantization_parameters: {'scales': array([], dtype=float32), 'zero_points': array([], dtype=int32), 'quantized_dimension': 0}
+2025-10-29 11:19:21,699 [INFO] (get_model_info.py #239, is_tflite_quantized):   sparsity_parameters: {}
+2025-10-29 11:19:21,701 [INFO] (get_model_info.py #449, write_dict2json): Write dictionary to json file.
+2025-10-29 11:19:21,703 [INFO] (get_model_info.py #449, write_dict2json): Write dictionary to json file.
+2025-10-29 11:19:21,707 [INFO] (get_model_info.py #482, main): [Parsing input model node finished]
+Variable container does not have anything...
+[INFO] Success to execute the command
+CMD:[C:/Users/Rajarajeswari/e2_studio/work/.metadata/.plugins/com.renesas.ai.translator/py.bat C:/Users/Rajarajeswari/e2_studio/work/ruhmi-framework-mcu-release-2025-06-30/application_examples/face_detection/face_detection/.settings/.plugin/com.renesas.ai.translator/drpai_tvm_plug_eng/cli.py rumi quantize --framework tflite --input_model C:\Users\Rajarajeswari\Desktop\wheat_classification_models\best_model_tl_270.tflite --output_dir C:/Users/Rajarajeswari/e2_studio/work/ruhmi-framework-mcu-release-2025-06-30/application_examples/face_detection/face_detection/best_model_tl_270/quantized --quant_config_json C:/Users/Rajarajeswari/e2_studio/work/ruhmi-framework-mcu-release-2025-06-30/application_examples/face_detection/face_detection/best_model_tl_270/conversion_tool_settings/best_model_tl_270.tflite_quant_config.json --shape_dict_json C:/Users/Rajarajeswari/e2_studio/work/ruhmi-framework-mcu-release-2025-06-30/application_examples/face_detection/face_detection/best_model_tl_270/conversion_tool_settings/best_model_tl_270.tflite_input_shape.json ]
+2025-10-29 11:19:36,961 [INFO] (environment_check.py #245, exec_environment_check): Execute environment check ...
+2025-10-29 11:19:37,222 [DEBUG] (__init__.py #342, wrapper): matplotlib data path: C:\Users\Rajarajeswari\work\.venv\lib\site-packages\matplotlib\mpl-data
+2025-10-29 11:19:37,227 [DEBUG] (__init__.py #342, wrapper): CONFIGDIR=C:\Users\Rajarajeswari\.matplotlib
+2025-10-29 11:19:37,229 [DEBUG] (__init__.py #1557, <module>): interactive is False
+2025-10-29 11:19:37,229 [DEBUG] (__init__.py #1558, <module>): platform is win32
+2025-10-29 11:19:37,290 [DEBUG] (__init__.py #342, wrapper): CACHEDIR=C:\Users\Rajarajeswari\.matplotlib
+2025-10-29 11:19:37,293 [DEBUG] (font_manager.py #1635, _load_fontmanager): Using fontManager instance from C:\Users\Rajarajeswari\.matplotlib\fontlist-v390.json
+2025-10-29 11:19:37,885 [INFO] (environment_check.py #189, _check_python_deps_for_windows): mera version 2.4.0+pkg.179 released on 2025-06-20
+2025-10-29 11:19:37,893 [INFO] (environment_check.py #175, _check_python_package_and_version): 'mera' version 2.4.0+pkg.179 is installed.
+2025-10-29 11:19:37,894 [INFO] (environment_check.py #175, _check_python_package_and_version): 'ethos-u-vela' version 4.2.0 is installed.
+2025-10-29 11:19:37,894 [INFO] (environment_check.py #175, _check_python_package_and_version): 'tflite' version 2.18.0 is installed.
+2025-10-29 11:19:37,895 [INFO] (environment_check.py #175, _check_python_package_and_version): 'onnx' version 1.17.0 is installed.
+2025-10-29 11:19:37,897 [INFO] (environment_check.py #175, _check_python_package_and_version): 'typing_extensions' version 4.5.0 is installed.
+2025-10-29 11:19:37,904 [INFO] (quantize_model.py #456, main): Arguments: Namespace(framework='tflite', input_model='C:\\Users\\Rajarajeswari\\Desktop\\wheat_classification_models\\best_model_tl_270.tflite', output_dir='C:/Users/Rajarajeswari/e2_studio/work/ruhmi-framework-mcu-release-2025-06-30/application_examples/face_detection/face_detection/best_model_tl_270/quantized', quant_config_json='C:/Users/Rajarajeswari/e2_studio/work/ruhmi-framework-mcu-release-2025-06-30/application_examples/face_detection/face_detection/best_model_tl_270/conversion_tool_settings/best_model_tl_270.tflite_quant_config.json', shape_dict_json='C:/Users/Rajarajeswari/e2_studio/work/ruhmi-framework-mcu-release-2025-06-30/application_examples/face_detection/face_detection/best_model_tl_270/conversion_tool_settings/best_model_tl_270.tflite_input_shape.json')
+Variable container does not have anything...
+2025-10-29 11:19:37,905 [INFO] (quantize_model.py #476, main): Using Device Platform: ALT2
+2025-10-29 11:19:37,905 [INFO] (quantize_model.py #385, quantize): Running MERA quantization ...
+2025-10-29 11:19:37,908 [DEBUG] (deploy_project.py #174, pushd): (pushd) Running in model
+2025-10-29 11:19:37,909 [DEBUG] (utils.py #21, cmd): Running command 'C:\Users\Rajarajeswari\work\.venv\Lib\site-packages\mera\bin_utils\fe_tflite_cli --io_desc_input C:\Users\Rajarajeswari\Desktop\wheat_classification_models\best_model_tl_270.tflite --io_desc_result C:\Users\RAJARA~1\AppData\Local\Temp\tmpb2f__qyl\tempfile'
+2025-10-29 11:19:37,970 [DEBUG] (deploy_project.py #147, save_artifact): Saved json artifact 'input_desc.json' into C:\Users\Rajarajeswari\e2_studio\work\ruhmi-framework-mcu-release-2025-06-30\application_examples\face_detection\face_detection\best_model_tl_270\quantized\model
+2025-10-29 11:19:37,970 [DEBUG] (deploy_project.py #181, popd): (popd) cwd is now C:\Users\Rajarajeswari\e2_studio\work\ruhmi-framework-mcu-release-2025-06-30\application_examples\face_detection\face_detection\best_model_tl_270\quantized
+2025-10-29 11:19:37,971 [INFO] (quantize_model.py #86, generate_random_data): Generate sample images with npy extension to temp_dir='C:\\Users\\RAJARA~1\\AppData\\Local\\Temp\\tmpa8fk0ajm'...
+2025-10-29 11:19:37,988 [INFO] (quantize_model.py #153, glob_calibration_data_file): Calibration data size: 5
+2025-10-29 11:19:37,988 [INFO] (quantize_model.py #163, glob_calibration_data_file): Updated: {'skip_preprocess': 'False', 'num_calibrate_samples': 5, 'calibrate_method': 'MinMax', 'percentile_value': 99.999, 'quant_options': '', 'drp_compiler_version': '100', 'cpu_data_type': 'float16', 'nodes': [{'name': 'serving_default_input:0', 'calibrate_sample_dir': 'C:\\Users\\RAJARA~1\\AppData\\Local\\Temp\\tmpa8fk0ajm', 'mean': [0.0], 'std': [1.0], 'file_list': array([WindowsPath('C:/Users/RAJARA~1/AppData/Local/Temp/tmpa8fk0ajm/rand0.npy'),
+       WindowsPath('C:/Users/RAJARA~1/AppData/Local/Temp/tmpa8fk0ajm/rand3.npy'),
+       WindowsPath('C:/Users/RAJARA~1/AppData/Local/Temp/tmpa8fk0ajm/rand4.npy'),
+       WindowsPath('C:/Users/RAJARA~1/AppData/Local/Temp/tmpa8fk0ajm/rand1.npy'),
+       WindowsPath('C:/Users/RAJARA~1/AppData/Local/Temp/tmpa8fk0ajm/rand2.npy')],
+      dtype=object)}], 'node': [{'name': 'serving_default_input:0', 'calibrate_sample_dir': 'C:\\Users\\RAJARA~1\\AppData\\Local\\Temp\\tmpa8fk0ajm', 'mean': [0.0], 'std': [1.0], 'file_list': array([WindowsPath('C:/Users/RAJARA~1/AppData/Local/Temp/tmpa8fk0ajm/rand0.npy'),
+       WindowsPath('C:/Users/RAJARA~1/AppData/Local/Temp/tmpa8fk0ajm/rand3.npy'),
+       WindowsPath('C:/Users/RAJARA~1/AppData/Local/Temp/tmpa8fk0ajm/rand4.npy'),
+       WindowsPath('C:/Users/RAJARA~1/AppData/Local/Temp/tmpa8fk0ajm/rand1.npy'),
+       WindowsPath('C:/Users/RAJARA~1/AppData/Local/Temp/tmpa8fk0ajm/rand2.npy')],
+      dtype=object)}]}
+2025-10-29 11:19:37,989 [INFO] (quantize_model.py #195, read_calibration_data): Load C:\Users\RAJARA~1\AppData\Local\Temp\tmpa8fk0ajm\rand0.npy...
+2025-10-29 11:19:37,989 [WARNING] (quantize_model.py #199, read_calibration_data): No preprocessing functions are applied to this file: C:\Users\RAJARA~1\AppData\Local\Temp\tmpa8fk0ajm\rand0.npy
+2025-10-29 11:19:37,991 [INFO] (quantize_model.py #195, read_calibration_data): Load C:\Users\RAJARA~1\AppData\Local\Temp\tmpa8fk0ajm\rand3.npy...
+2025-10-29 11:19:37,991 [WARNING] (quantize_model.py #199, read_calibration_data): No preprocessing functions are applied to this file: C:\Users\RAJARA~1\AppData\Local\Temp\tmpa8fk0ajm\rand3.npy
+2025-10-29 11:19:37,992 [INFO] (quantize_model.py #195, read_calibration_data): Load C:\Users\RAJARA~1\AppData\Local\Temp\tmpa8fk0ajm\rand4.npy...
+2025-10-29 11:19:37,992 [WARNING] (quantize_model.py #199, read_calibration_data): No preprocessing functions are applied to this file: C:\Users\RAJARA~1\AppData\Local\Temp\tmpa8fk0ajm\rand4.npy
+2025-10-29 11:19:37,993 [INFO] (quantize_model.py #195, read_calibration_data): Load C:\Users\RAJARA~1\AppData\Local\Temp\tmpa8fk0ajm\rand1.npy...
+2025-10-29 11:19:37,993 [WARNING] (quantize_model.py #199, read_calibration_data): No preprocessing functions are applied to this file: C:\Users\RAJARA~1\AppData\Local\Temp\tmpa8fk0ajm\rand1.npy
+2025-10-29 11:19:37,994 [INFO] (quantize_model.py #195, read_calibration_data): Load C:\Users\RAJARA~1\AppData\Local\Temp\tmpa8fk0ajm\rand2.npy...
+2025-10-29 11:19:37,994 [WARNING] (quantize_model.py #199, read_calibration_data): No preprocessing functions are applied to this file: C:\Users\RAJARA~1\AppData\Local\Temp\tmpa8fk0ajm\rand2.npy
+2025-10-29 11:19:37,995 [INFO] (deploy.py #236, deploy):  *** mera v2.4.0+pkg.179 ***
+2025-10-29 11:19:37,995 [INFO] (deploy.py #237, deploy): Starting deployment of model 'best_model_tl_270'...
+2025-10-29 11:19:37,996 [DEBUG] (deploy_project.py #174, pushd): (pushd) Running in build
+2025-10-29 11:19:37,996 [DEBUG] (deploy_project.py #174, pushd): (pushd) Running in MERAInterpreter
+2025-10-29 11:19:38,000 [DEBUG] (deploy_project.py #147, save_artifact): Saved json artifact 'deploy_cfg.json' into C:\Users\Rajarajeswari\e2_studio\work\ruhmi-framework-mcu-release-2025-06-30\application_examples\face_detection\face_detection\best_model_tl_270\quantized\build\MERAInterpreter
+2025-10-29 11:19:38,001 [DEBUG] (utils.py #21, cmd): Running command 'C:\Users\Rajarajeswari\work\.venv\Lib\site-packages\mera\bin_utils\fe_tflite_cli C:\Users\Rajarajeswari\e2_studio\work\ruhmi-framework-mcu-release-2025-06-30\application_examples\face_detection\face_detection\best_model_tl_270\quantized\build\MERAInterpreter\deploy_cfg.json'
+2025-10-29 11:19:38,185 [DEBUG] (deploy_project.py #147, save_artifact): Saved json artifact 'qtz_conf.json' into C:\Users\Rajarajeswari\e2_studio\work\ruhmi-framework-mcu-release-2025-06-30\application_examples\face_detection\face_detection\best_model_tl_270\quantized\build\MERAInterpreter
+[2025-10-29 11:19:38.207] [info] Setting up observers
+[2025-10-29 11:19:38.208] [info] Quantizer Ready
+2025-10-29 11:19:38,207 [INFO] (mera_quantizer.py #618, __init__): Model ready for quantization
+2025-10-29 11:19:38,207 [INFO] (mera_quantizer.py #678, __run_samples_core): Running model calibration with 5 samples ...
+[2025-10-29 11:19:38.049] [info] Loading and converting TFLite model ... 
+[2025-10-29 11:19:38.050] [info] TFLite Model Version: 3
+[2025-10-29 11:19:38.108] [info] Converting to canonical ...
+[2025-10-29 11:19:38.155] [info] Converting to target IR ...
+
+Running calibration:   0%|[33m                                               [0m| 0/5 [00:00<?,? samples/s][0m
+Running calibration:  20%|[33m#######8                               [0m| 1/5 [00:00<00:00, 9.72 samples/s][0m
+Running calibration:  60%|[33m#######################4               [0m| 3/5 [00:00<00:00,11.92 samples/s][0m
+Running calibration: 100%|[33m#######################################[0m| 5/5 [00:00<00:00,12.10 samples/s][0m
+Running calibration: 100%|[33m#######################################[0m| 5/5 [00:00<00:00,11.89 samples/s][0m
+[2025-10-29 11:19:38.703] [info] All recipes applied successfully
+[2025-10-29 11:19:38.703] [info] All nodes checked and transformed
+2025-10-29 11:19:38,774 [INFO] (quantize_model.py #485, main): SUCCESS, saved at C:\Users\Rajarajeswari\e2_studio\work\ruhmi-framework-mcu-release-2025-06-30\application_examples\face_detection\face_detection\best_model_tl_270\quantized\model.mera
+Model param post-quantization report:
+  Original size:    244.4KB (61.1K params)
+  Transformed size: 60.1KB (56.2K params)
+  Not transformed size: 19.6KB (4.9K)
+  Transform ratio: 3.74
+╒═══════════════════╤═════════════╤═════════════╕
+│ Node Class        │ # Float32   │ # Int8      │
+╞═══════════════════╪═════════════╪═════════════╡
+│ TFLiteQConv2dBias │ 0           │ 25 (60.1KB) │
+│ Var               │ 1           │ 0           │
+│ TFLiteRelu        │ 0           │ 23          │
+│ TFLiteMaxPool     │ 0           │ 5           │
+│ TOTAL             │ 1 (0.0B)    │ 53 (60.1KB) │
+╘═══════════════════╧═════════════╧═════════════╛
+[INFO] Success to execute the command

@@ -1,0 +1,5890 @@
+{
+  "subgraphs": [
+    {
+      "nodes": [
+        {
+          "attributes": {},
+          "input_names": {},
+          "op_name": "Int32VecConstant",
+          "output": {
+            "dt": "Int32",
+            "layout": "C",
+            "name": "FloatVecConstant_70000_10238",
+            "shape": [
+              16
+            ]
+          }
+        },
+        {
+          "attributes": {},
+          "input_names": {},
+          "op_name": "Int32VecConstant",
+          "output": {
+            "dt": "Int32",
+            "layout": "C",
+            "name": "FloatVecConstant_70001_10128",
+            "shape": [
+              16
+            ]
+          }
+        },
+        {
+          "attributes": {},
+          "input_names": {},
+          "op_name": "Int32VecConstant",
+          "output": {
+            "dt": "Int32",
+            "layout": "C",
+            "name": "FloatVecConstant_70002_10133",
+            "shape": [
+              24
+            ]
+          }
+        },
+        {
+          "attributes": {},
+          "input_names": {},
+          "op_name": "Int32VecConstant",
+          "output": {
+            "dt": "Int32",
+            "layout": "C",
+            "name": "FloatVecConstant_70003_10168",
+            "shape": [
+              24
+            ]
+          }
+        },
+        {
+          "attributes": {},
+          "input_names": {},
+          "op_name": "Int32VecConstant",
+          "output": {
+            "dt": "Int32",
+            "layout": "C",
+            "name": "FloatVecConstant_70004_10173",
+            "shape": [
+              24
+            ]
+          }
+        },
+        {
+          "attributes": {},
+          "input_names": {},
+          "op_name": "Int32VecConstant",
+          "output": {
+            "dt": "Int32",
+            "layout": "C",
+            "name": "FloatVecConstant_70005_10138",
+            "shape": [
+              24
+            ]
+          }
+        },
+        {
+          "attributes": {},
+          "input_names": {},
+          "op_name": "Int32VecConstant",
+          "output": {
+            "dt": "Int32",
+            "layout": "C",
+            "name": "FloatVecConstant_70006_10143",
+            "shape": [
+              32
+            ]
+          }
+        },
+        {
+          "attributes": {},
+          "input_names": {},
+          "op_name": "Int32VecConstant",
+          "output": {
+            "dt": "Int32",
+            "layout": "C",
+            "name": "FloatVecConstant_70007_10178",
+            "shape": [
+              32
+            ]
+          }
+        },
+        {
+          "attributes": {},
+          "input_names": {},
+          "op_name": "Int32VecConstant",
+          "output": {
+            "dt": "Int32",
+            "layout": "C",
+            "name": "FloatVecConstant_70008_10183",
+            "shape": [
+              32
+            ]
+          }
+        },
+        {
+          "attributes": {},
+          "input_names": {},
+          "op_name": "Int32VecConstant",
+          "output": {
+            "dt": "Int32",
+            "layout": "C",
+            "name": "FloatVecConstant_70009_10148",
+            "shape": [
+              32
+            ]
+          }
+        },
+        {
+          "attributes": {},
+          "input_names": {},
+          "op_name": "Int32VecConstant",
+          "output": {
+            "dt": "Int32",
+            "layout": "C",
+            "name": "FloatVecConstant_70010_10153",
+            "shape": [
+              48
+            ]
+          }
+        },
+        {
+          "attributes": {},
+          "input_names": {},
+          "op_name": "Int32VecConstant",
+          "output": {
+            "dt": "Int32",
+            "layout": "C",
+            "name": "FloatVecConstant_70011_10188",
+            "shape": [
+              48
+            ]
+          }
+        },
+        {
+          "attributes": {},
+          "input_names": {},
+          "op_name": "Int32VecConstant",
+          "output": {
+            "dt": "Int32",
+            "layout": "C",
+            "name": "FloatVecConstant_70012_10193",
+            "shape": [
+              48
+            ]
+          }
+        },
+        {
+          "attributes": {},
+          "input_names": {},
+          "op_name": "Int32VecConstant",
+          "output": {
+            "dt": "Int32",
+            "layout": "C",
+            "name": "FloatVecConstant_70013_10158",
+            "shape": [
+              48
+            ]
+          }
+        },
+        {
+          "attributes": {},
+          "input_names": {},
+          "op_name": "Int32VecConstant",
+          "output": {
+            "dt": "Int32",
+            "layout": "C",
+            "name": "FloatVecConstant_70014_10163",
+            "shape": [
+              64
+            ]
+          }
+        },
+        {
+          "attributes": {},
+          "input_names": {},
+          "op_name": "Int32VecConstant",
+          "output": {
+            "dt": "Int32",
+            "layout": "C",
+            "name": "FloatVecConstant_70015_10198",
+            "shape": [
+              64
+            ]
+          }
+        },
+        {
+          "attributes": {},
+          "input_names": {},
+          "op_name": "Int32VecConstant",
+          "output": {
+            "dt": "Int32",
+            "layout": "C",
+            "name": "FloatVecConstant_70016_10203",
+            "shape": [
+              64
+            ]
+          }
+        },
+        {
+          "attributes": {},
+          "input_names": {},
+          "op_name": "Int32VecConstant",
+          "output": {
+            "dt": "Int32",
+            "layout": "C",
+            "name": "FloatVecConstant_70017_10208",
+            "shape": [
+              64
+            ]
+          }
+        },
+        {
+          "attributes": {},
+          "input_names": {},
+          "op_name": "Int32VecConstant",
+          "output": {
+            "dt": "Int32",
+            "layout": "C",
+            "name": "FloatVecConstant_70018_10213",
+            "shape": [
+              128
+            ]
+          }
+        },
+        {
+          "attributes": {},
+          "input_names": {},
+          "op_name": "Int32VecConstant",
+          "output": {
+            "dt": "Int32",
+            "layout": "C",
+            "name": "FloatVecConstant_70019_10228",
+            "shape": [
+              128
+            ]
+          }
+        },
+        {
+          "attributes": {},
+          "input_names": {},
+          "op_name": "Int32VecConstant",
+          "output": {
+            "dt": "Int32",
+            "layout": "C",
+            "name": "FloatVecConstant_70020_10233",
+            "shape": [
+              128
+            ]
+          }
+        },
+        {
+          "attributes": {},
+          "input_names": {},
+          "op_name": "Int32VecConstant",
+          "output": {
+            "dt": "Int32",
+            "layout": "C",
+            "name": "FloatVecConstant_70021_10218",
+            "shape": [
+              64
+            ]
+          }
+        },
+        {
+          "attributes": {},
+          "input_names": {},
+          "op_name": "Int32VecConstant",
+          "output": {
+            "dt": "Int32",
+            "layout": "C",
+            "name": "FloatVecConstant_70022_10223",
+            "shape": [
+              96
+            ]
+          }
+        },
+        {
+          "attributes": {},
+          "input_names": {},
+          "op_name": "FloatVecConstant",
+          "output": {
+            "dt": "Float32",
+            "layout": "OHWI",
+            "name": "FloatVecConstant_70023",
+            "shape": [
+              1,
+              3,
+              3,
+              16
+            ]
+          }
+        },
+        {
+          "attributes": {},
+          "input_names": {},
+          "op_name": "Int8VecConstant",
+          "output": {
+            "dt": "Int8",
+            "layout": "OHWI",
+            "name": "FloatVecConstant_70023_transposed_70087_10126",
+            "shape": [
+              1,
+              3,
+              3,
+              16
+            ]
+          }
+        },
+        {
+          "attributes": {},
+          "input_names": {},
+          "op_name": "FloatVecConstant",
+          "output": {
+            "dt": "Float32",
+            "layout": "OHWI",
+            "name": "FloatVecConstant_70024",
+            "shape": [
+              1,
+              3,
+              3,
+              24
+            ]
+          }
+        },
+        {
+          "attributes": {},
+          "input_names": {},
+          "op_name": "Int8VecConstant",
+          "output": {
+            "dt": "Int8",
+            "layout": "OHWI",
+            "name": "FloatVecConstant_70024_transposed_70107_10166",
+            "shape": [
+              1,
+              3,
+              3,
+              24
+            ]
+          }
+        },
+        {
+          "attributes": {},
+          "input_names": {},
+          "op_name": "FloatVecConstant",
+          "output": {
+            "dt": "Float32",
+            "layout": "OHWI",
+            "name": "FloatVecConstant_70025",
+            "shape": [
+              1,
+              3,
+              3,
+              24
+            ]
+          }
+        },
+        {
+          "attributes": {},
+          "input_names": {},
+          "op_name": "Int8VecConstant",
+          "output": {
+            "dt": "Int8",
+            "layout": "OHWI",
+            "name": "FloatVecConstant_70025_transposed_70092_10136",
+            "shape": [
+              1,
+              3,
+              3,
+              24
+            ]
+          }
+        },
+        {
+          "attributes": {},
+          "input_names": {},
+          "op_name": "FloatVecConstant",
+          "output": {
+            "dt": "Float32",
+            "layout": "OHWI",
+            "name": "FloatVecConstant_70026",
+            "shape": [
+              1,
+              3,
+              3,
+              32
+            ]
+          }
+        },
+        {
+          "attributes": {},
+          "input_names": {},
+          "op_name": "Int8VecConstant",
+          "output": {
+            "dt": "Int8",
+            "layout": "OHWI",
+            "name": "FloatVecConstant_70026_transposed_70112_10176",
+            "shape": [
+              1,
+              3,
+              3,
+              32
+            ]
+          }
+        },
+        {
+          "attributes": {},
+          "input_names": {},
+          "op_name": "FloatVecConstant",
+          "output": {
+            "dt": "Float32",
+            "layout": "OHWI",
+            "name": "FloatVecConstant_70027",
+            "shape": [
+              1,
+              3,
+              3,
+              32
+            ]
+          }
+        },
+        {
+          "attributes": {},
+          "input_names": {},
+          "op_name": "Int8VecConstant",
+          "output": {
+            "dt": "Int8",
+            "layout": "OHWI",
+            "name": "FloatVecConstant_70027_transposed_70097_10146",
+            "shape": [
+              1,
+              3,
+              3,
+              32
+            ]
+          }
+        },
+        {
+          "attributes": {},
+          "input_names": {},
+          "op_name": "FloatVecConstant",
+          "output": {
+            "dt": "Float32",
+            "layout": "OHWI",
+            "name": "FloatVecConstant_70028",
+            "shape": [
+              1,
+              3,
+              3,
+              48
+            ]
+          }
+        },
+        {
+          "attributes": {},
+          "input_names": {},
+          "op_name": "Int8VecConstant",
+          "output": {
+            "dt": "Int8",
+            "layout": "OHWI",
+            "name": "FloatVecConstant_70028_transposed_70117_10186",
+            "shape": [
+              1,
+              3,
+              3,
+              48
+            ]
+          }
+        },
+        {
+          "attributes": {},
+          "input_names": {},
+          "op_name": "FloatVecConstant",
+          "output": {
+            "dt": "Float32",
+            "layout": "OHWI",
+            "name": "FloatVecConstant_70029",
+            "shape": [
+              1,
+              3,
+              3,
+              48
+            ]
+          }
+        },
+        {
+          "attributes": {},
+          "input_names": {},
+          "op_name": "Int8VecConstant",
+          "output": {
+            "dt": "Int8",
+            "layout": "OHWI",
+            "name": "FloatVecConstant_70029_transposed_70102_10156",
+            "shape": [
+              1,
+              3,
+              3,
+              48
+            ]
+          }
+        },
+        {
+          "attributes": {},
+          "input_names": {},
+          "op_name": "FloatVecConstant",
+          "output": {
+            "dt": "Float32",
+            "layout": "OHWI",
+            "name": "FloatVecConstant_70030",
+            "shape": [
+              1,
+              3,
+              3,
+              64
+            ]
+          }
+        },
+        {
+          "attributes": {},
+          "input_names": {},
+          "op_name": "Int8VecConstant",
+          "output": {
+            "dt": "Int8",
+            "layout": "OHWI",
+            "name": "FloatVecConstant_70030_transposed_70122_10196",
+            "shape": [
+              1,
+              3,
+              3,
+              64
+            ]
+          }
+        },
+        {
+          "attributes": {},
+          "input_names": {},
+          "op_name": "FloatVecConstant",
+          "output": {
+            "dt": "Float32",
+            "layout": "OHWI",
+            "name": "FloatVecConstant_70031",
+            "shape": [
+              1,
+              3,
+              3,
+              64
+            ]
+          }
+        },
+        {
+          "attributes": {},
+          "input_names": {},
+          "op_name": "Int8VecConstant",
+          "output": {
+            "dt": "Int8",
+            "layout": "OHWI",
+            "name": "FloatVecConstant_70031_transposed_70127_10206",
+            "shape": [
+              1,
+              3,
+              3,
+              64
+            ]
+          }
+        },
+        {
+          "attributes": {},
+          "input_names": {},
+          "op_name": "FloatVecConstant",
+          "output": {
+            "dt": "Float32",
+            "layout": "OHWI",
+            "name": "FloatVecConstant_70032",
+            "shape": [
+              1,
+              3,
+              3,
+              128
+            ]
+          }
+        },
+        {
+          "attributes": {},
+          "input_names": {},
+          "op_name": "Int8VecConstant",
+          "output": {
+            "dt": "Int8",
+            "layout": "OHWI",
+            "name": "FloatVecConstant_70032_transposed_70137_10226",
+            "shape": [
+              1,
+              3,
+              3,
+              128
+            ]
+          }
+        },
+        {
+          "attributes": {},
+          "input_names": {},
+          "op_name": "Int32VecConstant",
+          "output": {
+            "dt": "Int32",
+            "layout": "C",
+            "name": "FloatVecConstant_70033_10123",
+            "shape": [
+              24
+            ]
+          }
+        },
+        {
+          "attributes": {},
+          "input_names": {},
+          "op_name": "FloatVecConstant",
+          "output": {
+            "dt": "Float32",
+            "layout": "OHWI",
+            "name": "FloatVecConstant_70034",
+            "shape": [
+              1,
+              3,
+              3,
+              64
+            ]
+          }
+        },
+        {
+          "attributes": {},
+          "input_names": {},
+          "op_name": "Int8VecConstant",
+          "output": {
+            "dt": "Int8",
+            "layout": "OHWI",
+            "name": "FloatVecConstant_70034_transposed_70132_10216",
+            "shape": [
+              1,
+              3,
+              3,
+              64
+            ]
+          }
+        },
+        {
+          "attributes": {},
+          "input_names": {},
+          "op_name": "Int32VecConstant",
+          "output": {
+            "dt": "Int32",
+            "layout": "C",
+            "name": "FloatVecConstant_70035_10118",
+            "shape": [
+              24
+            ]
+          }
+        },
+        {
+          "attributes": {},
+          "input_names": {},
+          "op_name": "Int8VecConstant",
+          "output": {
+            "dt": "Int8",
+            "layout": "OHWI",
+            "name": "FloatVecConstant_70036_10236",
+            "shape": [
+              16,
+              3,
+              3,
+              1
+            ]
+          }
+        },
+        {
+          "attributes": {},
+          "input_names": {},
+          "op_name": "Int8VecConstant",
+          "output": {
+            "dt": "Int8",
+            "layout": "OHWI",
+            "name": "FloatVecConstant_70037_10131",
+            "shape": [
+              24,
+              1,
+              1,
+              16
+            ]
+          }
+        },
+        {
+          "attributes": {},
+          "input_names": {},
+          "op_name": "Int8VecConstant",
+          "output": {
+            "dt": "Int8",
+            "layout": "OHWI",
+            "name": "FloatVecConstant_70038_10171",
+            "shape": [
+              24,
+              1,
+              1,
+              24
+            ]
+          }
+        },
+        {
+          "attributes": {},
+          "input_names": {},
+          "op_name": "Int8VecConstant",
+          "output": {
+            "dt": "Int8",
+            "layout": "OHWI",
+            "name": "FloatVecConstant_70039_10141",
+            "shape": [
+              32,
+              1,
+              1,
+              24
+            ]
+          }
+        },
+        {
+          "attributes": {},
+          "input_names": {},
+          "op_name": "Int8VecConstant",
+          "output": {
+            "dt": "Int8",
+            "layout": "OHWI",
+            "name": "FloatVecConstant_70040_10181",
+            "shape": [
+              32,
+              1,
+              1,
+              32
+            ]
+          }
+        },
+        {
+          "attributes": {},
+          "input_names": {},
+          "op_name": "Int8VecConstant",
+          "output": {
+            "dt": "Int8",
+            "layout": "OHWI",
+            "name": "FloatVecConstant_70041_10151",
+            "shape": [
+              48,
+              1,
+              1,
+              32
+            ]
+          }
+        },
+        {
+          "attributes": {},
+          "input_names": {},
+          "op_name": "Int8VecConstant",
+          "output": {
+            "dt": "Int8",
+            "layout": "OHWI",
+            "name": "FloatVecConstant_70042_10191",
+            "shape": [
+              48,
+              1,
+              1,
+              48
+            ]
+          }
+        },
+        {
+          "attributes": {},
+          "input_names": {},
+          "op_name": "Int8VecConstant",
+          "output": {
+            "dt": "Int8",
+            "layout": "OHWI",
+            "name": "FloatVecConstant_70043_10161",
+            "shape": [
+              64,
+              1,
+              1,
+              48
+            ]
+          }
+        },
+        {
+          "attributes": {},
+          "input_names": {},
+          "op_name": "Int8VecConstant",
+          "output": {
+            "dt": "Int8",
+            "layout": "OHWI",
+            "name": "FloatVecConstant_70044_10201",
+            "shape": [
+              64,
+              1,
+              1,
+              64
+            ]
+          }
+        },
+        {
+          "attributes": {},
+          "input_names": {},
+          "op_name": "Int8VecConstant",
+          "output": {
+            "dt": "Int8",
+            "layout": "OHWI",
+            "name": "FloatVecConstant_70045_10211",
+            "shape": [
+              128,
+              1,
+              1,
+              64
+            ]
+          }
+        },
+        {
+          "attributes": {},
+          "input_names": {},
+          "op_name": "Int8VecConstant",
+          "output": {
+            "dt": "Int8",
+            "layout": "OHWI",
+            "name": "FloatVecConstant_70046_10231",
+            "shape": [
+              128,
+              1,
+              1,
+              128
+            ]
+          }
+        },
+        {
+          "attributes": {},
+          "input_names": {},
+          "op_name": "Int8VecConstant",
+          "output": {
+            "dt": "Int8",
+            "layout": "OHWI",
+            "name": "FloatVecConstant_70047_10121",
+            "shape": [
+              24,
+              1,
+              1,
+              128
+            ]
+          }
+        },
+        {
+          "attributes": {},
+          "input_names": {},
+          "op_name": "Int8VecConstant",
+          "output": {
+            "dt": "Int8",
+            "layout": "OHWI",
+            "name": "FloatVecConstant_70048_10221",
+            "shape": [
+              96,
+              1,
+              1,
+              64
+            ]
+          }
+        },
+        {
+          "attributes": {},
+          "input_names": {},
+          "op_name": "Int8VecConstant",
+          "output": {
+            "dt": "Int8",
+            "layout": "OHWI",
+            "name": "FloatVecConstant_70049_10116",
+            "shape": [
+              24,
+              1,
+              1,
+              96
+            ]
+          }
+        },
+        {
+          "attributes": {},
+          "input_names": {
+            "in_0": {
+              "dt": "Float32",
+              "layout": "NHWC",
+              "name": "StatefulPartitionedCall_1_70076",
+              "shape": [
+                1,
+                6,
+                6,
+                24
+              ]
+            },
+            "in_1": {
+              "dt": "Float32",
+              "layout": "NHWC",
+              "name": "StatefulPartitionedCall_0_70079",
+              "shape": [
+                1,
+                12,
+                12,
+                24
+              ]
+            }
+          },
+          "op_name": "OutputNode",
+          "output": {
+            "dt": "UInt8",
+            "layout": "x",
+            "name": "GraphOutputs",
+            "shape": [
+              1
+            ]
+          }
+        },
+        {
+          "attributes": {},
+          "input_names": {
+            "input": {
+              "dt": "Int8",
+              "layout": "NHWC",
+              "name": "StatefulPartitionedCall_0_70079_10119",
+              "shape": [
+                1,
+                12,
+                12,
+                24
+              ]
+            }
+          },
+          "op_name": "TFLiteDequantize",
+          "output": {
+            "dt": "Float32",
+            "layout": "NHWC",
+            "name": "StatefulPartitionedCall_0_70079",
+            "shape": [
+              1,
+              12,
+              12,
+              24
+            ]
+          }
+        },
+        {
+          "attributes": {},
+          "input_names": {
+            "bias": {
+              "dt": "Int32",
+              "layout": "C",
+              "name": "FloatVecConstant_70035_10118",
+              "shape": [
+                24
+              ]
+            },
+            "input": {
+              "dt": "Int8",
+              "layout": "NHWC",
+              "name": "yolo_ra8p1_tiny_192_f12_refine_pw_relu2_Relu_yolo_ra8p1_tiny_192_f12_refine_pw_bn2_FusedBatchNormV3_yolo_ra8p1_tiny_192_f12_refine_pw_Conv2D_70078_10117",
+              "shape": [
+                1,
+                12,
+                12,
+                96
+              ]
+            },
+            "kernel": {
+              "dt": "Int8",
+              "layout": "OHWI",
+              "name": "FloatVecConstant_70049_10116",
+              "shape": [
+                24,
+                1,
+                1,
+                96
+              ]
+            }
+          },
+          "op_name": "TFLiteQConv2dBias",
+          "output": {
+            "dt": "Int8",
+            "layout": "NHWC",
+            "name": "StatefulPartitionedCall_0_70079_10119",
+            "shape": [
+              1,
+              12,
+              12,
+              24
+            ]
+          }
+        },
+        {
+          "attributes": {},
+          "input_names": {
+            "input": {
+              "dt": "Int8",
+              "layout": "NHWC",
+              "name": "StatefulPartitionedCall_1_70076_10124",
+              "shape": [
+                1,
+                6,
+                6,
+                24
+              ]
+            }
+          },
+          "op_name": "TFLiteDequantize",
+          "output": {
+            "dt": "Float32",
+            "layout": "NHWC",
+            "name": "StatefulPartitionedCall_1_70076",
+            "shape": [
+              1,
+              6,
+              6,
+              24
+            ]
+          }
+        },
+        {
+          "attributes": {},
+          "input_names": {
+            "bias": {
+              "dt": "Int32",
+              "layout": "C",
+              "name": "FloatVecConstant_70033_10123",
+              "shape": [
+                24
+              ]
+            },
+            "input": {
+              "dt": "Int8",
+              "layout": "NHWC",
+              "name": "yolo_ra8p1_tiny_192_f6_refine_pw_relu2_Relu_yolo_ra8p1_tiny_192_f6_refine_pw_bn2_FusedBatchNormV3_yolo_ra8p1_tiny_192_f6_refine_pw_Conv2D_70075_10122",
+              "shape": [
+                1,
+                6,
+                6,
+                128
+              ]
+            },
+            "kernel": {
+              "dt": "Int8",
+              "layout": "OHWI",
+              "name": "FloatVecConstant_70047_10121",
+              "shape": [
+                24,
+                1,
+                1,
+                128
+              ]
+            }
+          },
+          "op_name": "TFLiteQConv2dBias",
+          "output": {
+            "dt": "Int8",
+            "layout": "NHWC",
+            "name": "StatefulPartitionedCall_1_70076_10124",
+            "shape": [
+              1,
+              6,
+              6,
+              24
+            ]
+          }
+        },
+        {
+          "attributes": {},
+          "input_names": {},
+          "op_name": "Var",
+          "output": {
+            "dt": "Float32",
+            "layout": "NHWC",
+            "name": "serving_default_input_0",
+            "shape": [
+              1,
+              192,
+              192,
+              1
+            ]
+          }
+        },
+        {
+          "attributes": {},
+          "input_names": {
+            "input": {
+              "dt": "Float32",
+              "layout": "NHWC",
+              "name": "serving_default_input_0",
+              "shape": [
+                1,
+                192,
+                192,
+                1
+              ]
+            }
+          },
+          "op_name": "TFLiteQuantize",
+          "output": {
+            "dt": "Int8",
+            "layout": "NHWC",
+            "name": "serving_default_input_0_10237",
+            "shape": [
+              1,
+              192,
+              192,
+              1
+            ]
+          }
+        },
+        {
+          "attributes": {},
+          "input_names": {
+            "input": {
+              "dt": "Int8",
+              "layout": "NHWC",
+              "name": "yolo_ra8p1_tiny_192_b1_dw_relu_Relu_yolo_ra8p1_tiny_192_b1_dw_bn_FusedBatchNormV3_yolo_ra8p1_tiny_192_b1_dw_depthwise_70051_10242",
+              "shape": [
+                1,
+                192,
+                192,
+                16
+              ]
+            }
+          },
+          "op_name": "TFLiteDequantize",
+          "output": {
+            "dt": "Float32",
+            "layout": "NHWC",
+            "name": "yolo_ra8p1_tiny_192_b1_dw_relu_Relu_yolo_ra8p1_tiny_192_b1_dw_bn_FusedBatchNormV3_yolo_ra8p1_tiny_192_b1_dw_depthwise_70051",
+            "shape": [
+              1,
+              192,
+              192,
+              16
+            ]
+          }
+        },
+        {
+          "attributes": {},
+          "input_names": {
+            "input": {
+              "dt": "Float32",
+              "layout": "NHWC",
+              "name": "yolo_ra8p1_tiny_192_b1_dw_relu_Relu_yolo_ra8p1_tiny_192_b1_dw_bn_FusedBatchNormV3_yolo_ra8p1_tiny_192_b1_dw_depthwise_70051",
+              "shape": [
+                1,
+                192,
+                192,
+                16
+              ]
+            }
+          },
+          "op_name": "TFLiteQuantize",
+          "output": {
+            "dt": "Int8",
+            "layout": "NHWC",
+            "name": "yolo_ra8p1_tiny_192_b1_dw_relu_Relu_yolo_ra8p1_tiny_192_b1_dw_bn_FusedBatchNormV3_yolo_ra8p1_tiny_192_b1_dw_depthwise_70051_10132",
+            "shape": [
+              1,
+              192,
+              192,
+              16
+            ]
+          }
+        },
+        {
+          "attributes": {},
+          "input_names": {
+            "input": {
+              "dt": "Int8",
+              "layout": "NHWC",
+              "name": "yolo_ra8p1_tiny_192_b1_dw_relu_Relu_yolo_ra8p1_tiny_192_b1_dw_bn_FusedBatchNormV3_yolo_ra8p1_tiny_192_b1_dw_depthwise_70051_70088_10241",
+              "shape": [
+                1,
+                192,
+                192,
+                16
+              ]
+            }
+          },
+          "op_name": "TFLiteRelu",
+          "output": {
+            "dt": "Int8",
+            "layout": "NHWC",
+            "name": "yolo_ra8p1_tiny_192_b1_dw_relu_Relu_yolo_ra8p1_tiny_192_b1_dw_bn_FusedBatchNormV3_yolo_ra8p1_tiny_192_b1_dw_depthwise_70051_10242",
+            "shape": [
+              1,
+              192,
+              192,
+              16
+            ]
+          }
+        },
+        {
+          "attributes": {},
+          "input_names": {
+            "input": {
+              "dt": "Int8",
+              "layout": "NHWC",
+              "name": "yolo_ra8p1_tiny_192_b1_dw_relu_Relu_yolo_ra8p1_tiny_192_b1_dw_bn_FusedBatchNormV3_yolo_ra8p1_tiny_192_b1_dw_depthwise_70051_70088_10129",
+              "shape": [
+                1,
+                192,
+                192,
+                16
+              ]
+            }
+          },
+          "op_name": "TFLiteDequantize",
+          "output": {
+            "dt": "Float32",
+            "layout": "NHWC",
+            "name": "yolo_ra8p1_tiny_192_b1_dw_relu_Relu_yolo_ra8p1_tiny_192_b1_dw_bn_FusedBatchNormV3_yolo_ra8p1_tiny_192_b1_dw_depthwise_70051_70088",
+            "shape": [
+              1,
+              192,
+              192,
+              16
+            ]
+          }
+        },
+        {
+          "attributes": {},
+          "input_names": {
+            "bias": {
+              "dt": "Int32",
+              "layout": "C",
+              "name": "FloatVecConstant_70001_10128",
+              "shape": [
+                16
+              ]
+            },
+            "input": {
+              "dt": "Int8",
+              "layout": "NHWC",
+              "name": "yolo_ra8p1_tiny_192_stem_relu_Relu_yolo_ra8p1_tiny_192_stem_bn_FusedBatchNormV3_yolo_ra8p1_tiny_192_b1_dw_depthwise_yolo_ra8p1_tiny_192_stem_conv_Conv2D_70050_10127",
+              "shape": [
+                1,
+                192,
+                192,
+                16
+              ]
+            },
+            "kernel": {
+              "dt": "Int8",
+              "layout": "OHWI",
+              "name": "FloatVecConstant_70023_transposed_70087_10126",
+              "shape": [
+                1,
+                3,
+                3,
+                16
+              ]
+            }
+          },
+          "op_name": "TFLiteQConv2dBias",
+          "output": {
+            "dt": "Int8",
+            "layout": "NHWC",
+            "name": "yolo_ra8p1_tiny_192_b1_dw_relu_Relu_yolo_ra8p1_tiny_192_b1_dw_bn_FusedBatchNormV3_yolo_ra8p1_tiny_192_b1_dw_depthwise_70051_70088_10129",
+            "shape": [
+              1,
+              192,
+              192,
+              16
+            ]
+          }
+        },
+        {
+          "attributes": {},
+          "input_names": {
+            "input": {
+              "dt": "Float32",
+              "layout": "NHWC",
+              "name": "yolo_ra8p1_tiny_192_b1_dw_relu_Relu_yolo_ra8p1_tiny_192_b1_dw_bn_FusedBatchNormV3_yolo_ra8p1_tiny_192_b1_dw_depthwise_70051_70088",
+              "shape": [
+                1,
+                192,
+                192,
+                16
+              ]
+            }
+          },
+          "op_name": "TFLiteQuantize",
+          "output": {
+            "dt": "Int8",
+            "layout": "NHWC",
+            "name": "yolo_ra8p1_tiny_192_b1_dw_relu_Relu_yolo_ra8p1_tiny_192_b1_dw_bn_FusedBatchNormV3_yolo_ra8p1_tiny_192_b1_dw_depthwise_70051_70088_10241",
+            "shape": [
+              1,
+              192,
+              192,
+              16
+            ]
+          }
+        },
+        {
+          "attributes": {},
+          "input_names": {
+            "input": {
+              "dt": "Int8",
+              "layout": "NHWC",
+              "name": "yolo_ra8p1_tiny_192_b1_pw_relu2_Relu_yolo_ra8p1_tiny_192_b1_pw_bn2_FusedBatchNormV3_yolo_ra8p1_tiny_192_det_12x12_conv_Conv2D_yolo_ra8p1_tiny_192_b1_pw_Conv2D_70052_10245",
+              "shape": [
+                1,
+                192,
+                192,
+                24
+              ]
+            }
+          },
+          "op_name": "TFLiteDequantize",
+          "output": {
+            "dt": "Float32",
+            "layout": "NHWC",
+            "name": "yolo_ra8p1_tiny_192_b1_pw_relu2_Relu_yolo_ra8p1_tiny_192_b1_pw_bn2_FusedBatchNormV3_yolo_ra8p1_tiny_192_det_12x12_conv_Conv2D_yolo_ra8p1_tiny_192_b1_pw_Conv2D_70052",
+            "shape": [
+              1,
+              192,
+              192,
+              24
+            ]
+          }
+        },
+        {
+          "attributes": {},
+          "input_names": {
+            "input": {
+              "dt": "Float32",
+              "layout": "NHWC",
+              "name": "yolo_ra8p1_tiny_192_b1_pw_relu2_Relu_yolo_ra8p1_tiny_192_b1_pw_bn2_FusedBatchNormV3_yolo_ra8p1_tiny_192_det_12x12_conv_Conv2D_yolo_ra8p1_tiny_192_b1_pw_Conv2D_70052",
+              "shape": [
+                1,
+                192,
+                192,
+                24
+              ]
+            }
+          },
+          "op_name": "TFLiteQuantize",
+          "output": {
+            "dt": "Int8",
+            "layout": "NHWC",
+            "name": "yolo_ra8p1_tiny_192_b1_pw_relu2_Relu_yolo_ra8p1_tiny_192_b1_pw_bn2_FusedBatchNormV3_yolo_ra8p1_tiny_192_det_12x12_conv_Conv2D_yolo_ra8p1_tiny_192_b1_pw_Conv2D_70052_10167",
+            "shape": [
+              1,
+              192,
+              192,
+              24
+            ]
+          }
+        },
+        {
+          "attributes": {},
+          "input_names": {
+            "input": {
+              "dt": "Int8",
+              "layout": "NHWC",
+              "name": "yolo_ra8p1_tiny_192_b1_pw_relu2_Relu_yolo_ra8p1_tiny_192_b1_pw_bn2_FusedBatchNormV3_yolo_ra8p1_tiny_192_det_12x12_conv_Conv2D_yolo_ra8p1_tiny_192_b1_pw_Conv2D_70052_70090_10244",
+              "shape": [
+                1,
+                192,
+                192,
+                24
+              ]
+            }
+          },
+          "op_name": "TFLiteRelu",
+          "output": {
+            "dt": "Int8",
+            "layout": "NHWC",
+            "name": "yolo_ra8p1_tiny_192_b1_pw_relu2_Relu_yolo_ra8p1_tiny_192_b1_pw_bn2_FusedBatchNormV3_yolo_ra8p1_tiny_192_det_12x12_conv_Conv2D_yolo_ra8p1_tiny_192_b1_pw_Conv2D_70052_10245",
+            "shape": [
+              1,
+              192,
+              192,
+              24
+            ]
+          }
+        },
+        {
+          "attributes": {},
+          "input_names": {
+            "input": {
+              "dt": "Int8",
+              "layout": "NHWC",
+              "name": "yolo_ra8p1_tiny_192_b1_pw_relu2_Relu_yolo_ra8p1_tiny_192_b1_pw_bn2_FusedBatchNormV3_yolo_ra8p1_tiny_192_det_12x12_conv_Conv2D_yolo_ra8p1_tiny_192_b1_pw_Conv2D_70052_70090_10134",
+              "shape": [
+                1,
+                192,
+                192,
+                24
+              ]
+            }
+          },
+          "op_name": "TFLiteDequantize",
+          "output": {
+            "dt": "Float32",
+            "layout": "NHWC",
+            "name": "yolo_ra8p1_tiny_192_b1_pw_relu2_Relu_yolo_ra8p1_tiny_192_b1_pw_bn2_FusedBatchNormV3_yolo_ra8p1_tiny_192_det_12x12_conv_Conv2D_yolo_ra8p1_tiny_192_b1_pw_Conv2D_70052_70090",
+            "shape": [
+              1,
+              192,
+              192,
+              24
+            ]
+          }
+        },
+        {
+          "attributes": {},
+          "input_names": {
+            "bias": {
+              "dt": "Int32",
+              "layout": "C",
+              "name": "FloatVecConstant_70002_10133",
+              "shape": [
+                24
+              ]
+            },
+            "input": {
+              "dt": "Int8",
+              "layout": "NHWC",
+              "name": "yolo_ra8p1_tiny_192_b1_dw_relu_Relu_yolo_ra8p1_tiny_192_b1_dw_bn_FusedBatchNormV3_yolo_ra8p1_tiny_192_b1_dw_depthwise_70051_10132",
+              "shape": [
+                1,
+                192,
+                192,
+                16
+              ]
+            },
+            "kernel": {
+              "dt": "Int8",
+              "layout": "OHWI",
+              "name": "FloatVecConstant_70037_10131",
+              "shape": [
+                24,
+                1,
+                1,
+                16
+              ]
+            }
+          },
+          "op_name": "TFLiteQConv2dBias",
+          "output": {
+            "dt": "Int8",
+            "layout": "NHWC",
+            "name": "yolo_ra8p1_tiny_192_b1_pw_relu2_Relu_yolo_ra8p1_tiny_192_b1_pw_bn2_FusedBatchNormV3_yolo_ra8p1_tiny_192_det_12x12_conv_Conv2D_yolo_ra8p1_tiny_192_b1_pw_Conv2D_70052_70090_10134",
+            "shape": [
+              1,
+              192,
+              192,
+              24
+            ]
+          }
+        },
+        {
+          "attributes": {},
+          "input_names": {
+            "input": {
+              "dt": "Float32",
+              "layout": "NHWC",
+              "name": "yolo_ra8p1_tiny_192_b1_pw_relu2_Relu_yolo_ra8p1_tiny_192_b1_pw_bn2_FusedBatchNormV3_yolo_ra8p1_tiny_192_det_12x12_conv_Conv2D_yolo_ra8p1_tiny_192_b1_pw_Conv2D_70052_70090",
+              "shape": [
+                1,
+                192,
+                192,
+                24
+              ]
+            }
+          },
+          "op_name": "TFLiteQuantize",
+          "output": {
+            "dt": "Int8",
+            "layout": "NHWC",
+            "name": "yolo_ra8p1_tiny_192_b1_pw_relu2_Relu_yolo_ra8p1_tiny_192_b1_pw_bn2_FusedBatchNormV3_yolo_ra8p1_tiny_192_det_12x12_conv_Conv2D_yolo_ra8p1_tiny_192_b1_pw_Conv2D_70052_70090_10244",
+            "shape": [
+              1,
+              192,
+              192,
+              24
+            ]
+          }
+        },
+        {
+          "attributes": {},
+          "input_names": {
+            "input": {
+              "dt": "Int8",
+              "layout": "NHWC",
+              "name": "yolo_ra8p1_tiny_192_b2_dw_relu_Relu_yolo_ra8p1_tiny_192_b2_dw_bn_FusedBatchNormV3_yolo_ra8p1_tiny_192_det_12x12_conv_Conv2D_yolo_ra8p1_tiny_192_b2_dw_depthwise_70056_10248",
+              "shape": [
+                1,
+                96,
+                96,
+                24
+              ]
+            }
+          },
+          "op_name": "TFLiteDequantize",
+          "output": {
+            "dt": "Float32",
+            "layout": "NHWC",
+            "name": "yolo_ra8p1_tiny_192_b2_dw_relu_Relu_yolo_ra8p1_tiny_192_b2_dw_bn_FusedBatchNormV3_yolo_ra8p1_tiny_192_det_12x12_conv_Conv2D_yolo_ra8p1_tiny_192_b2_dw_depthwise_70056",
+            "shape": [
+              1,
+              96,
+              96,
+              24
+            ]
+          }
+        },
+        {
+          "attributes": {},
+          "input_names": {
+            "input": {
+              "dt": "Float32",
+              "layout": "NHWC",
+              "name": "yolo_ra8p1_tiny_192_b2_dw_relu_Relu_yolo_ra8p1_tiny_192_b2_dw_bn_FusedBatchNormV3_yolo_ra8p1_tiny_192_det_12x12_conv_Conv2D_yolo_ra8p1_tiny_192_b2_dw_depthwise_70056",
+              "shape": [
+                1,
+                96,
+                96,
+                24
+              ]
+            }
+          },
+          "op_name": "TFLiteQuantize",
+          "output": {
+            "dt": "Int8",
+            "layout": "NHWC",
+            "name": "yolo_ra8p1_tiny_192_b2_dw_relu_Relu_yolo_ra8p1_tiny_192_b2_dw_bn_FusedBatchNormV3_yolo_ra8p1_tiny_192_det_12x12_conv_Conv2D_yolo_ra8p1_tiny_192_b2_dw_depthwise_70056_10142",
+            "shape": [
+              1,
+              96,
+              96,
+              24
+            ]
+          }
+        },
+        {
+          "attributes": {},
+          "input_names": {
+            "input": {
+              "dt": "Int8",
+              "layout": "NHWC",
+              "name": "yolo_ra8p1_tiny_192_b2_dw_relu_Relu_yolo_ra8p1_tiny_192_b2_dw_bn_FusedBatchNormV3_yolo_ra8p1_tiny_192_det_12x12_conv_Conv2D_yolo_ra8p1_tiny_192_b2_dw_depthwise_70056_70093_10247",
+              "shape": [
+                1,
+                96,
+                96,
+                24
+              ]
+            }
+          },
+          "op_name": "TFLiteRelu",
+          "output": {
+            "dt": "Int8",
+            "layout": "NHWC",
+            "name": "yolo_ra8p1_tiny_192_b2_dw_relu_Relu_yolo_ra8p1_tiny_192_b2_dw_bn_FusedBatchNormV3_yolo_ra8p1_tiny_192_det_12x12_conv_Conv2D_yolo_ra8p1_tiny_192_b2_dw_depthwise_70056_10248",
+            "shape": [
+              1,
+              96,
+              96,
+              24
+            ]
+          }
+        },
+        {
+          "attributes": {},
+          "input_names": {
+            "input": {
+              "dt": "Int8",
+              "layout": "NHWC",
+              "name": "yolo_ra8p1_tiny_192_b2_dw_relu_Relu_yolo_ra8p1_tiny_192_b2_dw_bn_FusedBatchNormV3_yolo_ra8p1_tiny_192_det_12x12_conv_Conv2D_yolo_ra8p1_tiny_192_b2_dw_depthwise_70056_70093_10139",
+              "shape": [
+                1,
+                96,
+                96,
+                24
+              ]
+            }
+          },
+          "op_name": "TFLiteDequantize",
+          "output": {
+            "dt": "Float32",
+            "layout": "NHWC",
+            "name": "yolo_ra8p1_tiny_192_b2_dw_relu_Relu_yolo_ra8p1_tiny_192_b2_dw_bn_FusedBatchNormV3_yolo_ra8p1_tiny_192_det_12x12_conv_Conv2D_yolo_ra8p1_tiny_192_b2_dw_depthwise_70056_70093",
+            "shape": [
+              1,
+              96,
+              96,
+              24
+            ]
+          }
+        },
+        {
+          "attributes": {},
+          "input_names": {
+            "bias": {
+              "dt": "Int32",
+              "layout": "C",
+              "name": "FloatVecConstant_70005_10138",
+              "shape": [
+                24
+              ]
+            },
+            "input": {
+              "dt": "Int8",
+              "layout": "NHWC",
+              "name": "yolo_ra8p1_tiny_192_down1_pool_MaxPool_70055_10137",
+              "shape": [
+                1,
+                96,
+                96,
+                24
+              ]
+            },
+            "kernel": {
+              "dt": "Int8",
+              "layout": "OHWI",
+              "name": "FloatVecConstant_70025_transposed_70092_10136",
+              "shape": [
+                1,
+                3,
+                3,
+                24
+              ]
+            }
+          },
+          "op_name": "TFLiteQConv2dBias",
+          "output": {
+            "dt": "Int8",
+            "layout": "NHWC",
+            "name": "yolo_ra8p1_tiny_192_b2_dw_relu_Relu_yolo_ra8p1_tiny_192_b2_dw_bn_FusedBatchNormV3_yolo_ra8p1_tiny_192_det_12x12_conv_Conv2D_yolo_ra8p1_tiny_192_b2_dw_depthwise_70056_70093_10139",
+            "shape": [
+              1,
+              96,
+              96,
+              24
+            ]
+          }
+        },
+        {
+          "attributes": {},
+          "input_names": {
+            "input": {
+              "dt": "Float32",
+              "layout": "NHWC",
+              "name": "yolo_ra8p1_tiny_192_b2_dw_relu_Relu_yolo_ra8p1_tiny_192_b2_dw_bn_FusedBatchNormV3_yolo_ra8p1_tiny_192_det_12x12_conv_Conv2D_yolo_ra8p1_tiny_192_b2_dw_depthwise_70056_70093",
+              "shape": [
+                1,
+                96,
+                96,
+                24
+              ]
+            }
+          },
+          "op_name": "TFLiteQuantize",
+          "output": {
+            "dt": "Int8",
+            "layout": "NHWC",
+            "name": "yolo_ra8p1_tiny_192_b2_dw_relu_Relu_yolo_ra8p1_tiny_192_b2_dw_bn_FusedBatchNormV3_yolo_ra8p1_tiny_192_det_12x12_conv_Conv2D_yolo_ra8p1_tiny_192_b2_dw_depthwise_70056_70093_10247",
+            "shape": [
+              1,
+              96,
+              96,
+              24
+            ]
+          }
+        },
+        {
+          "attributes": {},
+          "input_names": {
+            "input": {
+              "dt": "Int8",
+              "layout": "NHWC",
+              "name": "yolo_ra8p1_tiny_192_b2_pw_relu2_Relu_yolo_ra8p1_tiny_192_b2_pw_bn2_FusedBatchNormV3_yolo_ra8p1_tiny_192_b3_dw_depthwise_yolo_ra8p1_tiny_192_b2_pw_Conv2D_70057_10251",
+              "shape": [
+                1,
+                96,
+                96,
+                32
+              ]
+            }
+          },
+          "op_name": "TFLiteDequantize",
+          "output": {
+            "dt": "Float32",
+            "layout": "NHWC",
+            "name": "yolo_ra8p1_tiny_192_b2_pw_relu2_Relu_yolo_ra8p1_tiny_192_b2_pw_bn2_FusedBatchNormV3_yolo_ra8p1_tiny_192_b3_dw_depthwise_yolo_ra8p1_tiny_192_b2_pw_Conv2D_70057",
+            "shape": [
+              1,
+              96,
+              96,
+              32
+            ]
+          }
+        },
+        {
+          "attributes": {},
+          "input_names": {
+            "input": {
+              "dt": "Float32",
+              "layout": "NHWC",
+              "name": "yolo_ra8p1_tiny_192_b2_pw_relu2_Relu_yolo_ra8p1_tiny_192_b2_pw_bn2_FusedBatchNormV3_yolo_ra8p1_tiny_192_b3_dw_depthwise_yolo_ra8p1_tiny_192_b2_pw_Conv2D_70057",
+              "shape": [
+                1,
+                96,
+                96,
+                32
+              ]
+            }
+          },
+          "op_name": "TFLiteQuantize",
+          "output": {
+            "dt": "Int8",
+            "layout": "NHWC",
+            "name": "yolo_ra8p1_tiny_192_b2_pw_relu2_Relu_yolo_ra8p1_tiny_192_b2_pw_bn2_FusedBatchNormV3_yolo_ra8p1_tiny_192_b3_dw_depthwise_yolo_ra8p1_tiny_192_b2_pw_Conv2D_70057_10177",
+            "shape": [
+              1,
+              96,
+              96,
+              32
+            ]
+          }
+        },
+        {
+          "attributes": {},
+          "input_names": {
+            "input": {
+              "dt": "Int8",
+              "layout": "NHWC",
+              "name": "yolo_ra8p1_tiny_192_b2_pw_relu2_Relu_yolo_ra8p1_tiny_192_b2_pw_bn2_FusedBatchNormV3_yolo_ra8p1_tiny_192_b3_dw_depthwise_yolo_ra8p1_tiny_192_b2_pw_Conv2D_70057_70095_10250",
+              "shape": [
+                1,
+                96,
+                96,
+                32
+              ]
+            }
+          },
+          "op_name": "TFLiteRelu",
+          "output": {
+            "dt": "Int8",
+            "layout": "NHWC",
+            "name": "yolo_ra8p1_tiny_192_b2_pw_relu2_Relu_yolo_ra8p1_tiny_192_b2_pw_bn2_FusedBatchNormV3_yolo_ra8p1_tiny_192_b3_dw_depthwise_yolo_ra8p1_tiny_192_b2_pw_Conv2D_70057_10251",
+            "shape": [
+              1,
+              96,
+              96,
+              32
+            ]
+          }
+        },
+        {
+          "attributes": {},
+          "input_names": {
+            "input": {
+              "dt": "Int8",
+              "layout": "NHWC",
+              "name": "yolo_ra8p1_tiny_192_b2_pw_relu2_Relu_yolo_ra8p1_tiny_192_b2_pw_bn2_FusedBatchNormV3_yolo_ra8p1_tiny_192_b3_dw_depthwise_yolo_ra8p1_tiny_192_b2_pw_Conv2D_70057_70095_10144",
+              "shape": [
+                1,
+                96,
+                96,
+                32
+              ]
+            }
+          },
+          "op_name": "TFLiteDequantize",
+          "output": {
+            "dt": "Float32",
+            "layout": "NHWC",
+            "name": "yolo_ra8p1_tiny_192_b2_pw_relu2_Relu_yolo_ra8p1_tiny_192_b2_pw_bn2_FusedBatchNormV3_yolo_ra8p1_tiny_192_b3_dw_depthwise_yolo_ra8p1_tiny_192_b2_pw_Conv2D_70057_70095",
+            "shape": [
+              1,
+              96,
+              96,
+              32
+            ]
+          }
+        },
+        {
+          "attributes": {},
+          "input_names": {
+            "bias": {
+              "dt": "Int32",
+              "layout": "C",
+              "name": "FloatVecConstant_70006_10143",
+              "shape": [
+                32
+              ]
+            },
+            "input": {
+              "dt": "Int8",
+              "layout": "NHWC",
+              "name": "yolo_ra8p1_tiny_192_b2_dw_relu_Relu_yolo_ra8p1_tiny_192_b2_dw_bn_FusedBatchNormV3_yolo_ra8p1_tiny_192_det_12x12_conv_Conv2D_yolo_ra8p1_tiny_192_b2_dw_depthwise_70056_10142",
+              "shape": [
+                1,
+                96,
+                96,
+                24
+              ]
+            },
+            "kernel": {
+              "dt": "Int8",
+              "layout": "OHWI",
+              "name": "FloatVecConstant_70039_10141",
+              "shape": [
+                32,
+                1,
+                1,
+                24
+              ]
+            }
+          },
+          "op_name": "TFLiteQConv2dBias",
+          "output": {
+            "dt": "Int8",
+            "layout": "NHWC",
+            "name": "yolo_ra8p1_tiny_192_b2_pw_relu2_Relu_yolo_ra8p1_tiny_192_b2_pw_bn2_FusedBatchNormV3_yolo_ra8p1_tiny_192_b3_dw_depthwise_yolo_ra8p1_tiny_192_b2_pw_Conv2D_70057_70095_10144",
+            "shape": [
+              1,
+              96,
+              96,
+              32
+            ]
+          }
+        },
+        {
+          "attributes": {},
+          "input_names": {
+            "input": {
+              "dt": "Float32",
+              "layout": "NHWC",
+              "name": "yolo_ra8p1_tiny_192_b2_pw_relu2_Relu_yolo_ra8p1_tiny_192_b2_pw_bn2_FusedBatchNormV3_yolo_ra8p1_tiny_192_b3_dw_depthwise_yolo_ra8p1_tiny_192_b2_pw_Conv2D_70057_70095",
+              "shape": [
+                1,
+                96,
+                96,
+                32
+              ]
+            }
+          },
+          "op_name": "TFLiteQuantize",
+          "output": {
+            "dt": "Int8",
+            "layout": "NHWC",
+            "name": "yolo_ra8p1_tiny_192_b2_pw_relu2_Relu_yolo_ra8p1_tiny_192_b2_pw_bn2_FusedBatchNormV3_yolo_ra8p1_tiny_192_b3_dw_depthwise_yolo_ra8p1_tiny_192_b2_pw_Conv2D_70057_70095_10250",
+            "shape": [
+              1,
+              96,
+              96,
+              32
+            ]
+          }
+        },
+        {
+          "attributes": {},
+          "input_names": {
+            "input": {
+              "dt": "Int8",
+              "layout": "NHWC",
+              "name": "yolo_ra8p1_tiny_192_b3_dw_relu_Relu_yolo_ra8p1_tiny_192_b3_dw_bn_FusedBatchNormV3_yolo_ra8p1_tiny_192_b3_dw_depthwise_70061_10254",
+              "shape": [
+                1,
+                48,
+                48,
+                32
+              ]
+            }
+          },
+          "op_name": "TFLiteDequantize",
+          "output": {
+            "dt": "Float32",
+            "layout": "NHWC",
+            "name": "yolo_ra8p1_tiny_192_b3_dw_relu_Relu_yolo_ra8p1_tiny_192_b3_dw_bn_FusedBatchNormV3_yolo_ra8p1_tiny_192_b3_dw_depthwise_70061",
+            "shape": [
+              1,
+              48,
+              48,
+              32
+            ]
+          }
+        },
+        {
+          "attributes": {},
+          "input_names": {
+            "input": {
+              "dt": "Float32",
+              "layout": "NHWC",
+              "name": "yolo_ra8p1_tiny_192_b3_dw_relu_Relu_yolo_ra8p1_tiny_192_b3_dw_bn_FusedBatchNormV3_yolo_ra8p1_tiny_192_b3_dw_depthwise_70061",
+              "shape": [
+                1,
+                48,
+                48,
+                32
+              ]
+            }
+          },
+          "op_name": "TFLiteQuantize",
+          "output": {
+            "dt": "Int8",
+            "layout": "NHWC",
+            "name": "yolo_ra8p1_tiny_192_b3_dw_relu_Relu_yolo_ra8p1_tiny_192_b3_dw_bn_FusedBatchNormV3_yolo_ra8p1_tiny_192_b3_dw_depthwise_70061_10152",
+            "shape": [
+              1,
+              48,
+              48,
+              32
+            ]
+          }
+        },
+        {
+          "attributes": {},
+          "input_names": {
+            "input": {
+              "dt": "Int8",
+              "layout": "NHWC",
+              "name": "yolo_ra8p1_tiny_192_b3_dw_relu_Relu_yolo_ra8p1_tiny_192_b3_dw_bn_FusedBatchNormV3_yolo_ra8p1_tiny_192_b3_dw_depthwise_70061_70098_10253",
+              "shape": [
+                1,
+                48,
+                48,
+                32
+              ]
+            }
+          },
+          "op_name": "TFLiteRelu",
+          "output": {
+            "dt": "Int8",
+            "layout": "NHWC",
+            "name": "yolo_ra8p1_tiny_192_b3_dw_relu_Relu_yolo_ra8p1_tiny_192_b3_dw_bn_FusedBatchNormV3_yolo_ra8p1_tiny_192_b3_dw_depthwise_70061_10254",
+            "shape": [
+              1,
+              48,
+              48,
+              32
+            ]
+          }
+        },
+        {
+          "attributes": {},
+          "input_names": {
+            "input": {
+              "dt": "Int8",
+              "layout": "NHWC",
+              "name": "yolo_ra8p1_tiny_192_b3_dw_relu_Relu_yolo_ra8p1_tiny_192_b3_dw_bn_FusedBatchNormV3_yolo_ra8p1_tiny_192_b3_dw_depthwise_70061_70098_10149",
+              "shape": [
+                1,
+                48,
+                48,
+                32
+              ]
+            }
+          },
+          "op_name": "TFLiteDequantize",
+          "output": {
+            "dt": "Float32",
+            "layout": "NHWC",
+            "name": "yolo_ra8p1_tiny_192_b3_dw_relu_Relu_yolo_ra8p1_tiny_192_b3_dw_bn_FusedBatchNormV3_yolo_ra8p1_tiny_192_b3_dw_depthwise_70061_70098",
+            "shape": [
+              1,
+              48,
+              48,
+              32
+            ]
+          }
+        },
+        {
+          "attributes": {},
+          "input_names": {
+            "bias": {
+              "dt": "Int32",
+              "layout": "C",
+              "name": "FloatVecConstant_70009_10148",
+              "shape": [
+                32
+              ]
+            },
+            "input": {
+              "dt": "Int8",
+              "layout": "NHWC",
+              "name": "yolo_ra8p1_tiny_192_down2_pool_MaxPool_70060_10147",
+              "shape": [
+                1,
+                48,
+                48,
+                32
+              ]
+            },
+            "kernel": {
+              "dt": "Int8",
+              "layout": "OHWI",
+              "name": "FloatVecConstant_70027_transposed_70097_10146",
+              "shape": [
+                1,
+                3,
+                3,
+                32
+              ]
+            }
+          },
+          "op_name": "TFLiteQConv2dBias",
+          "output": {
+            "dt": "Int8",
+            "layout": "NHWC",
+            "name": "yolo_ra8p1_tiny_192_b3_dw_relu_Relu_yolo_ra8p1_tiny_192_b3_dw_bn_FusedBatchNormV3_yolo_ra8p1_tiny_192_b3_dw_depthwise_70061_70098_10149",
+            "shape": [
+              1,
+              48,
+              48,
+              32
+            ]
+          }
+        },
+        {
+          "attributes": {},
+          "input_names": {
+            "input": {
+              "dt": "Float32",
+              "layout": "NHWC",
+              "name": "yolo_ra8p1_tiny_192_b3_dw_relu_Relu_yolo_ra8p1_tiny_192_b3_dw_bn_FusedBatchNormV3_yolo_ra8p1_tiny_192_b3_dw_depthwise_70061_70098",
+              "shape": [
+                1,
+                48,
+                48,
+                32
+              ]
+            }
+          },
+          "op_name": "TFLiteQuantize",
+          "output": {
+            "dt": "Int8",
+            "layout": "NHWC",
+            "name": "yolo_ra8p1_tiny_192_b3_dw_relu_Relu_yolo_ra8p1_tiny_192_b3_dw_bn_FusedBatchNormV3_yolo_ra8p1_tiny_192_b3_dw_depthwise_70061_70098_10253",
+            "shape": [
+              1,
+              48,
+              48,
+              32
+            ]
+          }
+        },
+        {
+          "attributes": {},
+          "input_names": {
+            "input": {
+              "dt": "Int8",
+              "layout": "NHWC",
+              "name": "yolo_ra8p1_tiny_192_b3_pw_relu2_Relu_yolo_ra8p1_tiny_192_b3_pw_bn2_FusedBatchNormV3_yolo_ra8p1_tiny_192_b4_dw_depthwise_yolo_ra8p1_tiny_192_b3_pw_Conv2D_70062_10257",
+              "shape": [
+                1,
+                48,
+                48,
+                48
+              ]
+            }
+          },
+          "op_name": "TFLiteDequantize",
+          "output": {
+            "dt": "Float32",
+            "layout": "NHWC",
+            "name": "yolo_ra8p1_tiny_192_b3_pw_relu2_Relu_yolo_ra8p1_tiny_192_b3_pw_bn2_FusedBatchNormV3_yolo_ra8p1_tiny_192_b4_dw_depthwise_yolo_ra8p1_tiny_192_b3_pw_Conv2D_70062",
+            "shape": [
+              1,
+              48,
+              48,
+              48
+            ]
+          }
+        },
+        {
+          "attributes": {},
+          "input_names": {
+            "input": {
+              "dt": "Float32",
+              "layout": "NHWC",
+              "name": "yolo_ra8p1_tiny_192_b3_pw_relu2_Relu_yolo_ra8p1_tiny_192_b3_pw_bn2_FusedBatchNormV3_yolo_ra8p1_tiny_192_b4_dw_depthwise_yolo_ra8p1_tiny_192_b3_pw_Conv2D_70062",
+              "shape": [
+                1,
+                48,
+                48,
+                48
+              ]
+            }
+          },
+          "op_name": "TFLiteQuantize",
+          "output": {
+            "dt": "Int8",
+            "layout": "NHWC",
+            "name": "yolo_ra8p1_tiny_192_b3_pw_relu2_Relu_yolo_ra8p1_tiny_192_b3_pw_bn2_FusedBatchNormV3_yolo_ra8p1_tiny_192_b4_dw_depthwise_yolo_ra8p1_tiny_192_b3_pw_Conv2D_70062_10187",
+            "shape": [
+              1,
+              48,
+              48,
+              48
+            ]
+          }
+        },
+        {
+          "attributes": {},
+          "input_names": {
+            "input": {
+              "dt": "Int8",
+              "layout": "NHWC",
+              "name": "yolo_ra8p1_tiny_192_b3_pw_relu2_Relu_yolo_ra8p1_tiny_192_b3_pw_bn2_FusedBatchNormV3_yolo_ra8p1_tiny_192_b4_dw_depthwise_yolo_ra8p1_tiny_192_b3_pw_Conv2D_70062_70100_10256",
+              "shape": [
+                1,
+                48,
+                48,
+                48
+              ]
+            }
+          },
+          "op_name": "TFLiteRelu",
+          "output": {
+            "dt": "Int8",
+            "layout": "NHWC",
+            "name": "yolo_ra8p1_tiny_192_b3_pw_relu2_Relu_yolo_ra8p1_tiny_192_b3_pw_bn2_FusedBatchNormV3_yolo_ra8p1_tiny_192_b4_dw_depthwise_yolo_ra8p1_tiny_192_b3_pw_Conv2D_70062_10257",
+            "shape": [
+              1,
+              48,
+              48,
+              48
+            ]
+          }
+        },
+        {
+          "attributes": {},
+          "input_names": {
+            "input": {
+              "dt": "Int8",
+              "layout": "NHWC",
+              "name": "yolo_ra8p1_tiny_192_b3_pw_relu2_Relu_yolo_ra8p1_tiny_192_b3_pw_bn2_FusedBatchNormV3_yolo_ra8p1_tiny_192_b4_dw_depthwise_yolo_ra8p1_tiny_192_b3_pw_Conv2D_70062_70100_10154",
+              "shape": [
+                1,
+                48,
+                48,
+                48
+              ]
+            }
+          },
+          "op_name": "TFLiteDequantize",
+          "output": {
+            "dt": "Float32",
+            "layout": "NHWC",
+            "name": "yolo_ra8p1_tiny_192_b3_pw_relu2_Relu_yolo_ra8p1_tiny_192_b3_pw_bn2_FusedBatchNormV3_yolo_ra8p1_tiny_192_b4_dw_depthwise_yolo_ra8p1_tiny_192_b3_pw_Conv2D_70062_70100",
+            "shape": [
+              1,
+              48,
+              48,
+              48
+            ]
+          }
+        },
+        {
+          "attributes": {},
+          "input_names": {
+            "bias": {
+              "dt": "Int32",
+              "layout": "C",
+              "name": "FloatVecConstant_70010_10153",
+              "shape": [
+                48
+              ]
+            },
+            "input": {
+              "dt": "Int8",
+              "layout": "NHWC",
+              "name": "yolo_ra8p1_tiny_192_b3_dw_relu_Relu_yolo_ra8p1_tiny_192_b3_dw_bn_FusedBatchNormV3_yolo_ra8p1_tiny_192_b3_dw_depthwise_70061_10152",
+              "shape": [
+                1,
+                48,
+                48,
+                32
+              ]
+            },
+            "kernel": {
+              "dt": "Int8",
+              "layout": "OHWI",
+              "name": "FloatVecConstant_70041_10151",
+              "shape": [
+                48,
+                1,
+                1,
+                32
+              ]
+            }
+          },
+          "op_name": "TFLiteQConv2dBias",
+          "output": {
+            "dt": "Int8",
+            "layout": "NHWC",
+            "name": "yolo_ra8p1_tiny_192_b3_pw_relu2_Relu_yolo_ra8p1_tiny_192_b3_pw_bn2_FusedBatchNormV3_yolo_ra8p1_tiny_192_b4_dw_depthwise_yolo_ra8p1_tiny_192_b3_pw_Conv2D_70062_70100_10154",
+            "shape": [
+              1,
+              48,
+              48,
+              48
+            ]
+          }
+        },
+        {
+          "attributes": {},
+          "input_names": {
+            "input": {
+              "dt": "Float32",
+              "layout": "NHWC",
+              "name": "yolo_ra8p1_tiny_192_b3_pw_relu2_Relu_yolo_ra8p1_tiny_192_b3_pw_bn2_FusedBatchNormV3_yolo_ra8p1_tiny_192_b4_dw_depthwise_yolo_ra8p1_tiny_192_b3_pw_Conv2D_70062_70100",
+              "shape": [
+                1,
+                48,
+                48,
+                48
+              ]
+            }
+          },
+          "op_name": "TFLiteQuantize",
+          "output": {
+            "dt": "Int8",
+            "layout": "NHWC",
+            "name": "yolo_ra8p1_tiny_192_b3_pw_relu2_Relu_yolo_ra8p1_tiny_192_b3_pw_bn2_FusedBatchNormV3_yolo_ra8p1_tiny_192_b4_dw_depthwise_yolo_ra8p1_tiny_192_b3_pw_Conv2D_70062_70100_10256",
+            "shape": [
+              1,
+              48,
+              48,
+              48
+            ]
+          }
+        },
+        {
+          "attributes": {},
+          "input_names": {
+            "input": {
+              "dt": "Int8",
+              "layout": "NHWC",
+              "name": "yolo_ra8p1_tiny_192_b4_dw_relu_Relu_yolo_ra8p1_tiny_192_b4_dw_bn_FusedBatchNormV3_yolo_ra8p1_tiny_192_b4_dw_depthwise_70066_10260",
+              "shape": [
+                1,
+                24,
+                24,
+                48
+              ]
+            }
+          },
+          "op_name": "TFLiteDequantize",
+          "output": {
+            "dt": "Float32",
+            "layout": "NHWC",
+            "name": "yolo_ra8p1_tiny_192_b4_dw_relu_Relu_yolo_ra8p1_tiny_192_b4_dw_bn_FusedBatchNormV3_yolo_ra8p1_tiny_192_b4_dw_depthwise_70066",
+            "shape": [
+              1,
+              24,
+              24,
+              48
+            ]
+          }
+        },
+        {
+          "attributes": {},
+          "input_names": {
+            "input": {
+              "dt": "Float32",
+              "layout": "NHWC",
+              "name": "yolo_ra8p1_tiny_192_b4_dw_relu_Relu_yolo_ra8p1_tiny_192_b4_dw_bn_FusedBatchNormV3_yolo_ra8p1_tiny_192_b4_dw_depthwise_70066",
+              "shape": [
+                1,
+                24,
+                24,
+                48
+              ]
+            }
+          },
+          "op_name": "TFLiteQuantize",
+          "output": {
+            "dt": "Int8",
+            "layout": "NHWC",
+            "name": "yolo_ra8p1_tiny_192_b4_dw_relu_Relu_yolo_ra8p1_tiny_192_b4_dw_bn_FusedBatchNormV3_yolo_ra8p1_tiny_192_b4_dw_depthwise_70066_10162",
+            "shape": [
+              1,
+              24,
+              24,
+              48
+            ]
+          }
+        },
+        {
+          "attributes": {},
+          "input_names": {
+            "input": {
+              "dt": "Int8",
+              "layout": "NHWC",
+              "name": "yolo_ra8p1_tiny_192_b4_dw_relu_Relu_yolo_ra8p1_tiny_192_b4_dw_bn_FusedBatchNormV3_yolo_ra8p1_tiny_192_b4_dw_depthwise_70066_70103_10259",
+              "shape": [
+                1,
+                24,
+                24,
+                48
+              ]
+            }
+          },
+          "op_name": "TFLiteRelu",
+          "output": {
+            "dt": "Int8",
+            "layout": "NHWC",
+            "name": "yolo_ra8p1_tiny_192_b4_dw_relu_Relu_yolo_ra8p1_tiny_192_b4_dw_bn_FusedBatchNormV3_yolo_ra8p1_tiny_192_b4_dw_depthwise_70066_10260",
+            "shape": [
+              1,
+              24,
+              24,
+              48
+            ]
+          }
+        },
+        {
+          "attributes": {},
+          "input_names": {
+            "input": {
+              "dt": "Int8",
+              "layout": "NHWC",
+              "name": "yolo_ra8p1_tiny_192_b4_dw_relu_Relu_yolo_ra8p1_tiny_192_b4_dw_bn_FusedBatchNormV3_yolo_ra8p1_tiny_192_b4_dw_depthwise_70066_70103_10159",
+              "shape": [
+                1,
+                24,
+                24,
+                48
+              ]
+            }
+          },
+          "op_name": "TFLiteDequantize",
+          "output": {
+            "dt": "Float32",
+            "layout": "NHWC",
+            "name": "yolo_ra8p1_tiny_192_b4_dw_relu_Relu_yolo_ra8p1_tiny_192_b4_dw_bn_FusedBatchNormV3_yolo_ra8p1_tiny_192_b4_dw_depthwise_70066_70103",
+            "shape": [
+              1,
+              24,
+              24,
+              48
+            ]
+          }
+        },
+        {
+          "attributes": {},
+          "input_names": {
+            "bias": {
+              "dt": "Int32",
+              "layout": "C",
+              "name": "FloatVecConstant_70013_10158",
+              "shape": [
+                48
+              ]
+            },
+            "input": {
+              "dt": "Int8",
+              "layout": "NHWC",
+              "name": "yolo_ra8p1_tiny_192_down3_pool_MaxPool_70065_10157",
+              "shape": [
+                1,
+                24,
+                24,
+                48
+              ]
+            },
+            "kernel": {
+              "dt": "Int8",
+              "layout": "OHWI",
+              "name": "FloatVecConstant_70029_transposed_70102_10156",
+              "shape": [
+                1,
+                3,
+                3,
+                48
+              ]
+            }
+          },
+          "op_name": "TFLiteQConv2dBias",
+          "output": {
+            "dt": "Int8",
+            "layout": "NHWC",
+            "name": "yolo_ra8p1_tiny_192_b4_dw_relu_Relu_yolo_ra8p1_tiny_192_b4_dw_bn_FusedBatchNormV3_yolo_ra8p1_tiny_192_b4_dw_depthwise_70066_70103_10159",
+            "shape": [
+              1,
+              24,
+              24,
+              48
+            ]
+          }
+        },
+        {
+          "attributes": {},
+          "input_names": {
+            "input": {
+              "dt": "Float32",
+              "layout": "NHWC",
+              "name": "yolo_ra8p1_tiny_192_b4_dw_relu_Relu_yolo_ra8p1_tiny_192_b4_dw_bn_FusedBatchNormV3_yolo_ra8p1_tiny_192_b4_dw_depthwise_70066_70103",
+              "shape": [
+                1,
+                24,
+                24,
+                48
+              ]
+            }
+          },
+          "op_name": "TFLiteQuantize",
+          "output": {
+            "dt": "Int8",
+            "layout": "NHWC",
+            "name": "yolo_ra8p1_tiny_192_b4_dw_relu_Relu_yolo_ra8p1_tiny_192_b4_dw_bn_FusedBatchNormV3_yolo_ra8p1_tiny_192_b4_dw_depthwise_70066_70103_10259",
+            "shape": [
+              1,
+              24,
+              24,
+              48
+            ]
+          }
+        },
+        {
+          "attributes": {},
+          "input_names": {
+            "input": {
+              "dt": "Int8",
+              "layout": "NHWC",
+              "name": "yolo_ra8p1_tiny_192_b4_pw_relu2_Relu_yolo_ra8p1_tiny_192_b4_pw_bn2_FusedBatchNormV3_yolo_ra8p1_tiny_192_f12_refine_dw_depthwise_yolo_ra8p1_tiny_192_b4_pw_Conv2D_70067_10263",
+              "shape": [
+                1,
+                24,
+                24,
+                64
+              ]
+            }
+          },
+          "op_name": "TFLiteDequantize",
+          "output": {
+            "dt": "Float32",
+            "layout": "NHWC",
+            "name": "yolo_ra8p1_tiny_192_b4_pw_relu2_Relu_yolo_ra8p1_tiny_192_b4_pw_bn2_FusedBatchNormV3_yolo_ra8p1_tiny_192_f12_refine_dw_depthwise_yolo_ra8p1_tiny_192_b4_pw_Conv2D_70067",
+            "shape": [
+              1,
+              24,
+              24,
+              64
+            ]
+          }
+        },
+        {
+          "attributes": {},
+          "input_names": {
+            "input": {
+              "dt": "Float32",
+              "layout": "NHWC",
+              "name": "yolo_ra8p1_tiny_192_b4_pw_relu2_Relu_yolo_ra8p1_tiny_192_b4_pw_bn2_FusedBatchNormV3_yolo_ra8p1_tiny_192_f12_refine_dw_depthwise_yolo_ra8p1_tiny_192_b4_pw_Conv2D_70067",
+              "shape": [
+                1,
+                24,
+                24,
+                64
+              ]
+            }
+          },
+          "op_name": "TFLiteQuantize",
+          "output": {
+            "dt": "Int8",
+            "layout": "NHWC",
+            "name": "yolo_ra8p1_tiny_192_b4_pw_relu2_Relu_yolo_ra8p1_tiny_192_b4_pw_bn2_FusedBatchNormV3_yolo_ra8p1_tiny_192_f12_refine_dw_depthwise_yolo_ra8p1_tiny_192_b4_pw_Conv2D_70067_10197",
+            "shape": [
+              1,
+              24,
+              24,
+              64
+            ]
+          }
+        },
+        {
+          "attributes": {},
+          "input_names": {
+            "input": {
+              "dt": "Int8",
+              "layout": "NHWC",
+              "name": "yolo_ra8p1_tiny_192_b4_pw_relu2_Relu_yolo_ra8p1_tiny_192_b4_pw_bn2_FusedBatchNormV3_yolo_ra8p1_tiny_192_f12_refine_dw_depthwise_yolo_ra8p1_tiny_192_b4_pw_Conv2D_70067_70105_10262",
+              "shape": [
+                1,
+                24,
+                24,
+                64
+              ]
+            }
+          },
+          "op_name": "TFLiteRelu",
+          "output": {
+            "dt": "Int8",
+            "layout": "NHWC",
+            "name": "yolo_ra8p1_tiny_192_b4_pw_relu2_Relu_yolo_ra8p1_tiny_192_b4_pw_bn2_FusedBatchNormV3_yolo_ra8p1_tiny_192_f12_refine_dw_depthwise_yolo_ra8p1_tiny_192_b4_pw_Conv2D_70067_10263",
+            "shape": [
+              1,
+              24,
+              24,
+              64
+            ]
+          }
+        },
+        {
+          "attributes": {},
+          "input_names": {
+            "input": {
+              "dt": "Int8",
+              "layout": "NHWC",
+              "name": "yolo_ra8p1_tiny_192_b4_pw_relu2_Relu_yolo_ra8p1_tiny_192_b4_pw_bn2_FusedBatchNormV3_yolo_ra8p1_tiny_192_f12_refine_dw_depthwise_yolo_ra8p1_tiny_192_b4_pw_Conv2D_70067_70105_10164",
+              "shape": [
+                1,
+                24,
+                24,
+                64
+              ]
+            }
+          },
+          "op_name": "TFLiteDequantize",
+          "output": {
+            "dt": "Float32",
+            "layout": "NHWC",
+            "name": "yolo_ra8p1_tiny_192_b4_pw_relu2_Relu_yolo_ra8p1_tiny_192_b4_pw_bn2_FusedBatchNormV3_yolo_ra8p1_tiny_192_f12_refine_dw_depthwise_yolo_ra8p1_tiny_192_b4_pw_Conv2D_70067_70105",
+            "shape": [
+              1,
+              24,
+              24,
+              64
+            ]
+          }
+        },
+        {
+          "attributes": {},
+          "input_names": {
+            "bias": {
+              "dt": "Int32",
+              "layout": "C",
+              "name": "FloatVecConstant_70014_10163",
+              "shape": [
+                64
+              ]
+            },
+            "input": {
+              "dt": "Int8",
+              "layout": "NHWC",
+              "name": "yolo_ra8p1_tiny_192_b4_dw_relu_Relu_yolo_ra8p1_tiny_192_b4_dw_bn_FusedBatchNormV3_yolo_ra8p1_tiny_192_b4_dw_depthwise_70066_10162",
+              "shape": [
+                1,
+                24,
+                24,
+                48
+              ]
+            },
+            "kernel": {
+              "dt": "Int8",
+              "layout": "OHWI",
+              "name": "FloatVecConstant_70043_10161",
+              "shape": [
+                64,
+                1,
+                1,
+                48
+              ]
+            }
+          },
+          "op_name": "TFLiteQConv2dBias",
+          "output": {
+            "dt": "Int8",
+            "layout": "NHWC",
+            "name": "yolo_ra8p1_tiny_192_b4_pw_relu2_Relu_yolo_ra8p1_tiny_192_b4_pw_bn2_FusedBatchNormV3_yolo_ra8p1_tiny_192_f12_refine_dw_depthwise_yolo_ra8p1_tiny_192_b4_pw_Conv2D_70067_70105_10164",
+            "shape": [
+              1,
+              24,
+              24,
+              64
+            ]
+          }
+        },
+        {
+          "attributes": {},
+          "input_names": {
+            "input": {
+              "dt": "Float32",
+              "layout": "NHWC",
+              "name": "yolo_ra8p1_tiny_192_b4_pw_relu2_Relu_yolo_ra8p1_tiny_192_b4_pw_bn2_FusedBatchNormV3_yolo_ra8p1_tiny_192_f12_refine_dw_depthwise_yolo_ra8p1_tiny_192_b4_pw_Conv2D_70067_70105",
+              "shape": [
+                1,
+                24,
+                24,
+                64
+              ]
+            }
+          },
+          "op_name": "TFLiteQuantize",
+          "output": {
+            "dt": "Int8",
+            "layout": "NHWC",
+            "name": "yolo_ra8p1_tiny_192_b4_pw_relu2_Relu_yolo_ra8p1_tiny_192_b4_pw_bn2_FusedBatchNormV3_yolo_ra8p1_tiny_192_f12_refine_dw_depthwise_yolo_ra8p1_tiny_192_b4_pw_Conv2D_70067_70105_10262",
+            "shape": [
+              1,
+              24,
+              24,
+              64
+            ]
+          }
+        },
+        {
+          "attributes": {},
+          "input_names": {
+            "input": {
+              "dt": "Int8",
+              "layout": "NHWC",
+              "name": "yolo_ra8p1_tiny_192_down1_dwpw_dw_relu_Relu_yolo_ra8p1_tiny_192_down1_dwpw_dw_bn_FusedBatchNormV3_yolo_ra8p1_tiny_192_det_12x12_conv_Conv2D_yolo_ra8p1_tiny_192_down1_dwpw_dw_depthwise_70053_10266",
+              "shape": [
+                1,
+                192,
+                192,
+                24
+              ]
+            }
+          },
+          "op_name": "TFLiteDequantize",
+          "output": {
+            "dt": "Float32",
+            "layout": "NHWC",
+            "name": "yolo_ra8p1_tiny_192_down1_dwpw_dw_relu_Relu_yolo_ra8p1_tiny_192_down1_dwpw_dw_bn_FusedBatchNormV3_yolo_ra8p1_tiny_192_det_12x12_conv_Conv2D_yolo_ra8p1_tiny_192_down1_dwpw_dw_depthwise_70053",
+            "shape": [
+              1,
+              192,
+              192,
+              24
+            ]
+          }
+        },
+        {
+          "attributes": {},
+          "input_names": {
+            "input": {
+              "dt": "Float32",
+              "layout": "NHWC",
+              "name": "yolo_ra8p1_tiny_192_down1_dwpw_dw_relu_Relu_yolo_ra8p1_tiny_192_down1_dwpw_dw_bn_FusedBatchNormV3_yolo_ra8p1_tiny_192_det_12x12_conv_Conv2D_yolo_ra8p1_tiny_192_down1_dwpw_dw_depthwise_70053",
+              "shape": [
+                1,
+                192,
+                192,
+                24
+              ]
+            }
+          },
+          "op_name": "TFLiteQuantize",
+          "output": {
+            "dt": "Int8",
+            "layout": "NHWC",
+            "name": "yolo_ra8p1_tiny_192_down1_dwpw_dw_relu_Relu_yolo_ra8p1_tiny_192_down1_dwpw_dw_bn_FusedBatchNormV3_yolo_ra8p1_tiny_192_det_12x12_conv_Conv2D_yolo_ra8p1_tiny_192_down1_dwpw_dw_depthwise_70053_10172",
+            "shape": [
+              1,
+              192,
+              192,
+              24
+            ]
+          }
+        },
+        {
+          "attributes": {},
+          "input_names": {
+            "input": {
+              "dt": "Int8",
+              "layout": "NHWC",
+              "name": "yolo_ra8p1_tiny_192_down1_dwpw_dw_relu_Relu_yolo_ra8p1_tiny_192_down1_dwpw_dw_bn_FusedBatchNormV3_yolo_ra8p1_tiny_192_det_12x12_conv_Conv2D_yolo_ra8p1_tiny_192_down1_dwpw_dw_depthwise_70053_70108_10265",
+              "shape": [
+                1,
+                192,
+                192,
+                24
+              ]
+            }
+          },
+          "op_name": "TFLiteRelu",
+          "output": {
+            "dt": "Int8",
+            "layout": "NHWC",
+            "name": "yolo_ra8p1_tiny_192_down1_dwpw_dw_relu_Relu_yolo_ra8p1_tiny_192_down1_dwpw_dw_bn_FusedBatchNormV3_yolo_ra8p1_tiny_192_det_12x12_conv_Conv2D_yolo_ra8p1_tiny_192_down1_dwpw_dw_depthwise_70053_10266",
+            "shape": [
+              1,
+              192,
+              192,
+              24
+            ]
+          }
+        },
+        {
+          "attributes": {},
+          "input_names": {
+            "input": {
+              "dt": "Int8",
+              "layout": "NHWC",
+              "name": "yolo_ra8p1_tiny_192_down1_dwpw_dw_relu_Relu_yolo_ra8p1_tiny_192_down1_dwpw_dw_bn_FusedBatchNormV3_yolo_ra8p1_tiny_192_det_12x12_conv_Conv2D_yolo_ra8p1_tiny_192_down1_dwpw_dw_depthwise_70053_70108_10169",
+              "shape": [
+                1,
+                192,
+                192,
+                24
+              ]
+            }
+          },
+          "op_name": "TFLiteDequantize",
+          "output": {
+            "dt": "Float32",
+            "layout": "NHWC",
+            "name": "yolo_ra8p1_tiny_192_down1_dwpw_dw_relu_Relu_yolo_ra8p1_tiny_192_down1_dwpw_dw_bn_FusedBatchNormV3_yolo_ra8p1_tiny_192_det_12x12_conv_Conv2D_yolo_ra8p1_tiny_192_down1_dwpw_dw_depthwise_70053_70108",
+            "shape": [
+              1,
+              192,
+              192,
+              24
+            ]
+          }
+        },
+        {
+          "attributes": {},
+          "input_names": {
+            "bias": {
+              "dt": "Int32",
+              "layout": "C",
+              "name": "FloatVecConstant_70003_10168",
+              "shape": [
+                24
+              ]
+            },
+            "input": {
+              "dt": "Int8",
+              "layout": "NHWC",
+              "name": "yolo_ra8p1_tiny_192_b1_pw_relu2_Relu_yolo_ra8p1_tiny_192_b1_pw_bn2_FusedBatchNormV3_yolo_ra8p1_tiny_192_det_12x12_conv_Conv2D_yolo_ra8p1_tiny_192_b1_pw_Conv2D_70052_10167",
+              "shape": [
+                1,
+                192,
+                192,
+                24
+              ]
+            },
+            "kernel": {
+              "dt": "Int8",
+              "layout": "OHWI",
+              "name": "FloatVecConstant_70024_transposed_70107_10166",
+              "shape": [
+                1,
+                3,
+                3,
+                24
+              ]
+            }
+          },
+          "op_name": "TFLiteQConv2dBias",
+          "output": {
+            "dt": "Int8",
+            "layout": "NHWC",
+            "name": "yolo_ra8p1_tiny_192_down1_dwpw_dw_relu_Relu_yolo_ra8p1_tiny_192_down1_dwpw_dw_bn_FusedBatchNormV3_yolo_ra8p1_tiny_192_det_12x12_conv_Conv2D_yolo_ra8p1_tiny_192_down1_dwpw_dw_depthwise_70053_70108_10169",
+            "shape": [
+              1,
+              192,
+              192,
+              24
+            ]
+          }
+        },
+        {
+          "attributes": {},
+          "input_names": {
+            "input": {
+              "dt": "Float32",
+              "layout": "NHWC",
+              "name": "yolo_ra8p1_tiny_192_down1_dwpw_dw_relu_Relu_yolo_ra8p1_tiny_192_down1_dwpw_dw_bn_FusedBatchNormV3_yolo_ra8p1_tiny_192_det_12x12_conv_Conv2D_yolo_ra8p1_tiny_192_down1_dwpw_dw_depthwise_70053_70108",
+              "shape": [
+                1,
+                192,
+                192,
+                24
+              ]
+            }
+          },
+          "op_name": "TFLiteQuantize",
+          "output": {
+            "dt": "Int8",
+            "layout": "NHWC",
+            "name": "yolo_ra8p1_tiny_192_down1_dwpw_dw_relu_Relu_yolo_ra8p1_tiny_192_down1_dwpw_dw_bn_FusedBatchNormV3_yolo_ra8p1_tiny_192_det_12x12_conv_Conv2D_yolo_ra8p1_tiny_192_down1_dwpw_dw_depthwise_70053_70108_10265",
+            "shape": [
+              1,
+              192,
+              192,
+              24
+            ]
+          }
+        },
+        {
+          "attributes": {},
+          "input_names": {
+            "input": {
+              "dt": "Int8",
+              "layout": "NHWC",
+              "name": "yolo_ra8p1_tiny_192_down1_dwpw_pw_relu2_Relu_yolo_ra8p1_tiny_192_down1_dwpw_pw_bn2_FusedBatchNormV3_yolo_ra8p1_tiny_192_det_12x12_conv_Conv2D_yolo_ra8p1_tiny_192_down1_dwpw_pw_Conv2D_70054_10269",
+              "shape": [
+                1,
+                192,
+                192,
+                24
+              ]
+            }
+          },
+          "op_name": "TFLiteDequantize",
+          "output": {
+            "dt": "Float32",
+            "layout": "NHWC",
+            "name": "yolo_ra8p1_tiny_192_down1_dwpw_pw_relu2_Relu_yolo_ra8p1_tiny_192_down1_dwpw_pw_bn2_FusedBatchNormV3_yolo_ra8p1_tiny_192_det_12x12_conv_Conv2D_yolo_ra8p1_tiny_192_down1_dwpw_pw_Conv2D_70054",
+            "shape": [
+              1,
+              192,
+              192,
+              24
+            ]
+          }
+        },
+        {
+          "attributes": {},
+          "input_names": {
+            "input": {
+              "dt": "Int8",
+              "layout": "NHWC",
+              "name": "yolo_ra8p1_tiny_192_down1_dwpw_pw_relu2_Relu_yolo_ra8p1_tiny_192_down1_dwpw_pw_bn2_FusedBatchNormV3_yolo_ra8p1_tiny_192_det_12x12_conv_Conv2D_yolo_ra8p1_tiny_192_down1_dwpw_pw_Conv2D_70054_70110_10268",
+              "shape": [
+                1,
+                192,
+                192,
+                24
+              ]
+            }
+          },
+          "op_name": "TFLiteRelu",
+          "output": {
+            "dt": "Int8",
+            "layout": "NHWC",
+            "name": "yolo_ra8p1_tiny_192_down1_dwpw_pw_relu2_Relu_yolo_ra8p1_tiny_192_down1_dwpw_pw_bn2_FusedBatchNormV3_yolo_ra8p1_tiny_192_det_12x12_conv_Conv2D_yolo_ra8p1_tiny_192_down1_dwpw_pw_Conv2D_70054_10269",
+            "shape": [
+              1,
+              192,
+              192,
+              24
+            ]
+          }
+        },
+        {
+          "attributes": {},
+          "input_names": {
+            "input": {
+              "dt": "Float32",
+              "layout": "NHWC",
+              "name": "yolo_ra8p1_tiny_192_down1_dwpw_pw_relu2_Relu_yolo_ra8p1_tiny_192_down1_dwpw_pw_bn2_FusedBatchNormV3_yolo_ra8p1_tiny_192_det_12x12_conv_Conv2D_yolo_ra8p1_tiny_192_down1_dwpw_pw_Conv2D_70054",
+              "shape": [
+                1,
+                192,
+                192,
+                24
+              ]
+            }
+          },
+          "op_name": "TFLiteQuantize",
+          "output": {
+            "dt": "Int8",
+            "layout": "NHWC",
+            "name": "yolo_ra8p1_tiny_192_down1_dwpw_pw_relu2_Relu_yolo_ra8p1_tiny_192_down1_dwpw_pw_bn2_FusedBatchNormV3_yolo_ra8p1_tiny_192_det_12x12_conv_Conv2D_yolo_ra8p1_tiny_192_down1_dwpw_pw_Conv2D_70054_10310",
+            "shape": [
+              1,
+              192,
+              192,
+              24
+            ]
+          }
+        },
+        {
+          "attributes": {},
+          "input_names": {
+            "input": {
+              "dt": "Int8",
+              "layout": "NHWC",
+              "name": "yolo_ra8p1_tiny_192_down1_dwpw_pw_relu2_Relu_yolo_ra8p1_tiny_192_down1_dwpw_pw_bn2_FusedBatchNormV3_yolo_ra8p1_tiny_192_det_12x12_conv_Conv2D_yolo_ra8p1_tiny_192_down1_dwpw_pw_Conv2D_70054_70110_10174",
+              "shape": [
+                1,
+                192,
+                192,
+                24
+              ]
+            }
+          },
+          "op_name": "TFLiteDequantize",
+          "output": {
+            "dt": "Float32",
+            "layout": "NHWC",
+            "name": "yolo_ra8p1_tiny_192_down1_dwpw_pw_relu2_Relu_yolo_ra8p1_tiny_192_down1_dwpw_pw_bn2_FusedBatchNormV3_yolo_ra8p1_tiny_192_det_12x12_conv_Conv2D_yolo_ra8p1_tiny_192_down1_dwpw_pw_Conv2D_70054_70110",
+            "shape": [
+              1,
+              192,
+              192,
+              24
+            ]
+          }
+        },
+        {
+          "attributes": {},
+          "input_names": {
+            "bias": {
+              "dt": "Int32",
+              "layout": "C",
+              "name": "FloatVecConstant_70004_10173",
+              "shape": [
+                24
+              ]
+            },
+            "input": {
+              "dt": "Int8",
+              "layout": "NHWC",
+              "name": "yolo_ra8p1_tiny_192_down1_dwpw_dw_relu_Relu_yolo_ra8p1_tiny_192_down1_dwpw_dw_bn_FusedBatchNormV3_yolo_ra8p1_tiny_192_det_12x12_conv_Conv2D_yolo_ra8p1_tiny_192_down1_dwpw_dw_depthwise_70053_10172",
+              "shape": [
+                1,
+                192,
+                192,
+                24
+              ]
+            },
+            "kernel": {
+              "dt": "Int8",
+              "layout": "OHWI",
+              "name": "FloatVecConstant_70038_10171",
+              "shape": [
+                24,
+                1,
+                1,
+                24
+              ]
+            }
+          },
+          "op_name": "TFLiteQConv2dBias",
+          "output": {
+            "dt": "Int8",
+            "layout": "NHWC",
+            "name": "yolo_ra8p1_tiny_192_down1_dwpw_pw_relu2_Relu_yolo_ra8p1_tiny_192_down1_dwpw_pw_bn2_FusedBatchNormV3_yolo_ra8p1_tiny_192_det_12x12_conv_Conv2D_yolo_ra8p1_tiny_192_down1_dwpw_pw_Conv2D_70054_70110_10174",
+            "shape": [
+              1,
+              192,
+              192,
+              24
+            ]
+          }
+        },
+        {
+          "attributes": {},
+          "input_names": {
+            "input": {
+              "dt": "Float32",
+              "layout": "NHWC",
+              "name": "yolo_ra8p1_tiny_192_down1_dwpw_pw_relu2_Relu_yolo_ra8p1_tiny_192_down1_dwpw_pw_bn2_FusedBatchNormV3_yolo_ra8p1_tiny_192_det_12x12_conv_Conv2D_yolo_ra8p1_tiny_192_down1_dwpw_pw_Conv2D_70054_70110",
+              "shape": [
+                1,
+                192,
+                192,
+                24
+              ]
+            }
+          },
+          "op_name": "TFLiteQuantize",
+          "output": {
+            "dt": "Int8",
+            "layout": "NHWC",
+            "name": "yolo_ra8p1_tiny_192_down1_dwpw_pw_relu2_Relu_yolo_ra8p1_tiny_192_down1_dwpw_pw_bn2_FusedBatchNormV3_yolo_ra8p1_tiny_192_det_12x12_conv_Conv2D_yolo_ra8p1_tiny_192_down1_dwpw_pw_Conv2D_70054_70110_10268",
+            "shape": [
+              1,
+              192,
+              192,
+              24
+            ]
+          }
+        },
+        {
+          "attributes": {},
+          "input_names": {
+            "input": {
+              "dt": "Int8",
+              "layout": "NHWC",
+              "name": "yolo_ra8p1_tiny_192_down1_pool_MaxPool_70055_10311",
+              "shape": [
+                1,
+                96,
+                96,
+                24
+              ]
+            }
+          },
+          "op_name": "TFLiteDequantize",
+          "output": {
+            "dt": "Float32",
+            "layout": "NHWC",
+            "name": "yolo_ra8p1_tiny_192_down1_pool_MaxPool_70055",
+            "shape": [
+              1,
+              96,
+              96,
+              24
+            ]
+          }
+        },
+        {
+          "attributes": {},
+          "input_names": {
+            "input": {
+              "dt": "Float32",
+              "layout": "NHWC",
+              "name": "yolo_ra8p1_tiny_192_down1_pool_MaxPool_70055",
+              "shape": [
+                1,
+                96,
+                96,
+                24
+              ]
+            }
+          },
+          "op_name": "TFLiteQuantize",
+          "output": {
+            "dt": "Int8",
+            "layout": "NHWC",
+            "name": "yolo_ra8p1_tiny_192_down1_pool_MaxPool_70055_10137",
+            "shape": [
+              1,
+              96,
+              96,
+              24
+            ]
+          }
+        },
+        {
+          "attributes": {},
+          "input_names": {
+            "input": {
+              "dt": "Int8",
+              "layout": "NHWC",
+              "name": "yolo_ra8p1_tiny_192_down1_dwpw_pw_relu2_Relu_yolo_ra8p1_tiny_192_down1_dwpw_pw_bn2_FusedBatchNormV3_yolo_ra8p1_tiny_192_det_12x12_conv_Conv2D_yolo_ra8p1_tiny_192_down1_dwpw_pw_Conv2D_70054_10310",
+              "shape": [
+                1,
+                192,
+                192,
+                24
+              ]
+            }
+          },
+          "op_name": "TFLiteMaxPool",
+          "output": {
+            "dt": "Int8",
+            "layout": "NHWC",
+            "name": "yolo_ra8p1_tiny_192_down1_pool_MaxPool_70055_10311",
+            "shape": [
+              1,
+              96,
+              96,
+              24
+            ]
+          }
+        },
+        {
+          "attributes": {},
+          "input_names": {
+            "input": {
+              "dt": "Int8",
+              "layout": "NHWC",
+              "name": "yolo_ra8p1_tiny_192_down2_dwpw_dw_relu_Relu_yolo_ra8p1_tiny_192_down2_dwpw_dw_bn_FusedBatchNormV3_yolo_ra8p1_tiny_192_b3_dw_depthwise_yolo_ra8p1_tiny_192_down2_dwpw_dw_depthwise_70058_10272",
+              "shape": [
+                1,
+                96,
+                96,
+                32
+              ]
+            }
+          },
+          "op_name": "TFLiteDequantize",
+          "output": {
+            "dt": "Float32",
+            "layout": "NHWC",
+            "name": "yolo_ra8p1_tiny_192_down2_dwpw_dw_relu_Relu_yolo_ra8p1_tiny_192_down2_dwpw_dw_bn_FusedBatchNormV3_yolo_ra8p1_tiny_192_b3_dw_depthwise_yolo_ra8p1_tiny_192_down2_dwpw_dw_depthwise_70058",
+            "shape": [
+              1,
+              96,
+              96,
+              32
+            ]
+          }
+        },
+        {
+          "attributes": {},
+          "input_names": {
+            "input": {
+              "dt": "Float32",
+              "layout": "NHWC",
+              "name": "yolo_ra8p1_tiny_192_down2_dwpw_dw_relu_Relu_yolo_ra8p1_tiny_192_down2_dwpw_dw_bn_FusedBatchNormV3_yolo_ra8p1_tiny_192_b3_dw_depthwise_yolo_ra8p1_tiny_192_down2_dwpw_dw_depthwise_70058",
+              "shape": [
+                1,
+                96,
+                96,
+                32
+              ]
+            }
+          },
+          "op_name": "TFLiteQuantize",
+          "output": {
+            "dt": "Int8",
+            "layout": "NHWC",
+            "name": "yolo_ra8p1_tiny_192_down2_dwpw_dw_relu_Relu_yolo_ra8p1_tiny_192_down2_dwpw_dw_bn_FusedBatchNormV3_yolo_ra8p1_tiny_192_b3_dw_depthwise_yolo_ra8p1_tiny_192_down2_dwpw_dw_depthwise_70058_10182",
+            "shape": [
+              1,
+              96,
+              96,
+              32
+            ]
+          }
+        },
+        {
+          "attributes": {},
+          "input_names": {
+            "input": {
+              "dt": "Int8",
+              "layout": "NHWC",
+              "name": "yolo_ra8p1_tiny_192_down2_dwpw_dw_relu_Relu_yolo_ra8p1_tiny_192_down2_dwpw_dw_bn_FusedBatchNormV3_yolo_ra8p1_tiny_192_b3_dw_depthwise_yolo_ra8p1_tiny_192_down2_dwpw_dw_depthwise_70058_70113_10271",
+              "shape": [
+                1,
+                96,
+                96,
+                32
+              ]
+            }
+          },
+          "op_name": "TFLiteRelu",
+          "output": {
+            "dt": "Int8",
+            "layout": "NHWC",
+            "name": "yolo_ra8p1_tiny_192_down2_dwpw_dw_relu_Relu_yolo_ra8p1_tiny_192_down2_dwpw_dw_bn_FusedBatchNormV3_yolo_ra8p1_tiny_192_b3_dw_depthwise_yolo_ra8p1_tiny_192_down2_dwpw_dw_depthwise_70058_10272",
+            "shape": [
+              1,
+              96,
+              96,
+              32
+            ]
+          }
+        },
+        {
+          "attributes": {},
+          "input_names": {
+            "input": {
+              "dt": "Int8",
+              "layout": "NHWC",
+              "name": "yolo_ra8p1_tiny_192_down2_dwpw_dw_relu_Relu_yolo_ra8p1_tiny_192_down2_dwpw_dw_bn_FusedBatchNormV3_yolo_ra8p1_tiny_192_b3_dw_depthwise_yolo_ra8p1_tiny_192_down2_dwpw_dw_depthwise_70058_70113_10179",
+              "shape": [
+                1,
+                96,
+                96,
+                32
+              ]
+            }
+          },
+          "op_name": "TFLiteDequantize",
+          "output": {
+            "dt": "Float32",
+            "layout": "NHWC",
+            "name": "yolo_ra8p1_tiny_192_down2_dwpw_dw_relu_Relu_yolo_ra8p1_tiny_192_down2_dwpw_dw_bn_FusedBatchNormV3_yolo_ra8p1_tiny_192_b3_dw_depthwise_yolo_ra8p1_tiny_192_down2_dwpw_dw_depthwise_70058_70113",
+            "shape": [
+              1,
+              96,
+              96,
+              32
+            ]
+          }
+        },
+        {
+          "attributes": {},
+          "input_names": {
+            "bias": {
+              "dt": "Int32",
+              "layout": "C",
+              "name": "FloatVecConstant_70007_10178",
+              "shape": [
+                32
+              ]
+            },
+            "input": {
+              "dt": "Int8",
+              "layout": "NHWC",
+              "name": "yolo_ra8p1_tiny_192_b2_pw_relu2_Relu_yolo_ra8p1_tiny_192_b2_pw_bn2_FusedBatchNormV3_yolo_ra8p1_tiny_192_b3_dw_depthwise_yolo_ra8p1_tiny_192_b2_pw_Conv2D_70057_10177",
+              "shape": [
+                1,
+                96,
+                96,
+                32
+              ]
+            },
+            "kernel": {
+              "dt": "Int8",
+              "layout": "OHWI",
+              "name": "FloatVecConstant_70026_transposed_70112_10176",
+              "shape": [
+                1,
+                3,
+                3,
+                32
+              ]
+            }
+          },
+          "op_name": "TFLiteQConv2dBias",
+          "output": {
+            "dt": "Int8",
+            "layout": "NHWC",
+            "name": "yolo_ra8p1_tiny_192_down2_dwpw_dw_relu_Relu_yolo_ra8p1_tiny_192_down2_dwpw_dw_bn_FusedBatchNormV3_yolo_ra8p1_tiny_192_b3_dw_depthwise_yolo_ra8p1_tiny_192_down2_dwpw_dw_depthwise_70058_70113_10179",
+            "shape": [
+              1,
+              96,
+              96,
+              32
+            ]
+          }
+        },
+        {
+          "attributes": {},
+          "input_names": {
+            "input": {
+              "dt": "Float32",
+              "layout": "NHWC",
+              "name": "yolo_ra8p1_tiny_192_down2_dwpw_dw_relu_Relu_yolo_ra8p1_tiny_192_down2_dwpw_dw_bn_FusedBatchNormV3_yolo_ra8p1_tiny_192_b3_dw_depthwise_yolo_ra8p1_tiny_192_down2_dwpw_dw_depthwise_70058_70113",
+              "shape": [
+                1,
+                96,
+                96,
+                32
+              ]
+            }
+          },
+          "op_name": "TFLiteQuantize",
+          "output": {
+            "dt": "Int8",
+            "layout": "NHWC",
+            "name": "yolo_ra8p1_tiny_192_down2_dwpw_dw_relu_Relu_yolo_ra8p1_tiny_192_down2_dwpw_dw_bn_FusedBatchNormV3_yolo_ra8p1_tiny_192_b3_dw_depthwise_yolo_ra8p1_tiny_192_down2_dwpw_dw_depthwise_70058_70113_10271",
+            "shape": [
+              1,
+              96,
+              96,
+              32
+            ]
+          }
+        },
+        {
+          "attributes": {},
+          "input_names": {
+            "input": {
+              "dt": "Int8",
+              "layout": "NHWC",
+              "name": "yolo_ra8p1_tiny_192_down2_dwpw_pw_relu2_Relu_yolo_ra8p1_tiny_192_down2_dwpw_pw_bn2_FusedBatchNormV3_yolo_ra8p1_tiny_192_b3_dw_depthwise_yolo_ra8p1_tiny_192_down2_dwpw_pw_Conv2D_70059_10275",
+              "shape": [
+                1,
+                96,
+                96,
+                32
+              ]
+            }
+          },
+          "op_name": "TFLiteDequantize",
+          "output": {
+            "dt": "Float32",
+            "layout": "NHWC",
+            "name": "yolo_ra8p1_tiny_192_down2_dwpw_pw_relu2_Relu_yolo_ra8p1_tiny_192_down2_dwpw_pw_bn2_FusedBatchNormV3_yolo_ra8p1_tiny_192_b3_dw_depthwise_yolo_ra8p1_tiny_192_down2_dwpw_pw_Conv2D_70059",
+            "shape": [
+              1,
+              96,
+              96,
+              32
+            ]
+          }
+        },
+        {
+          "attributes": {},
+          "input_names": {
+            "input": {
+              "dt": "Int8",
+              "layout": "NHWC",
+              "name": "yolo_ra8p1_tiny_192_down2_dwpw_pw_relu2_Relu_yolo_ra8p1_tiny_192_down2_dwpw_pw_bn2_FusedBatchNormV3_yolo_ra8p1_tiny_192_b3_dw_depthwise_yolo_ra8p1_tiny_192_down2_dwpw_pw_Conv2D_70059_70115_10274",
+              "shape": [
+                1,
+                96,
+                96,
+                32
+              ]
+            }
+          },
+          "op_name": "TFLiteRelu",
+          "output": {
+            "dt": "Int8",
+            "layout": "NHWC",
+            "name": "yolo_ra8p1_tiny_192_down2_dwpw_pw_relu2_Relu_yolo_ra8p1_tiny_192_down2_dwpw_pw_bn2_FusedBatchNormV3_yolo_ra8p1_tiny_192_b3_dw_depthwise_yolo_ra8p1_tiny_192_down2_dwpw_pw_Conv2D_70059_10275",
+            "shape": [
+              1,
+              96,
+              96,
+              32
+            ]
+          }
+        },
+        {
+          "attributes": {},
+          "input_names": {
+            "input": {
+              "dt": "Float32",
+              "layout": "NHWC",
+              "name": "yolo_ra8p1_tiny_192_down2_dwpw_pw_relu2_Relu_yolo_ra8p1_tiny_192_down2_dwpw_pw_bn2_FusedBatchNormV3_yolo_ra8p1_tiny_192_b3_dw_depthwise_yolo_ra8p1_tiny_192_down2_dwpw_pw_Conv2D_70059",
+              "shape": [
+                1,
+                96,
+                96,
+                32
+              ]
+            }
+          },
+          "op_name": "TFLiteQuantize",
+          "output": {
+            "dt": "Int8",
+            "layout": "NHWC",
+            "name": "yolo_ra8p1_tiny_192_down2_dwpw_pw_relu2_Relu_yolo_ra8p1_tiny_192_down2_dwpw_pw_bn2_FusedBatchNormV3_yolo_ra8p1_tiny_192_b3_dw_depthwise_yolo_ra8p1_tiny_192_down2_dwpw_pw_Conv2D_70059_10313",
+            "shape": [
+              1,
+              96,
+              96,
+              32
+            ]
+          }
+        },
+        {
+          "attributes": {},
+          "input_names": {
+            "input": {
+              "dt": "Int8",
+              "layout": "NHWC",
+              "name": "yolo_ra8p1_tiny_192_down2_dwpw_pw_relu2_Relu_yolo_ra8p1_tiny_192_down2_dwpw_pw_bn2_FusedBatchNormV3_yolo_ra8p1_tiny_192_b3_dw_depthwise_yolo_ra8p1_tiny_192_down2_dwpw_pw_Conv2D_70059_70115_10184",
+              "shape": [
+                1,
+                96,
+                96,
+                32
+              ]
+            }
+          },
+          "op_name": "TFLiteDequantize",
+          "output": {
+            "dt": "Float32",
+            "layout": "NHWC",
+            "name": "yolo_ra8p1_tiny_192_down2_dwpw_pw_relu2_Relu_yolo_ra8p1_tiny_192_down2_dwpw_pw_bn2_FusedBatchNormV3_yolo_ra8p1_tiny_192_b3_dw_depthwise_yolo_ra8p1_tiny_192_down2_dwpw_pw_Conv2D_70059_70115",
+            "shape": [
+              1,
+              96,
+              96,
+              32
+            ]
+          }
+        },
+        {
+          "attributes": {},
+          "input_names": {
+            "bias": {
+              "dt": "Int32",
+              "layout": "C",
+              "name": "FloatVecConstant_70008_10183",
+              "shape": [
+                32
+              ]
+            },
+            "input": {
+              "dt": "Int8",
+              "layout": "NHWC",
+              "name": "yolo_ra8p1_tiny_192_down2_dwpw_dw_relu_Relu_yolo_ra8p1_tiny_192_down2_dwpw_dw_bn_FusedBatchNormV3_yolo_ra8p1_tiny_192_b3_dw_depthwise_yolo_ra8p1_tiny_192_down2_dwpw_dw_depthwise_70058_10182",
+              "shape": [
+                1,
+                96,
+                96,
+                32
+              ]
+            },
+            "kernel": {
+              "dt": "Int8",
+              "layout": "OHWI",
+              "name": "FloatVecConstant_70040_10181",
+              "shape": [
+                32,
+                1,
+                1,
+                32
+              ]
+            }
+          },
+          "op_name": "TFLiteQConv2dBias",
+          "output": {
+            "dt": "Int8",
+            "layout": "NHWC",
+            "name": "yolo_ra8p1_tiny_192_down2_dwpw_pw_relu2_Relu_yolo_ra8p1_tiny_192_down2_dwpw_pw_bn2_FusedBatchNormV3_yolo_ra8p1_tiny_192_b3_dw_depthwise_yolo_ra8p1_tiny_192_down2_dwpw_pw_Conv2D_70059_70115_10184",
+            "shape": [
+              1,
+              96,
+              96,
+              32
+            ]
+          }
+        },
+        {
+          "attributes": {},
+          "input_names": {
+            "input": {
+              "dt": "Float32",
+              "layout": "NHWC",
+              "name": "yolo_ra8p1_tiny_192_down2_dwpw_pw_relu2_Relu_yolo_ra8p1_tiny_192_down2_dwpw_pw_bn2_FusedBatchNormV3_yolo_ra8p1_tiny_192_b3_dw_depthwise_yolo_ra8p1_tiny_192_down2_dwpw_pw_Conv2D_70059_70115",
+              "shape": [
+                1,
+                96,
+                96,
+                32
+              ]
+            }
+          },
+          "op_name": "TFLiteQuantize",
+          "output": {
+            "dt": "Int8",
+            "layout": "NHWC",
+            "name": "yolo_ra8p1_tiny_192_down2_dwpw_pw_relu2_Relu_yolo_ra8p1_tiny_192_down2_dwpw_pw_bn2_FusedBatchNormV3_yolo_ra8p1_tiny_192_b3_dw_depthwise_yolo_ra8p1_tiny_192_down2_dwpw_pw_Conv2D_70059_70115_10274",
+            "shape": [
+              1,
+              96,
+              96,
+              32
+            ]
+          }
+        },
+        {
+          "attributes": {},
+          "input_names": {
+            "input": {
+              "dt": "Int8",
+              "layout": "NHWC",
+              "name": "yolo_ra8p1_tiny_192_down2_pool_MaxPool_70060_10314",
+              "shape": [
+                1,
+                48,
+                48,
+                32
+              ]
+            }
+          },
+          "op_name": "TFLiteDequantize",
+          "output": {
+            "dt": "Float32",
+            "layout": "NHWC",
+            "name": "yolo_ra8p1_tiny_192_down2_pool_MaxPool_70060",
+            "shape": [
+              1,
+              48,
+              48,
+              32
+            ]
+          }
+        },
+        {
+          "attributes": {},
+          "input_names": {
+            "input": {
+              "dt": "Float32",
+              "layout": "NHWC",
+              "name": "yolo_ra8p1_tiny_192_down2_pool_MaxPool_70060",
+              "shape": [
+                1,
+                48,
+                48,
+                32
+              ]
+            }
+          },
+          "op_name": "TFLiteQuantize",
+          "output": {
+            "dt": "Int8",
+            "layout": "NHWC",
+            "name": "yolo_ra8p1_tiny_192_down2_pool_MaxPool_70060_10147",
+            "shape": [
+              1,
+              48,
+              48,
+              32
+            ]
+          }
+        },
+        {
+          "attributes": {},
+          "input_names": {
+            "input": {
+              "dt": "Int8",
+              "layout": "NHWC",
+              "name": "yolo_ra8p1_tiny_192_down2_dwpw_pw_relu2_Relu_yolo_ra8p1_tiny_192_down2_dwpw_pw_bn2_FusedBatchNormV3_yolo_ra8p1_tiny_192_b3_dw_depthwise_yolo_ra8p1_tiny_192_down2_dwpw_pw_Conv2D_70059_10313",
+              "shape": [
+                1,
+                96,
+                96,
+                32
+              ]
+            }
+          },
+          "op_name": "TFLiteMaxPool",
+          "output": {
+            "dt": "Int8",
+            "layout": "NHWC",
+            "name": "yolo_ra8p1_tiny_192_down2_pool_MaxPool_70060_10314",
+            "shape": [
+              1,
+              48,
+              48,
+              32
+            ]
+          }
+        },
+        {
+          "attributes": {},
+          "input_names": {
+            "input": {
+              "dt": "Int8",
+              "layout": "NHWC",
+              "name": "yolo_ra8p1_tiny_192_down3_dwpw_dw_relu_Relu_yolo_ra8p1_tiny_192_down3_dwpw_dw_bn_FusedBatchNormV3_yolo_ra8p1_tiny_192_b4_dw_depthwise_yolo_ra8p1_tiny_192_down3_dwpw_dw_depthwise_70063_10278",
+              "shape": [
+                1,
+                48,
+                48,
+                48
+              ]
+            }
+          },
+          "op_name": "TFLiteDequantize",
+          "output": {
+            "dt": "Float32",
+            "layout": "NHWC",
+            "name": "yolo_ra8p1_tiny_192_down3_dwpw_dw_relu_Relu_yolo_ra8p1_tiny_192_down3_dwpw_dw_bn_FusedBatchNormV3_yolo_ra8p1_tiny_192_b4_dw_depthwise_yolo_ra8p1_tiny_192_down3_dwpw_dw_depthwise_70063",
+            "shape": [
+              1,
+              48,
+              48,
+              48
+            ]
+          }
+        },
+        {
+          "attributes": {},
+          "input_names": {
+            "input": {
+              "dt": "Float32",
+              "layout": "NHWC",
+              "name": "yolo_ra8p1_tiny_192_down3_dwpw_dw_relu_Relu_yolo_ra8p1_tiny_192_down3_dwpw_dw_bn_FusedBatchNormV3_yolo_ra8p1_tiny_192_b4_dw_depthwise_yolo_ra8p1_tiny_192_down3_dwpw_dw_depthwise_70063",
+              "shape": [
+                1,
+                48,
+                48,
+                48
+              ]
+            }
+          },
+          "op_name": "TFLiteQuantize",
+          "output": {
+            "dt": "Int8",
+            "layout": "NHWC",
+            "name": "yolo_ra8p1_tiny_192_down3_dwpw_dw_relu_Relu_yolo_ra8p1_tiny_192_down3_dwpw_dw_bn_FusedBatchNormV3_yolo_ra8p1_tiny_192_b4_dw_depthwise_yolo_ra8p1_tiny_192_down3_dwpw_dw_depthwise_70063_10192",
+            "shape": [
+              1,
+              48,
+              48,
+              48
+            ]
+          }
+        },
+        {
+          "attributes": {},
+          "input_names": {
+            "input": {
+              "dt": "Int8",
+              "layout": "NHWC",
+              "name": "yolo_ra8p1_tiny_192_down3_dwpw_dw_relu_Relu_yolo_ra8p1_tiny_192_down3_dwpw_dw_bn_FusedBatchNormV3_yolo_ra8p1_tiny_192_b4_dw_depthwise_yolo_ra8p1_tiny_192_down3_dwpw_dw_depthwise_70063_70118_10277",
+              "shape": [
+                1,
+                48,
+                48,
+                48
+              ]
+            }
+          },
+          "op_name": "TFLiteRelu",
+          "output": {
+            "dt": "Int8",
+            "layout": "NHWC",
+            "name": "yolo_ra8p1_tiny_192_down3_dwpw_dw_relu_Relu_yolo_ra8p1_tiny_192_down3_dwpw_dw_bn_FusedBatchNormV3_yolo_ra8p1_tiny_192_b4_dw_depthwise_yolo_ra8p1_tiny_192_down3_dwpw_dw_depthwise_70063_10278",
+            "shape": [
+              1,
+              48,
+              48,
+              48
+            ]
+          }
+        },
+        {
+          "attributes": {},
+          "input_names": {
+            "input": {
+              "dt": "Int8",
+              "layout": "NHWC",
+              "name": "yolo_ra8p1_tiny_192_down3_dwpw_dw_relu_Relu_yolo_ra8p1_tiny_192_down3_dwpw_dw_bn_FusedBatchNormV3_yolo_ra8p1_tiny_192_b4_dw_depthwise_yolo_ra8p1_tiny_192_down3_dwpw_dw_depthwise_70063_70118_10189",
+              "shape": [
+                1,
+                48,
+                48,
+                48
+              ]
+            }
+          },
+          "op_name": "TFLiteDequantize",
+          "output": {
+            "dt": "Float32",
+            "layout": "NHWC",
+            "name": "yolo_ra8p1_tiny_192_down3_dwpw_dw_relu_Relu_yolo_ra8p1_tiny_192_down3_dwpw_dw_bn_FusedBatchNormV3_yolo_ra8p1_tiny_192_b4_dw_depthwise_yolo_ra8p1_tiny_192_down3_dwpw_dw_depthwise_70063_70118",
+            "shape": [
+              1,
+              48,
+              48,
+              48
+            ]
+          }
+        },
+        {
+          "attributes": {},
+          "input_names": {
+            "bias": {
+              "dt": "Int32",
+              "layout": "C",
+              "name": "FloatVecConstant_70011_10188",
+              "shape": [
+                48
+              ]
+            },
+            "input": {
+              "dt": "Int8",
+              "layout": "NHWC",
+              "name": "yolo_ra8p1_tiny_192_b3_pw_relu2_Relu_yolo_ra8p1_tiny_192_b3_pw_bn2_FusedBatchNormV3_yolo_ra8p1_tiny_192_b4_dw_depthwise_yolo_ra8p1_tiny_192_b3_pw_Conv2D_70062_10187",
+              "shape": [
+                1,
+                48,
+                48,
+                48
+              ]
+            },
+            "kernel": {
+              "dt": "Int8",
+              "layout": "OHWI",
+              "name": "FloatVecConstant_70028_transposed_70117_10186",
+              "shape": [
+                1,
+                3,
+                3,
+                48
+              ]
+            }
+          },
+          "op_name": "TFLiteQConv2dBias",
+          "output": {
+            "dt": "Int8",
+            "layout": "NHWC",
+            "name": "yolo_ra8p1_tiny_192_down3_dwpw_dw_relu_Relu_yolo_ra8p1_tiny_192_down3_dwpw_dw_bn_FusedBatchNormV3_yolo_ra8p1_tiny_192_b4_dw_depthwise_yolo_ra8p1_tiny_192_down3_dwpw_dw_depthwise_70063_70118_10189",
+            "shape": [
+              1,
+              48,
+              48,
+              48
+            ]
+          }
+        },
+        {
+          "attributes": {},
+          "input_names": {
+            "input": {
+              "dt": "Float32",
+              "layout": "NHWC",
+              "name": "yolo_ra8p1_tiny_192_down3_dwpw_dw_relu_Relu_yolo_ra8p1_tiny_192_down3_dwpw_dw_bn_FusedBatchNormV3_yolo_ra8p1_tiny_192_b4_dw_depthwise_yolo_ra8p1_tiny_192_down3_dwpw_dw_depthwise_70063_70118",
+              "shape": [
+                1,
+                48,
+                48,
+                48
+              ]
+            }
+          },
+          "op_name": "TFLiteQuantize",
+          "output": {
+            "dt": "Int8",
+            "layout": "NHWC",
+            "name": "yolo_ra8p1_tiny_192_down3_dwpw_dw_relu_Relu_yolo_ra8p1_tiny_192_down3_dwpw_dw_bn_FusedBatchNormV3_yolo_ra8p1_tiny_192_b4_dw_depthwise_yolo_ra8p1_tiny_192_down3_dwpw_dw_depthwise_70063_70118_10277",
+            "shape": [
+              1,
+              48,
+              48,
+              48
+            ]
+          }
+        },
+        {
+          "attributes": {},
+          "input_names": {
+            "input": {
+              "dt": "Int8",
+              "layout": "NHWC",
+              "name": "yolo_ra8p1_tiny_192_down3_dwpw_pw_relu2_Relu_yolo_ra8p1_tiny_192_down3_dwpw_pw_bn2_FusedBatchNormV3_yolo_ra8p1_tiny_192_b4_dw_depthwise_yolo_ra8p1_tiny_192_down3_dwpw_pw_Conv2D_70064_10281",
+              "shape": [
+                1,
+                48,
+                48,
+                48
+              ]
+            }
+          },
+          "op_name": "TFLiteDequantize",
+          "output": {
+            "dt": "Float32",
+            "layout": "NHWC",
+            "name": "yolo_ra8p1_tiny_192_down3_dwpw_pw_relu2_Relu_yolo_ra8p1_tiny_192_down3_dwpw_pw_bn2_FusedBatchNormV3_yolo_ra8p1_tiny_192_b4_dw_depthwise_yolo_ra8p1_tiny_192_down3_dwpw_pw_Conv2D_70064",
+            "shape": [
+              1,
+              48,
+              48,
+              48
+            ]
+          }
+        },
+        {
+          "attributes": {},
+          "input_names": {
+            "input": {
+              "dt": "Int8",
+              "layout": "NHWC",
+              "name": "yolo_ra8p1_tiny_192_down3_dwpw_pw_relu2_Relu_yolo_ra8p1_tiny_192_down3_dwpw_pw_bn2_FusedBatchNormV3_yolo_ra8p1_tiny_192_b4_dw_depthwise_yolo_ra8p1_tiny_192_down3_dwpw_pw_Conv2D_70064_70120_10280",
+              "shape": [
+                1,
+                48,
+                48,
+                48
+              ]
+            }
+          },
+          "op_name": "TFLiteRelu",
+          "output": {
+            "dt": "Int8",
+            "layout": "NHWC",
+            "name": "yolo_ra8p1_tiny_192_down3_dwpw_pw_relu2_Relu_yolo_ra8p1_tiny_192_down3_dwpw_pw_bn2_FusedBatchNormV3_yolo_ra8p1_tiny_192_b4_dw_depthwise_yolo_ra8p1_tiny_192_down3_dwpw_pw_Conv2D_70064_10281",
+            "shape": [
+              1,
+              48,
+              48,
+              48
+            ]
+          }
+        },
+        {
+          "attributes": {},
+          "input_names": {
+            "input": {
+              "dt": "Float32",
+              "layout": "NHWC",
+              "name": "yolo_ra8p1_tiny_192_down3_dwpw_pw_relu2_Relu_yolo_ra8p1_tiny_192_down3_dwpw_pw_bn2_FusedBatchNormV3_yolo_ra8p1_tiny_192_b4_dw_depthwise_yolo_ra8p1_tiny_192_down3_dwpw_pw_Conv2D_70064",
+              "shape": [
+                1,
+                48,
+                48,
+                48
+              ]
+            }
+          },
+          "op_name": "TFLiteQuantize",
+          "output": {
+            "dt": "Int8",
+            "layout": "NHWC",
+            "name": "yolo_ra8p1_tiny_192_down3_dwpw_pw_relu2_Relu_yolo_ra8p1_tiny_192_down3_dwpw_pw_bn2_FusedBatchNormV3_yolo_ra8p1_tiny_192_b4_dw_depthwise_yolo_ra8p1_tiny_192_down3_dwpw_pw_Conv2D_70064_10316",
+            "shape": [
+              1,
+              48,
+              48,
+              48
+            ]
+          }
+        },
+        {
+          "attributes": {},
+          "input_names": {
+            "input": {
+              "dt": "Int8",
+              "layout": "NHWC",
+              "name": "yolo_ra8p1_tiny_192_down3_dwpw_pw_relu2_Relu_yolo_ra8p1_tiny_192_down3_dwpw_pw_bn2_FusedBatchNormV3_yolo_ra8p1_tiny_192_b4_dw_depthwise_yolo_ra8p1_tiny_192_down3_dwpw_pw_Conv2D_70064_70120_10194",
+              "shape": [
+                1,
+                48,
+                48,
+                48
+              ]
+            }
+          },
+          "op_name": "TFLiteDequantize",
+          "output": {
+            "dt": "Float32",
+            "layout": "NHWC",
+            "name": "yolo_ra8p1_tiny_192_down3_dwpw_pw_relu2_Relu_yolo_ra8p1_tiny_192_down3_dwpw_pw_bn2_FusedBatchNormV3_yolo_ra8p1_tiny_192_b4_dw_depthwise_yolo_ra8p1_tiny_192_down3_dwpw_pw_Conv2D_70064_70120",
+            "shape": [
+              1,
+              48,
+              48,
+              48
+            ]
+          }
+        },
+        {
+          "attributes": {},
+          "input_names": {
+            "bias": {
+              "dt": "Int32",
+              "layout": "C",
+              "name": "FloatVecConstant_70012_10193",
+              "shape": [
+                48
+              ]
+            },
+            "input": {
+              "dt": "Int8",
+              "layout": "NHWC",
+              "name": "yolo_ra8p1_tiny_192_down3_dwpw_dw_relu_Relu_yolo_ra8p1_tiny_192_down3_dwpw_dw_bn_FusedBatchNormV3_yolo_ra8p1_tiny_192_b4_dw_depthwise_yolo_ra8p1_tiny_192_down3_dwpw_dw_depthwise_70063_10192",
+              "shape": [
+                1,
+                48,
+                48,
+                48
+              ]
+            },
+            "kernel": {
+              "dt": "Int8",
+              "layout": "OHWI",
+              "name": "FloatVecConstant_70042_10191",
+              "shape": [
+                48,
+                1,
+                1,
+                48
+              ]
+            }
+          },
+          "op_name": "TFLiteQConv2dBias",
+          "output": {
+            "dt": "Int8",
+            "layout": "NHWC",
+            "name": "yolo_ra8p1_tiny_192_down3_dwpw_pw_relu2_Relu_yolo_ra8p1_tiny_192_down3_dwpw_pw_bn2_FusedBatchNormV3_yolo_ra8p1_tiny_192_b4_dw_depthwise_yolo_ra8p1_tiny_192_down3_dwpw_pw_Conv2D_70064_70120_10194",
+            "shape": [
+              1,
+              48,
+              48,
+              48
+            ]
+          }
+        },
+        {
+          "attributes": {},
+          "input_names": {
+            "input": {
+              "dt": "Float32",
+              "layout": "NHWC",
+              "name": "yolo_ra8p1_tiny_192_down3_dwpw_pw_relu2_Relu_yolo_ra8p1_tiny_192_down3_dwpw_pw_bn2_FusedBatchNormV3_yolo_ra8p1_tiny_192_b4_dw_depthwise_yolo_ra8p1_tiny_192_down3_dwpw_pw_Conv2D_70064_70120",
+              "shape": [
+                1,
+                48,
+                48,
+                48
+              ]
+            }
+          },
+          "op_name": "TFLiteQuantize",
+          "output": {
+            "dt": "Int8",
+            "layout": "NHWC",
+            "name": "yolo_ra8p1_tiny_192_down3_dwpw_pw_relu2_Relu_yolo_ra8p1_tiny_192_down3_dwpw_pw_bn2_FusedBatchNormV3_yolo_ra8p1_tiny_192_b4_dw_depthwise_yolo_ra8p1_tiny_192_down3_dwpw_pw_Conv2D_70064_70120_10280",
+            "shape": [
+              1,
+              48,
+              48,
+              48
+            ]
+          }
+        },
+        {
+          "attributes": {},
+          "input_names": {
+            "input": {
+              "dt": "Int8",
+              "layout": "NHWC",
+              "name": "yolo_ra8p1_tiny_192_down3_pool_MaxPool_70065_10317",
+              "shape": [
+                1,
+                24,
+                24,
+                48
+              ]
+            }
+          },
+          "op_name": "TFLiteDequantize",
+          "output": {
+            "dt": "Float32",
+            "layout": "NHWC",
+            "name": "yolo_ra8p1_tiny_192_down3_pool_MaxPool_70065",
+            "shape": [
+              1,
+              24,
+              24,
+              48
+            ]
+          }
+        },
+        {
+          "attributes": {},
+          "input_names": {
+            "input": {
+              "dt": "Float32",
+              "layout": "NHWC",
+              "name": "yolo_ra8p1_tiny_192_down3_pool_MaxPool_70065",
+              "shape": [
+                1,
+                24,
+                24,
+                48
+              ]
+            }
+          },
+          "op_name": "TFLiteQuantize",
+          "output": {
+            "dt": "Int8",
+            "layout": "NHWC",
+            "name": "yolo_ra8p1_tiny_192_down3_pool_MaxPool_70065_10157",
+            "shape": [
+              1,
+              24,
+              24,
+              48
+            ]
+          }
+        },
+        {
+          "attributes": {},
+          "input_names": {
+            "input": {
+              "dt": "Int8",
+              "layout": "NHWC",
+              "name": "yolo_ra8p1_tiny_192_down3_dwpw_pw_relu2_Relu_yolo_ra8p1_tiny_192_down3_dwpw_pw_bn2_FusedBatchNormV3_yolo_ra8p1_tiny_192_b4_dw_depthwise_yolo_ra8p1_tiny_192_down3_dwpw_pw_Conv2D_70064_10316",
+              "shape": [
+                1,
+                48,
+                48,
+                48
+              ]
+            }
+          },
+          "op_name": "TFLiteMaxPool",
+          "output": {
+            "dt": "Int8",
+            "layout": "NHWC",
+            "name": "yolo_ra8p1_tiny_192_down3_pool_MaxPool_70065_10317",
+            "shape": [
+              1,
+              24,
+              24,
+              48
+            ]
+          }
+        },
+        {
+          "attributes": {},
+          "input_names": {
+            "input": {
+              "dt": "Int8",
+              "layout": "NHWC",
+              "name": "yolo_ra8p1_tiny_192_down4_dwpw_dw_relu_Relu_yolo_ra8p1_tiny_192_down4_dwpw_dw_bn_FusedBatchNormV3_yolo_ra8p1_tiny_192_f12_refine_dw_depthwise_yolo_ra8p1_tiny_192_down4_dwpw_dw_depthwise_70068_10284",
+              "shape": [
+                1,
+                24,
+                24,
+                64
+              ]
+            }
+          },
+          "op_name": "TFLiteDequantize",
+          "output": {
+            "dt": "Float32",
+            "layout": "NHWC",
+            "name": "yolo_ra8p1_tiny_192_down4_dwpw_dw_relu_Relu_yolo_ra8p1_tiny_192_down4_dwpw_dw_bn_FusedBatchNormV3_yolo_ra8p1_tiny_192_f12_refine_dw_depthwise_yolo_ra8p1_tiny_192_down4_dwpw_dw_depthwise_70068",
+            "shape": [
+              1,
+              24,
+              24,
+              64
+            ]
+          }
+        },
+        {
+          "attributes": {},
+          "input_names": {
+            "input": {
+              "dt": "Float32",
+              "layout": "NHWC",
+              "name": "yolo_ra8p1_tiny_192_down4_dwpw_dw_relu_Relu_yolo_ra8p1_tiny_192_down4_dwpw_dw_bn_FusedBatchNormV3_yolo_ra8p1_tiny_192_f12_refine_dw_depthwise_yolo_ra8p1_tiny_192_down4_dwpw_dw_depthwise_70068",
+              "shape": [
+                1,
+                24,
+                24,
+                64
+              ]
+            }
+          },
+          "op_name": "TFLiteQuantize",
+          "output": {
+            "dt": "Int8",
+            "layout": "NHWC",
+            "name": "yolo_ra8p1_tiny_192_down4_dwpw_dw_relu_Relu_yolo_ra8p1_tiny_192_down4_dwpw_dw_bn_FusedBatchNormV3_yolo_ra8p1_tiny_192_f12_refine_dw_depthwise_yolo_ra8p1_tiny_192_down4_dwpw_dw_depthwise_70068_10202",
+            "shape": [
+              1,
+              24,
+              24,
+              64
+            ]
+          }
+        },
+        {
+          "attributes": {},
+          "input_names": {
+            "input": {
+              "dt": "Int8",
+              "layout": "NHWC",
+              "name": "yolo_ra8p1_tiny_192_down4_dwpw_dw_relu_Relu_yolo_ra8p1_tiny_192_down4_dwpw_dw_bn_FusedBatchNormV3_yolo_ra8p1_tiny_192_f12_refine_dw_depthwise_yolo_ra8p1_tiny_192_down4_dwpw_dw_depthwise_70068_70123_10283",
+              "shape": [
+                1,
+                24,
+                24,
+                64
+              ]
+            }
+          },
+          "op_name": "TFLiteRelu",
+          "output": {
+            "dt": "Int8",
+            "layout": "NHWC",
+            "name": "yolo_ra8p1_tiny_192_down4_dwpw_dw_relu_Relu_yolo_ra8p1_tiny_192_down4_dwpw_dw_bn_FusedBatchNormV3_yolo_ra8p1_tiny_192_f12_refine_dw_depthwise_yolo_ra8p1_tiny_192_down4_dwpw_dw_depthwise_70068_10284",
+            "shape": [
+              1,
+              24,
+              24,
+              64
+            ]
+          }
+        },
+        {
+          "attributes": {},
+          "input_names": {
+            "input": {
+              "dt": "Int8",
+              "layout": "NHWC",
+              "name": "yolo_ra8p1_tiny_192_down4_dwpw_dw_relu_Relu_yolo_ra8p1_tiny_192_down4_dwpw_dw_bn_FusedBatchNormV3_yolo_ra8p1_tiny_192_f12_refine_dw_depthwise_yolo_ra8p1_tiny_192_down4_dwpw_dw_depthwise_70068_70123_10199",
+              "shape": [
+                1,
+                24,
+                24,
+                64
+              ]
+            }
+          },
+          "op_name": "TFLiteDequantize",
+          "output": {
+            "dt": "Float32",
+            "layout": "NHWC",
+            "name": "yolo_ra8p1_tiny_192_down4_dwpw_dw_relu_Relu_yolo_ra8p1_tiny_192_down4_dwpw_dw_bn_FusedBatchNormV3_yolo_ra8p1_tiny_192_f12_refine_dw_depthwise_yolo_ra8p1_tiny_192_down4_dwpw_dw_depthwise_70068_70123",
+            "shape": [
+              1,
+              24,
+              24,
+              64
+            ]
+          }
+        },
+        {
+          "attributes": {},
+          "input_names": {
+            "bias": {
+              "dt": "Int32",
+              "layout": "C",
+              "name": "FloatVecConstant_70015_10198",
+              "shape": [
+                64
+              ]
+            },
+            "input": {
+              "dt": "Int8",
+              "layout": "NHWC",
+              "name": "yolo_ra8p1_tiny_192_b4_pw_relu2_Relu_yolo_ra8p1_tiny_192_b4_pw_bn2_FusedBatchNormV3_yolo_ra8p1_tiny_192_f12_refine_dw_depthwise_yolo_ra8p1_tiny_192_b4_pw_Conv2D_70067_10197",
+              "shape": [
+                1,
+                24,
+                24,
+                64
+              ]
+            },
+            "kernel": {
+              "dt": "Int8",
+              "layout": "OHWI",
+              "name": "FloatVecConstant_70030_transposed_70122_10196",
+              "shape": [
+                1,
+                3,
+                3,
+                64
+              ]
+            }
+          },
+          "op_name": "TFLiteQConv2dBias",
+          "output": {
+            "dt": "Int8",
+            "layout": "NHWC",
+            "name": "yolo_ra8p1_tiny_192_down4_dwpw_dw_relu_Relu_yolo_ra8p1_tiny_192_down4_dwpw_dw_bn_FusedBatchNormV3_yolo_ra8p1_tiny_192_f12_refine_dw_depthwise_yolo_ra8p1_tiny_192_down4_dwpw_dw_depthwise_70068_70123_10199",
+            "shape": [
+              1,
+              24,
+              24,
+              64
+            ]
+          }
+        },
+        {
+          "attributes": {},
+          "input_names": {
+            "input": {
+              "dt": "Float32",
+              "layout": "NHWC",
+              "name": "yolo_ra8p1_tiny_192_down4_dwpw_dw_relu_Relu_yolo_ra8p1_tiny_192_down4_dwpw_dw_bn_FusedBatchNormV3_yolo_ra8p1_tiny_192_f12_refine_dw_depthwise_yolo_ra8p1_tiny_192_down4_dwpw_dw_depthwise_70068_70123",
+              "shape": [
+                1,
+                24,
+                24,
+                64
+              ]
+            }
+          },
+          "op_name": "TFLiteQuantize",
+          "output": {
+            "dt": "Int8",
+            "layout": "NHWC",
+            "name": "yolo_ra8p1_tiny_192_down4_dwpw_dw_relu_Relu_yolo_ra8p1_tiny_192_down4_dwpw_dw_bn_FusedBatchNormV3_yolo_ra8p1_tiny_192_f12_refine_dw_depthwise_yolo_ra8p1_tiny_192_down4_dwpw_dw_depthwise_70068_70123_10283",
+            "shape": [
+              1,
+              24,
+              24,
+              64
+            ]
+          }
+        },
+        {
+          "attributes": {},
+          "input_names": {
+            "input": {
+              "dt": "Int8",
+              "layout": "NHWC",
+              "name": "yolo_ra8p1_tiny_192_down4_dwpw_pw_relu2_Relu_yolo_ra8p1_tiny_192_down4_dwpw_pw_bn2_FusedBatchNormV3_yolo_ra8p1_tiny_192_f12_refine_dw_depthwise_yolo_ra8p1_tiny_192_down4_dwpw_pw_Conv2D_70069_10287",
+              "shape": [
+                1,
+                24,
+                24,
+                64
+              ]
+            }
+          },
+          "op_name": "TFLiteDequantize",
+          "output": {
+            "dt": "Float32",
+            "layout": "NHWC",
+            "name": "yolo_ra8p1_tiny_192_down4_dwpw_pw_relu2_Relu_yolo_ra8p1_tiny_192_down4_dwpw_pw_bn2_FusedBatchNormV3_yolo_ra8p1_tiny_192_f12_refine_dw_depthwise_yolo_ra8p1_tiny_192_down4_dwpw_pw_Conv2D_70069",
+            "shape": [
+              1,
+              24,
+              24,
+              64
+            ]
+          }
+        },
+        {
+          "attributes": {},
+          "input_names": {
+            "input": {
+              "dt": "Int8",
+              "layout": "NHWC",
+              "name": "yolo_ra8p1_tiny_192_down4_dwpw_pw_relu2_Relu_yolo_ra8p1_tiny_192_down4_dwpw_pw_bn2_FusedBatchNormV3_yolo_ra8p1_tiny_192_f12_refine_dw_depthwise_yolo_ra8p1_tiny_192_down4_dwpw_pw_Conv2D_70069_70125_10286",
+              "shape": [
+                1,
+                24,
+                24,
+                64
+              ]
+            }
+          },
+          "op_name": "TFLiteRelu",
+          "output": {
+            "dt": "Int8",
+            "layout": "NHWC",
+            "name": "yolo_ra8p1_tiny_192_down4_dwpw_pw_relu2_Relu_yolo_ra8p1_tiny_192_down4_dwpw_pw_bn2_FusedBatchNormV3_yolo_ra8p1_tiny_192_f12_refine_dw_depthwise_yolo_ra8p1_tiny_192_down4_dwpw_pw_Conv2D_70069_10287",
+            "shape": [
+              1,
+              24,
+              24,
+              64
+            ]
+          }
+        },
+        {
+          "attributes": {},
+          "input_names": {
+            "input": {
+              "dt": "Float32",
+              "layout": "NHWC",
+              "name": "yolo_ra8p1_tiny_192_down4_dwpw_pw_relu2_Relu_yolo_ra8p1_tiny_192_down4_dwpw_pw_bn2_FusedBatchNormV3_yolo_ra8p1_tiny_192_f12_refine_dw_depthwise_yolo_ra8p1_tiny_192_down4_dwpw_pw_Conv2D_70069",
+              "shape": [
+                1,
+                24,
+                24,
+                64
+              ]
+            }
+          },
+          "op_name": "TFLiteQuantize",
+          "output": {
+            "dt": "Int8",
+            "layout": "NHWC",
+            "name": "yolo_ra8p1_tiny_192_down4_dwpw_pw_relu2_Relu_yolo_ra8p1_tiny_192_down4_dwpw_pw_bn2_FusedBatchNormV3_yolo_ra8p1_tiny_192_f12_refine_dw_depthwise_yolo_ra8p1_tiny_192_down4_dwpw_pw_Conv2D_70069_10319",
+            "shape": [
+              1,
+              24,
+              24,
+              64
+            ]
+          }
+        },
+        {
+          "attributes": {},
+          "input_names": {
+            "input": {
+              "dt": "Int8",
+              "layout": "NHWC",
+              "name": "yolo_ra8p1_tiny_192_down4_dwpw_pw_relu2_Relu_yolo_ra8p1_tiny_192_down4_dwpw_pw_bn2_FusedBatchNormV3_yolo_ra8p1_tiny_192_f12_refine_dw_depthwise_yolo_ra8p1_tiny_192_down4_dwpw_pw_Conv2D_70069_70125_10204",
+              "shape": [
+                1,
+                24,
+                24,
+                64
+              ]
+            }
+          },
+          "op_name": "TFLiteDequantize",
+          "output": {
+            "dt": "Float32",
+            "layout": "NHWC",
+            "name": "yolo_ra8p1_tiny_192_down4_dwpw_pw_relu2_Relu_yolo_ra8p1_tiny_192_down4_dwpw_pw_bn2_FusedBatchNormV3_yolo_ra8p1_tiny_192_f12_refine_dw_depthwise_yolo_ra8p1_tiny_192_down4_dwpw_pw_Conv2D_70069_70125",
+            "shape": [
+              1,
+              24,
+              24,
+              64
+            ]
+          }
+        },
+        {
+          "attributes": {},
+          "input_names": {
+            "bias": {
+              "dt": "Int32",
+              "layout": "C",
+              "name": "FloatVecConstant_70016_10203",
+              "shape": [
+                64
+              ]
+            },
+            "input": {
+              "dt": "Int8",
+              "layout": "NHWC",
+              "name": "yolo_ra8p1_tiny_192_down4_dwpw_dw_relu_Relu_yolo_ra8p1_tiny_192_down4_dwpw_dw_bn_FusedBatchNormV3_yolo_ra8p1_tiny_192_f12_refine_dw_depthwise_yolo_ra8p1_tiny_192_down4_dwpw_dw_depthwise_70068_10202",
+              "shape": [
+                1,
+                24,
+                24,
+                64
+              ]
+            },
+            "kernel": {
+              "dt": "Int8",
+              "layout": "OHWI",
+              "name": "FloatVecConstant_70044_10201",
+              "shape": [
+                64,
+                1,
+                1,
+                64
+              ]
+            }
+          },
+          "op_name": "TFLiteQConv2dBias",
+          "output": {
+            "dt": "Int8",
+            "layout": "NHWC",
+            "name": "yolo_ra8p1_tiny_192_down4_dwpw_pw_relu2_Relu_yolo_ra8p1_tiny_192_down4_dwpw_pw_bn2_FusedBatchNormV3_yolo_ra8p1_tiny_192_f12_refine_dw_depthwise_yolo_ra8p1_tiny_192_down4_dwpw_pw_Conv2D_70069_70125_10204",
+            "shape": [
+              1,
+              24,
+              24,
+              64
+            ]
+          }
+        },
+        {
+          "attributes": {},
+          "input_names": {
+            "input": {
+              "dt": "Float32",
+              "layout": "NHWC",
+              "name": "yolo_ra8p1_tiny_192_down4_dwpw_pw_relu2_Relu_yolo_ra8p1_tiny_192_down4_dwpw_pw_bn2_FusedBatchNormV3_yolo_ra8p1_tiny_192_f12_refine_dw_depthwise_yolo_ra8p1_tiny_192_down4_dwpw_pw_Conv2D_70069_70125",
+              "shape": [
+                1,
+                24,
+                24,
+                64
+              ]
+            }
+          },
+          "op_name": "TFLiteQuantize",
+          "output": {
+            "dt": "Int8",
+            "layout": "NHWC",
+            "name": "yolo_ra8p1_tiny_192_down4_dwpw_pw_relu2_Relu_yolo_ra8p1_tiny_192_down4_dwpw_pw_bn2_FusedBatchNormV3_yolo_ra8p1_tiny_192_f12_refine_dw_depthwise_yolo_ra8p1_tiny_192_down4_dwpw_pw_Conv2D_70069_70125_10286",
+            "shape": [
+              1,
+              24,
+              24,
+              64
+            ]
+          }
+        },
+        {
+          "attributes": {},
+          "input_names": {
+            "input": {
+              "dt": "Int8",
+              "layout": "NHWC",
+              "name": "yolo_ra8p1_tiny_192_down4_pool_MaxPool_70070_10320",
+              "shape": [
+                1,
+                12,
+                12,
+                64
+              ]
+            }
+          },
+          "op_name": "TFLiteDequantize",
+          "output": {
+            "dt": "Float32",
+            "layout": "NHWC",
+            "name": "yolo_ra8p1_tiny_192_down4_pool_MaxPool_70070",
+            "shape": [
+              1,
+              12,
+              12,
+              64
+            ]
+          }
+        },
+        {
+          "attributes": {},
+          "input_names": {
+            "input": {
+              "dt": "Float32",
+              "layout": "NHWC",
+              "name": "yolo_ra8p1_tiny_192_down4_pool_MaxPool_70070",
+              "shape": [
+                1,
+                12,
+                12,
+                64
+              ]
+            }
+          },
+          "op_name": "TFLiteQuantize",
+          "output": {
+            "dt": "Int8",
+            "layout": "NHWC",
+            "name": "yolo_ra8p1_tiny_192_down4_pool_MaxPool_70070_10207",
+            "shape": [
+              1,
+              12,
+              12,
+              64
+            ]
+          }
+        },
+        {
+          "attributes": {},
+          "input_names": {
+            "input": {
+              "dt": "Float32",
+              "layout": "NHWC",
+              "name": "yolo_ra8p1_tiny_192_down4_pool_MaxPool_70070",
+              "shape": [
+                1,
+                12,
+                12,
+                64
+              ]
+            }
+          },
+          "op_name": "TFLiteQuantize",
+          "output": {
+            "dt": "Int8",
+            "layout": "NHWC",
+            "name": "yolo_ra8p1_tiny_192_down4_pool_MaxPool_70070_10217",
+            "shape": [
+              1,
+              12,
+              12,
+              64
+            ]
+          }
+        },
+        {
+          "attributes": {},
+          "input_names": {
+            "input": {
+              "dt": "Int8",
+              "layout": "NHWC",
+              "name": "yolo_ra8p1_tiny_192_down4_dwpw_pw_relu2_Relu_yolo_ra8p1_tiny_192_down4_dwpw_pw_bn2_FusedBatchNormV3_yolo_ra8p1_tiny_192_f12_refine_dw_depthwise_yolo_ra8p1_tiny_192_down4_dwpw_pw_Conv2D_70069_10319",
+              "shape": [
+                1,
+                24,
+                24,
+                64
+              ]
+            }
+          },
+          "op_name": "TFLiteMaxPool",
+          "output": {
+            "dt": "Int8",
+            "layout": "NHWC",
+            "name": "yolo_ra8p1_tiny_192_down4_pool_MaxPool_70070_10320",
+            "shape": [
+              1,
+              12,
+              12,
+              64
+            ]
+          }
+        },
+        {
+          "attributes": {},
+          "input_names": {
+            "input": {
+              "dt": "Int8",
+              "layout": "NHWC",
+              "name": "yolo_ra8p1_tiny_192_down5_dwpw_dw_relu_Relu_yolo_ra8p1_tiny_192_down5_dwpw_dw_bn_FusedBatchNormV3_yolo_ra8p1_tiny_192_f12_refine_dw_depthwise_yolo_ra8p1_tiny_192_down5_dwpw_dw_depthwise_70071_10290",
+              "shape": [
+                1,
+                12,
+                12,
+                64
+              ]
+            }
+          },
+          "op_name": "TFLiteDequantize",
+          "output": {
+            "dt": "Float32",
+            "layout": "NHWC",
+            "name": "yolo_ra8p1_tiny_192_down5_dwpw_dw_relu_Relu_yolo_ra8p1_tiny_192_down5_dwpw_dw_bn_FusedBatchNormV3_yolo_ra8p1_tiny_192_f12_refine_dw_depthwise_yolo_ra8p1_tiny_192_down5_dwpw_dw_depthwise_70071",
+            "shape": [
+              1,
+              12,
+              12,
+              64
+            ]
+          }
+        },
+        {
+          "attributes": {},
+          "input_names": {
+            "input": {
+              "dt": "Float32",
+              "layout": "NHWC",
+              "name": "yolo_ra8p1_tiny_192_down5_dwpw_dw_relu_Relu_yolo_ra8p1_tiny_192_down5_dwpw_dw_bn_FusedBatchNormV3_yolo_ra8p1_tiny_192_f12_refine_dw_depthwise_yolo_ra8p1_tiny_192_down5_dwpw_dw_depthwise_70071",
+              "shape": [
+                1,
+                12,
+                12,
+                64
+              ]
+            }
+          },
+          "op_name": "TFLiteQuantize",
+          "output": {
+            "dt": "Int8",
+            "layout": "NHWC",
+            "name": "yolo_ra8p1_tiny_192_down5_dwpw_dw_relu_Relu_yolo_ra8p1_tiny_192_down5_dwpw_dw_bn_FusedBatchNormV3_yolo_ra8p1_tiny_192_f12_refine_dw_depthwise_yolo_ra8p1_tiny_192_down5_dwpw_dw_depthwise_70071_10212",
+            "shape": [
+              1,
+              12,
+              12,
+              64
+            ]
+          }
+        },
+        {
+          "attributes": {},
+          "input_names": {
+            "input": {
+              "dt": "Int8",
+              "layout": "NHWC",
+              "name": "yolo_ra8p1_tiny_192_down5_dwpw_dw_relu_Relu_yolo_ra8p1_tiny_192_down5_dwpw_dw_bn_FusedBatchNormV3_yolo_ra8p1_tiny_192_f12_refine_dw_depthwise_yolo_ra8p1_tiny_192_down5_dwpw_dw_depthwise_70071_70128_10289",
+              "shape": [
+                1,
+                12,
+                12,
+                64
+              ]
+            }
+          },
+          "op_name": "TFLiteRelu",
+          "output": {
+            "dt": "Int8",
+            "layout": "NHWC",
+            "name": "yolo_ra8p1_tiny_192_down5_dwpw_dw_relu_Relu_yolo_ra8p1_tiny_192_down5_dwpw_dw_bn_FusedBatchNormV3_yolo_ra8p1_tiny_192_f12_refine_dw_depthwise_yolo_ra8p1_tiny_192_down5_dwpw_dw_depthwise_70071_10290",
+            "shape": [
+              1,
+              12,
+              12,
+              64
+            ]
+          }
+        },
+        {
+          "attributes": {},
+          "input_names": {
+            "input": {
+              "dt": "Int8",
+              "layout": "NHWC",
+              "name": "yolo_ra8p1_tiny_192_down5_dwpw_dw_relu_Relu_yolo_ra8p1_tiny_192_down5_dwpw_dw_bn_FusedBatchNormV3_yolo_ra8p1_tiny_192_f12_refine_dw_depthwise_yolo_ra8p1_tiny_192_down5_dwpw_dw_depthwise_70071_70128_10209",
+              "shape": [
+                1,
+                12,
+                12,
+                64
+              ]
+            }
+          },
+          "op_name": "TFLiteDequantize",
+          "output": {
+            "dt": "Float32",
+            "layout": "NHWC",
+            "name": "yolo_ra8p1_tiny_192_down5_dwpw_dw_relu_Relu_yolo_ra8p1_tiny_192_down5_dwpw_dw_bn_FusedBatchNormV3_yolo_ra8p1_tiny_192_f12_refine_dw_depthwise_yolo_ra8p1_tiny_192_down5_dwpw_dw_depthwise_70071_70128",
+            "shape": [
+              1,
+              12,
+              12,
+              64
+            ]
+          }
+        },
+        {
+          "attributes": {},
+          "input_names": {
+            "bias": {
+              "dt": "Int32",
+              "layout": "C",
+              "name": "FloatVecConstant_70017_10208",
+              "shape": [
+                64
+              ]
+            },
+            "input": {
+              "dt": "Int8",
+              "layout": "NHWC",
+              "name": "yolo_ra8p1_tiny_192_down4_pool_MaxPool_70070_10207",
+              "shape": [
+                1,
+                12,
+                12,
+                64
+              ]
+            },
+            "kernel": {
+              "dt": "Int8",
+              "layout": "OHWI",
+              "name": "FloatVecConstant_70031_transposed_70127_10206",
+              "shape": [
+                1,
+                3,
+                3,
+                64
+              ]
+            }
+          },
+          "op_name": "TFLiteQConv2dBias",
+          "output": {
+            "dt": "Int8",
+            "layout": "NHWC",
+            "name": "yolo_ra8p1_tiny_192_down5_dwpw_dw_relu_Relu_yolo_ra8p1_tiny_192_down5_dwpw_dw_bn_FusedBatchNormV3_yolo_ra8p1_tiny_192_f12_refine_dw_depthwise_yolo_ra8p1_tiny_192_down5_dwpw_dw_depthwise_70071_70128_10209",
+            "shape": [
+              1,
+              12,
+              12,
+              64
+            ]
+          }
+        },
+        {
+          "attributes": {},
+          "input_names": {
+            "input": {
+              "dt": "Float32",
+              "layout": "NHWC",
+              "name": "yolo_ra8p1_tiny_192_down5_dwpw_dw_relu_Relu_yolo_ra8p1_tiny_192_down5_dwpw_dw_bn_FusedBatchNormV3_yolo_ra8p1_tiny_192_f12_refine_dw_depthwise_yolo_ra8p1_tiny_192_down5_dwpw_dw_depthwise_70071_70128",
+              "shape": [
+                1,
+                12,
+                12,
+                64
+              ]
+            }
+          },
+          "op_name": "TFLiteQuantize",
+          "output": {
+            "dt": "Int8",
+            "layout": "NHWC",
+            "name": "yolo_ra8p1_tiny_192_down5_dwpw_dw_relu_Relu_yolo_ra8p1_tiny_192_down5_dwpw_dw_bn_FusedBatchNormV3_yolo_ra8p1_tiny_192_f12_refine_dw_depthwise_yolo_ra8p1_tiny_192_down5_dwpw_dw_depthwise_70071_70128_10289",
+            "shape": [
+              1,
+              12,
+              12,
+              64
+            ]
+          }
+        },
+        {
+          "attributes": {},
+          "input_names": {
+            "input": {
+              "dt": "Int8",
+              "layout": "NHWC",
+              "name": "yolo_ra8p1_tiny_192_down5_dwpw_pw_relu2_Relu_yolo_ra8p1_tiny_192_down5_dwpw_pw_bn2_FusedBatchNormV3_yolo_ra8p1_tiny_192_f6_refine_pw_Conv2D_yolo_ra8p1_tiny_192_down5_dwpw_pw_Conv2D_70072_10293",
+              "shape": [
+                1,
+                12,
+                12,
+                128
+              ]
+            }
+          },
+          "op_name": "TFLiteDequantize",
+          "output": {
+            "dt": "Float32",
+            "layout": "NHWC",
+            "name": "yolo_ra8p1_tiny_192_down5_dwpw_pw_relu2_Relu_yolo_ra8p1_tiny_192_down5_dwpw_pw_bn2_FusedBatchNormV3_yolo_ra8p1_tiny_192_f6_refine_pw_Conv2D_yolo_ra8p1_tiny_192_down5_dwpw_pw_Conv2D_70072",
+            "shape": [
+              1,
+              12,
+              12,
+              128
+            ]
+          }
+        },
+        {
+          "attributes": {},
+          "input_names": {
+            "input": {
+              "dt": "Int8",
+              "layout": "NHWC",
+              "name": "yolo_ra8p1_tiny_192_down5_dwpw_pw_relu2_Relu_yolo_ra8p1_tiny_192_down5_dwpw_pw_bn2_FusedBatchNormV3_yolo_ra8p1_tiny_192_f6_refine_pw_Conv2D_yolo_ra8p1_tiny_192_down5_dwpw_pw_Conv2D_70072_70130_10292",
+              "shape": [
+                1,
+                12,
+                12,
+                128
+              ]
+            }
+          },
+          "op_name": "TFLiteRelu",
+          "output": {
+            "dt": "Int8",
+            "layout": "NHWC",
+            "name": "yolo_ra8p1_tiny_192_down5_dwpw_pw_relu2_Relu_yolo_ra8p1_tiny_192_down5_dwpw_pw_bn2_FusedBatchNormV3_yolo_ra8p1_tiny_192_f6_refine_pw_Conv2D_yolo_ra8p1_tiny_192_down5_dwpw_pw_Conv2D_70072_10293",
+            "shape": [
+              1,
+              12,
+              12,
+              128
+            ]
+          }
+        },
+        {
+          "attributes": {},
+          "input_names": {
+            "input": {
+              "dt": "Float32",
+              "layout": "NHWC",
+              "name": "yolo_ra8p1_tiny_192_down5_dwpw_pw_relu2_Relu_yolo_ra8p1_tiny_192_down5_dwpw_pw_bn2_FusedBatchNormV3_yolo_ra8p1_tiny_192_f6_refine_pw_Conv2D_yolo_ra8p1_tiny_192_down5_dwpw_pw_Conv2D_70072",
+              "shape": [
+                1,
+                12,
+                12,
+                128
+              ]
+            }
+          },
+          "op_name": "TFLiteQuantize",
+          "output": {
+            "dt": "Int8",
+            "layout": "NHWC",
+            "name": "yolo_ra8p1_tiny_192_down5_dwpw_pw_relu2_Relu_yolo_ra8p1_tiny_192_down5_dwpw_pw_bn2_FusedBatchNormV3_yolo_ra8p1_tiny_192_f6_refine_pw_Conv2D_yolo_ra8p1_tiny_192_down5_dwpw_pw_Conv2D_70072_10322",
+            "shape": [
+              1,
+              12,
+              12,
+              128
+            ]
+          }
+        },
+        {
+          "attributes": {},
+          "input_names": {
+            "input": {
+              "dt": "Int8",
+              "layout": "NHWC",
+              "name": "yolo_ra8p1_tiny_192_down5_dwpw_pw_relu2_Relu_yolo_ra8p1_tiny_192_down5_dwpw_pw_bn2_FusedBatchNormV3_yolo_ra8p1_tiny_192_f6_refine_pw_Conv2D_yolo_ra8p1_tiny_192_down5_dwpw_pw_Conv2D_70072_70130_10214",
+              "shape": [
+                1,
+                12,
+                12,
+                128
+              ]
+            }
+          },
+          "op_name": "TFLiteDequantize",
+          "output": {
+            "dt": "Float32",
+            "layout": "NHWC",
+            "name": "yolo_ra8p1_tiny_192_down5_dwpw_pw_relu2_Relu_yolo_ra8p1_tiny_192_down5_dwpw_pw_bn2_FusedBatchNormV3_yolo_ra8p1_tiny_192_f6_refine_pw_Conv2D_yolo_ra8p1_tiny_192_down5_dwpw_pw_Conv2D_70072_70130",
+            "shape": [
+              1,
+              12,
+              12,
+              128
+            ]
+          }
+        },
+        {
+          "attributes": {},
+          "input_names": {
+            "bias": {
+              "dt": "Int32",
+              "layout": "C",
+              "name": "FloatVecConstant_70018_10213",
+              "shape": [
+                128
+              ]
+            },
+            "input": {
+              "dt": "Int8",
+              "layout": "NHWC",
+              "name": "yolo_ra8p1_tiny_192_down5_dwpw_dw_relu_Relu_yolo_ra8p1_tiny_192_down5_dwpw_dw_bn_FusedBatchNormV3_yolo_ra8p1_tiny_192_f12_refine_dw_depthwise_yolo_ra8p1_tiny_192_down5_dwpw_dw_depthwise_70071_10212",
+              "shape": [
+                1,
+                12,
+                12,
+                64
+              ]
+            },
+            "kernel": {
+              "dt": "Int8",
+              "layout": "OHWI",
+              "name": "FloatVecConstant_70045_10211",
+              "shape": [
+                128,
+                1,
+                1,
+                64
+              ]
+            }
+          },
+          "op_name": "TFLiteQConv2dBias",
+          "output": {
+            "dt": "Int8",
+            "layout": "NHWC",
+            "name": "yolo_ra8p1_tiny_192_down5_dwpw_pw_relu2_Relu_yolo_ra8p1_tiny_192_down5_dwpw_pw_bn2_FusedBatchNormV3_yolo_ra8p1_tiny_192_f6_refine_pw_Conv2D_yolo_ra8p1_tiny_192_down5_dwpw_pw_Conv2D_70072_70130_10214",
+            "shape": [
+              1,
+              12,
+              12,
+              128
+            ]
+          }
+        },
+        {
+          "attributes": {},
+          "input_names": {
+            "input": {
+              "dt": "Float32",
+              "layout": "NHWC",
+              "name": "yolo_ra8p1_tiny_192_down5_dwpw_pw_relu2_Relu_yolo_ra8p1_tiny_192_down5_dwpw_pw_bn2_FusedBatchNormV3_yolo_ra8p1_tiny_192_f6_refine_pw_Conv2D_yolo_ra8p1_tiny_192_down5_dwpw_pw_Conv2D_70072_70130",
+              "shape": [
+                1,
+                12,
+                12,
+                128
+              ]
+            }
+          },
+          "op_name": "TFLiteQuantize",
+          "output": {
+            "dt": "Int8",
+            "layout": "NHWC",
+            "name": "yolo_ra8p1_tiny_192_down5_dwpw_pw_relu2_Relu_yolo_ra8p1_tiny_192_down5_dwpw_pw_bn2_FusedBatchNormV3_yolo_ra8p1_tiny_192_f6_refine_pw_Conv2D_yolo_ra8p1_tiny_192_down5_dwpw_pw_Conv2D_70072_70130_10292",
+            "shape": [
+              1,
+              12,
+              12,
+              128
+            ]
+          }
+        },
+        {
+          "attributes": {},
+          "input_names": {
+            "input": {
+              "dt": "Int8",
+              "layout": "NHWC",
+              "name": "yolo_ra8p1_tiny_192_down5_pool_MaxPool_70073_10323",
+              "shape": [
+                1,
+                6,
+                6,
+                128
+              ]
+            }
+          },
+          "op_name": "TFLiteDequantize",
+          "output": {
+            "dt": "Float32",
+            "layout": "NHWC",
+            "name": "yolo_ra8p1_tiny_192_down5_pool_MaxPool_70073",
+            "shape": [
+              1,
+              6,
+              6,
+              128
+            ]
+          }
+        },
+        {
+          "attributes": {},
+          "input_names": {
+            "input": {
+              "dt": "Float32",
+              "layout": "NHWC",
+              "name": "yolo_ra8p1_tiny_192_down5_pool_MaxPool_70073",
+              "shape": [
+                1,
+                6,
+                6,
+                128
+              ]
+            }
+          },
+          "op_name": "TFLiteQuantize",
+          "output": {
+            "dt": "Int8",
+            "layout": "NHWC",
+            "name": "yolo_ra8p1_tiny_192_down5_pool_MaxPool_70073_10227",
+            "shape": [
+              1,
+              6,
+              6,
+              128
+            ]
+          }
+        },
+        {
+          "attributes": {},
+          "input_names": {
+            "input": {
+              "dt": "Int8",
+              "layout": "NHWC",
+              "name": "yolo_ra8p1_tiny_192_down5_dwpw_pw_relu2_Relu_yolo_ra8p1_tiny_192_down5_dwpw_pw_bn2_FusedBatchNormV3_yolo_ra8p1_tiny_192_f6_refine_pw_Conv2D_yolo_ra8p1_tiny_192_down5_dwpw_pw_Conv2D_70072_10322",
+              "shape": [
+                1,
+                12,
+                12,
+                128
+              ]
+            }
+          },
+          "op_name": "TFLiteMaxPool",
+          "output": {
+            "dt": "Int8",
+            "layout": "NHWC",
+            "name": "yolo_ra8p1_tiny_192_down5_pool_MaxPool_70073_10323",
+            "shape": [
+              1,
+              6,
+              6,
+              128
+            ]
+          }
+        },
+        {
+          "attributes": {},
+          "input_names": {
+            "input": {
+              "dt": "Int8",
+              "layout": "NHWC",
+              "name": "yolo_ra8p1_tiny_192_f12_refine_dw_relu_Relu_yolo_ra8p1_tiny_192_f12_refine_dw_bn_FusedBatchNormV3_yolo_ra8p1_tiny_192_f12_refine_dw_depthwise_70077_10296",
+              "shape": [
+                1,
+                12,
+                12,
+                64
+              ]
+            }
+          },
+          "op_name": "TFLiteDequantize",
+          "output": {
+            "dt": "Float32",
+            "layout": "NHWC",
+            "name": "yolo_ra8p1_tiny_192_f12_refine_dw_relu_Relu_yolo_ra8p1_tiny_192_f12_refine_dw_bn_FusedBatchNormV3_yolo_ra8p1_tiny_192_f12_refine_dw_depthwise_70077",
+            "shape": [
+              1,
+              12,
+              12,
+              64
+            ]
+          }
+        },
+        {
+          "attributes": {},
+          "input_names": {
+            "input": {
+              "dt": "Float32",
+              "layout": "NHWC",
+              "name": "yolo_ra8p1_tiny_192_f12_refine_dw_relu_Relu_yolo_ra8p1_tiny_192_f12_refine_dw_bn_FusedBatchNormV3_yolo_ra8p1_tiny_192_f12_refine_dw_depthwise_70077",
+              "shape": [
+                1,
+                12,
+                12,
+                64
+              ]
+            }
+          },
+          "op_name": "TFLiteQuantize",
+          "output": {
+            "dt": "Int8",
+            "layout": "NHWC",
+            "name": "yolo_ra8p1_tiny_192_f12_refine_dw_relu_Relu_yolo_ra8p1_tiny_192_f12_refine_dw_bn_FusedBatchNormV3_yolo_ra8p1_tiny_192_f12_refine_dw_depthwise_70077_10222",
+            "shape": [
+              1,
+              12,
+              12,
+              64
+            ]
+          }
+        },
+        {
+          "attributes": {},
+          "input_names": {
+            "input": {
+              "dt": "Int8",
+              "layout": "NHWC",
+              "name": "yolo_ra8p1_tiny_192_f12_refine_dw_relu_Relu_yolo_ra8p1_tiny_192_f12_refine_dw_bn_FusedBatchNormV3_yolo_ra8p1_tiny_192_f12_refine_dw_depthwise_70077_70133_10295",
+              "shape": [
+                1,
+                12,
+                12,
+                64
+              ]
+            }
+          },
+          "op_name": "TFLiteRelu",
+          "output": {
+            "dt": "Int8",
+            "layout": "NHWC",
+            "name": "yolo_ra8p1_tiny_192_f12_refine_dw_relu_Relu_yolo_ra8p1_tiny_192_f12_refine_dw_bn_FusedBatchNormV3_yolo_ra8p1_tiny_192_f12_refine_dw_depthwise_70077_10296",
+            "shape": [
+              1,
+              12,
+              12,
+              64
+            ]
+          }
+        },
+        {
+          "attributes": {},
+          "input_names": {
+            "input": {
+              "dt": "Int8",
+              "layout": "NHWC",
+              "name": "yolo_ra8p1_tiny_192_f12_refine_dw_relu_Relu_yolo_ra8p1_tiny_192_f12_refine_dw_bn_FusedBatchNormV3_yolo_ra8p1_tiny_192_f12_refine_dw_depthwise_70077_70133_10219",
+              "shape": [
+                1,
+                12,
+                12,
+                64
+              ]
+            }
+          },
+          "op_name": "TFLiteDequantize",
+          "output": {
+            "dt": "Float32",
+            "layout": "NHWC",
+            "name": "yolo_ra8p1_tiny_192_f12_refine_dw_relu_Relu_yolo_ra8p1_tiny_192_f12_refine_dw_bn_FusedBatchNormV3_yolo_ra8p1_tiny_192_f12_refine_dw_depthwise_70077_70133",
+            "shape": [
+              1,
+              12,
+              12,
+              64
+            ]
+          }
+        },
+        {
+          "attributes": {},
+          "input_names": {
+            "bias": {
+              "dt": "Int32",
+              "layout": "C",
+              "name": "FloatVecConstant_70021_10218",
+              "shape": [
+                64
+              ]
+            },
+            "input": {
+              "dt": "Int8",
+              "layout": "NHWC",
+              "name": "yolo_ra8p1_tiny_192_down4_pool_MaxPool_70070_10217",
+              "shape": [
+                1,
+                12,
+                12,
+                64
+              ]
+            },
+            "kernel": {
+              "dt": "Int8",
+              "layout": "OHWI",
+              "name": "FloatVecConstant_70034_transposed_70132_10216",
+              "shape": [
+                1,
+                3,
+                3,
+                64
+              ]
+            }
+          },
+          "op_name": "TFLiteQConv2dBias",
+          "output": {
+            "dt": "Int8",
+            "layout": "NHWC",
+            "name": "yolo_ra8p1_tiny_192_f12_refine_dw_relu_Relu_yolo_ra8p1_tiny_192_f12_refine_dw_bn_FusedBatchNormV3_yolo_ra8p1_tiny_192_f12_refine_dw_depthwise_70077_70133_10219",
+            "shape": [
+              1,
+              12,
+              12,
+              64
+            ]
+          }
+        },
+        {
+          "attributes": {},
+          "input_names": {
+            "input": {
+              "dt": "Float32",
+              "layout": "NHWC",
+              "name": "yolo_ra8p1_tiny_192_f12_refine_dw_relu_Relu_yolo_ra8p1_tiny_192_f12_refine_dw_bn_FusedBatchNormV3_yolo_ra8p1_tiny_192_f12_refine_dw_depthwise_70077_70133",
+              "shape": [
+                1,
+                12,
+                12,
+                64
+              ]
+            }
+          },
+          "op_name": "TFLiteQuantize",
+          "output": {
+            "dt": "Int8",
+            "layout": "NHWC",
+            "name": "yolo_ra8p1_tiny_192_f12_refine_dw_relu_Relu_yolo_ra8p1_tiny_192_f12_refine_dw_bn_FusedBatchNormV3_yolo_ra8p1_tiny_192_f12_refine_dw_depthwise_70077_70133_10295",
+            "shape": [
+              1,
+              12,
+              12,
+              64
+            ]
+          }
+        },
+        {
+          "attributes": {},
+          "input_names": {
+            "input": {
+              "dt": "Int8",
+              "layout": "NHWC",
+              "name": "yolo_ra8p1_tiny_192_f12_refine_pw_relu2_Relu_yolo_ra8p1_tiny_192_f12_refine_pw_bn2_FusedBatchNormV3_yolo_ra8p1_tiny_192_f12_refine_pw_Conv2D_70078_10299",
+              "shape": [
+                1,
+                12,
+                12,
+                96
+              ]
+            }
+          },
+          "op_name": "TFLiteDequantize",
+          "output": {
+            "dt": "Float32",
+            "layout": "NHWC",
+            "name": "yolo_ra8p1_tiny_192_f12_refine_pw_relu2_Relu_yolo_ra8p1_tiny_192_f12_refine_pw_bn2_FusedBatchNormV3_yolo_ra8p1_tiny_192_f12_refine_pw_Conv2D_70078",
+            "shape": [
+              1,
+              12,
+              12,
+              96
+            ]
+          }
+        },
+        {
+          "attributes": {},
+          "input_names": {
+            "input": {
+              "dt": "Float32",
+              "layout": "NHWC",
+              "name": "yolo_ra8p1_tiny_192_f12_refine_pw_relu2_Relu_yolo_ra8p1_tiny_192_f12_refine_pw_bn2_FusedBatchNormV3_yolo_ra8p1_tiny_192_f12_refine_pw_Conv2D_70078",
+              "shape": [
+                1,
+                12,
+                12,
+                96
+              ]
+            }
+          },
+          "op_name": "TFLiteQuantize",
+          "output": {
+            "dt": "Int8",
+            "layout": "NHWC",
+            "name": "yolo_ra8p1_tiny_192_f12_refine_pw_relu2_Relu_yolo_ra8p1_tiny_192_f12_refine_pw_bn2_FusedBatchNormV3_yolo_ra8p1_tiny_192_f12_refine_pw_Conv2D_70078_10117",
+            "shape": [
+              1,
+              12,
+              12,
+              96
+            ]
+          }
+        },
+        {
+          "attributes": {},
+          "input_names": {
+            "input": {
+              "dt": "Int8",
+              "layout": "NHWC",
+              "name": "yolo_ra8p1_tiny_192_f12_refine_pw_relu2_Relu_yolo_ra8p1_tiny_192_f12_refine_pw_bn2_FusedBatchNormV3_yolo_ra8p1_tiny_192_f12_refine_pw_Conv2D_70078_70135_10298",
+              "shape": [
+                1,
+                12,
+                12,
+                96
+              ]
+            }
+          },
+          "op_name": "TFLiteRelu",
+          "output": {
+            "dt": "Int8",
+            "layout": "NHWC",
+            "name": "yolo_ra8p1_tiny_192_f12_refine_pw_relu2_Relu_yolo_ra8p1_tiny_192_f12_refine_pw_bn2_FusedBatchNormV3_yolo_ra8p1_tiny_192_f12_refine_pw_Conv2D_70078_10299",
+            "shape": [
+              1,
+              12,
+              12,
+              96
+            ]
+          }
+        },
+        {
+          "attributes": {},
+          "input_names": {
+            "input": {
+              "dt": "Int8",
+              "layout": "NHWC",
+              "name": "yolo_ra8p1_tiny_192_f12_refine_pw_relu2_Relu_yolo_ra8p1_tiny_192_f12_refine_pw_bn2_FusedBatchNormV3_yolo_ra8p1_tiny_192_f12_refine_pw_Conv2D_70078_70135_10224",
+              "shape": [
+                1,
+                12,
+                12,
+                96
+              ]
+            }
+          },
+          "op_name": "TFLiteDequantize",
+          "output": {
+            "dt": "Float32",
+            "layout": "NHWC",
+            "name": "yolo_ra8p1_tiny_192_f12_refine_pw_relu2_Relu_yolo_ra8p1_tiny_192_f12_refine_pw_bn2_FusedBatchNormV3_yolo_ra8p1_tiny_192_f12_refine_pw_Conv2D_70078_70135",
+            "shape": [
+              1,
+              12,
+              12,
+              96
+            ]
+          }
+        },
+        {
+          "attributes": {},
+          "input_names": {
+            "bias": {
+              "dt": "Int32",
+              "layout": "C",
+              "name": "FloatVecConstant_70022_10223",
+              "shape": [
+                96
+              ]
+            },
+            "input": {
+              "dt": "Int8",
+              "layout": "NHWC",
+              "name": "yolo_ra8p1_tiny_192_f12_refine_dw_relu_Relu_yolo_ra8p1_tiny_192_f12_refine_dw_bn_FusedBatchNormV3_yolo_ra8p1_tiny_192_f12_refine_dw_depthwise_70077_10222",
+              "shape": [
+                1,
+                12,
+                12,
+                64
+              ]
+            },
+            "kernel": {
+              "dt": "Int8",
+              "layout": "OHWI",
+              "name": "FloatVecConstant_70048_10221",
+              "shape": [
+                96,
+                1,
+                1,
+                64
+              ]
+            }
+          },
+          "op_name": "TFLiteQConv2dBias",
+          "output": {
+            "dt": "Int8",
+            "layout": "NHWC",
+            "name": "yolo_ra8p1_tiny_192_f12_refine_pw_relu2_Relu_yolo_ra8p1_tiny_192_f12_refine_pw_bn2_FusedBatchNormV3_yolo_ra8p1_tiny_192_f12_refine_pw_Conv2D_70078_70135_10224",
+            "shape": [
+              1,
+              12,
+              12,
+              96
+            ]
+          }
+        },
+        {
+          "attributes": {},
+          "input_names": {
+            "input": {
+              "dt": "Float32",
+              "layout": "NHWC",
+              "name": "yolo_ra8p1_tiny_192_f12_refine_pw_relu2_Relu_yolo_ra8p1_tiny_192_f12_refine_pw_bn2_FusedBatchNormV3_yolo_ra8p1_tiny_192_f12_refine_pw_Conv2D_70078_70135",
+              "shape": [
+                1,
+                12,
+                12,
+                96
+              ]
+            }
+          },
+          "op_name": "TFLiteQuantize",
+          "output": {
+            "dt": "Int8",
+            "layout": "NHWC",
+            "name": "yolo_ra8p1_tiny_192_f12_refine_pw_relu2_Relu_yolo_ra8p1_tiny_192_f12_refine_pw_bn2_FusedBatchNormV3_yolo_ra8p1_tiny_192_f12_refine_pw_Conv2D_70078_70135_10298",
+            "shape": [
+              1,
+              12,
+              12,
+              96
+            ]
+          }
+        },
+        {
+          "attributes": {},
+          "input_names": {
+            "input": {
+              "dt": "Int8",
+              "layout": "NHWC",
+              "name": "yolo_ra8p1_tiny_192_f6_refine_dw_relu_Relu_yolo_ra8p1_tiny_192_f6_refine_dw_bn_FusedBatchNormV3_yolo_ra8p1_tiny_192_f6_refine_pw_Conv2D_yolo_ra8p1_tiny_192_f6_refine_dw_depthwise_70074_10302",
+              "shape": [
+                1,
+                6,
+                6,
+                128
+              ]
+            }
+          },
+          "op_name": "TFLiteDequantize",
+          "output": {
+            "dt": "Float32",
+            "layout": "NHWC",
+            "name": "yolo_ra8p1_tiny_192_f6_refine_dw_relu_Relu_yolo_ra8p1_tiny_192_f6_refine_dw_bn_FusedBatchNormV3_yolo_ra8p1_tiny_192_f6_refine_pw_Conv2D_yolo_ra8p1_tiny_192_f6_refine_dw_depthwise_70074",
+            "shape": [
+              1,
+              6,
+              6,
+              128
+            ]
+          }
+        },
+        {
+          "attributes": {},
+          "input_names": {
+            "input": {
+              "dt": "Float32",
+              "layout": "NHWC",
+              "name": "yolo_ra8p1_tiny_192_f6_refine_dw_relu_Relu_yolo_ra8p1_tiny_192_f6_refine_dw_bn_FusedBatchNormV3_yolo_ra8p1_tiny_192_f6_refine_pw_Conv2D_yolo_ra8p1_tiny_192_f6_refine_dw_depthwise_70074",
+              "shape": [
+                1,
+                6,
+                6,
+                128
+              ]
+            }
+          },
+          "op_name": "TFLiteQuantize",
+          "output": {
+            "dt": "Int8",
+            "layout": "NHWC",
+            "name": "yolo_ra8p1_tiny_192_f6_refine_dw_relu_Relu_yolo_ra8p1_tiny_192_f6_refine_dw_bn_FusedBatchNormV3_yolo_ra8p1_tiny_192_f6_refine_pw_Conv2D_yolo_ra8p1_tiny_192_f6_refine_dw_depthwise_70074_10232",
+            "shape": [
+              1,
+              6,
+              6,
+              128
+            ]
+          }
+        },
+        {
+          "attributes": {},
+          "input_names": {
+            "input": {
+              "dt": "Int8",
+              "layout": "NHWC",
+              "name": "yolo_ra8p1_tiny_192_f6_refine_dw_relu_Relu_yolo_ra8p1_tiny_192_f6_refine_dw_bn_FusedBatchNormV3_yolo_ra8p1_tiny_192_f6_refine_pw_Conv2D_yolo_ra8p1_tiny_192_f6_refine_dw_depthwise_70074_70138_10301",
+              "shape": [
+                1,
+                6,
+                6,
+                128
+              ]
+            }
+          },
+          "op_name": "TFLiteRelu",
+          "output": {
+            "dt": "Int8",
+            "layout": "NHWC",
+            "name": "yolo_ra8p1_tiny_192_f6_refine_dw_relu_Relu_yolo_ra8p1_tiny_192_f6_refine_dw_bn_FusedBatchNormV3_yolo_ra8p1_tiny_192_f6_refine_pw_Conv2D_yolo_ra8p1_tiny_192_f6_refine_dw_depthwise_70074_10302",
+            "shape": [
+              1,
+              6,
+              6,
+              128
+            ]
+          }
+        },
+        {
+          "attributes": {},
+          "input_names": {
+            "input": {
+              "dt": "Int8",
+              "layout": "NHWC",
+              "name": "yolo_ra8p1_tiny_192_f6_refine_dw_relu_Relu_yolo_ra8p1_tiny_192_f6_refine_dw_bn_FusedBatchNormV3_yolo_ra8p1_tiny_192_f6_refine_pw_Conv2D_yolo_ra8p1_tiny_192_f6_refine_dw_depthwise_70074_70138_10229",
+              "shape": [
+                1,
+                6,
+                6,
+                128
+              ]
+            }
+          },
+          "op_name": "TFLiteDequantize",
+          "output": {
+            "dt": "Float32",
+            "layout": "NHWC",
+            "name": "yolo_ra8p1_tiny_192_f6_refine_dw_relu_Relu_yolo_ra8p1_tiny_192_f6_refine_dw_bn_FusedBatchNormV3_yolo_ra8p1_tiny_192_f6_refine_pw_Conv2D_yolo_ra8p1_tiny_192_f6_refine_dw_depthwise_70074_70138",
+            "shape": [
+              1,
+              6,
+              6,
+              128
+            ]
+          }
+        },
+        {
+          "attributes": {},
+          "input_names": {
+            "bias": {
+              "dt": "Int32",
+              "layout": "C",
+              "name": "FloatVecConstant_70019_10228",
+              "shape": [
+                128
+              ]
+            },
+            "input": {
+              "dt": "Int8",
+              "layout": "NHWC",
+              "name": "yolo_ra8p1_tiny_192_down5_pool_MaxPool_70073_10227",
+              "shape": [
+                1,
+                6,
+                6,
+                128
+              ]
+            },
+            "kernel": {
+              "dt": "Int8",
+              "layout": "OHWI",
+              "name": "FloatVecConstant_70032_transposed_70137_10226",
+              "shape": [
+                1,
+                3,
+                3,
+                128
+              ]
+            }
+          },
+          "op_name": "TFLiteQConv2dBias",
+          "output": {
+            "dt": "Int8",
+            "layout": "NHWC",
+            "name": "yolo_ra8p1_tiny_192_f6_refine_dw_relu_Relu_yolo_ra8p1_tiny_192_f6_refine_dw_bn_FusedBatchNormV3_yolo_ra8p1_tiny_192_f6_refine_pw_Conv2D_yolo_ra8p1_tiny_192_f6_refine_dw_depthwise_70074_70138_10229",
+            "shape": [
+              1,
+              6,
+              6,
+              128
+            ]
+          }
+        },
+        {
+          "attributes": {},
+          "input_names": {
+            "input": {
+              "dt": "Float32",
+              "layout": "NHWC",
+              "name": "yolo_ra8p1_tiny_192_f6_refine_dw_relu_Relu_yolo_ra8p1_tiny_192_f6_refine_dw_bn_FusedBatchNormV3_yolo_ra8p1_tiny_192_f6_refine_pw_Conv2D_yolo_ra8p1_tiny_192_f6_refine_dw_depthwise_70074_70138",
+              "shape": [
+                1,
+                6,
+                6,
+                128
+              ]
+            }
+          },
+          "op_name": "TFLiteQuantize",
+          "output": {
+            "dt": "Int8",
+            "layout": "NHWC",
+            "name": "yolo_ra8p1_tiny_192_f6_refine_dw_relu_Relu_yolo_ra8p1_tiny_192_f6_refine_dw_bn_FusedBatchNormV3_yolo_ra8p1_tiny_192_f6_refine_pw_Conv2D_yolo_ra8p1_tiny_192_f6_refine_dw_depthwise_70074_70138_10301",
+            "shape": [
+              1,
+              6,
+              6,
+              128
+            ]
+          }
+        },
+        {
+          "attributes": {},
+          "input_names": {
+            "input": {
+              "dt": "Int8",
+              "layout": "NHWC",
+              "name": "yolo_ra8p1_tiny_192_f6_refine_pw_relu2_Relu_yolo_ra8p1_tiny_192_f6_refine_pw_bn2_FusedBatchNormV3_yolo_ra8p1_tiny_192_f6_refine_pw_Conv2D_70075_10305",
+              "shape": [
+                1,
+                6,
+                6,
+                128
+              ]
+            }
+          },
+          "op_name": "TFLiteDequantize",
+          "output": {
+            "dt": "Float32",
+            "layout": "NHWC",
+            "name": "yolo_ra8p1_tiny_192_f6_refine_pw_relu2_Relu_yolo_ra8p1_tiny_192_f6_refine_pw_bn2_FusedBatchNormV3_yolo_ra8p1_tiny_192_f6_refine_pw_Conv2D_70075",
+            "shape": [
+              1,
+              6,
+              6,
+              128
+            ]
+          }
+        },
+        {
+          "attributes": {},
+          "input_names": {
+            "input": {
+              "dt": "Float32",
+              "layout": "NHWC",
+              "name": "yolo_ra8p1_tiny_192_f6_refine_pw_relu2_Relu_yolo_ra8p1_tiny_192_f6_refine_pw_bn2_FusedBatchNormV3_yolo_ra8p1_tiny_192_f6_refine_pw_Conv2D_70075",
+              "shape": [
+                1,
+                6,
+                6,
+                128
+              ]
+            }
+          },
+          "op_name": "TFLiteQuantize",
+          "output": {
+            "dt": "Int8",
+            "layout": "NHWC",
+            "name": "yolo_ra8p1_tiny_192_f6_refine_pw_relu2_Relu_yolo_ra8p1_tiny_192_f6_refine_pw_bn2_FusedBatchNormV3_yolo_ra8p1_tiny_192_f6_refine_pw_Conv2D_70075_10122",
+            "shape": [
+              1,
+              6,
+              6,
+              128
+            ]
+          }
+        },
+        {
+          "attributes": {},
+          "input_names": {
+            "input": {
+              "dt": "Int8",
+              "layout": "NHWC",
+              "name": "yolo_ra8p1_tiny_192_f6_refine_pw_relu2_Relu_yolo_ra8p1_tiny_192_f6_refine_pw_bn2_FusedBatchNormV3_yolo_ra8p1_tiny_192_f6_refine_pw_Conv2D_70075_70140_10304",
+              "shape": [
+                1,
+                6,
+                6,
+                128
+              ]
+            }
+          },
+          "op_name": "TFLiteRelu",
+          "output": {
+            "dt": "Int8",
+            "layout": "NHWC",
+            "name": "yolo_ra8p1_tiny_192_f6_refine_pw_relu2_Relu_yolo_ra8p1_tiny_192_f6_refine_pw_bn2_FusedBatchNormV3_yolo_ra8p1_tiny_192_f6_refine_pw_Conv2D_70075_10305",
+            "shape": [
+              1,
+              6,
+              6,
+              128
+            ]
+          }
+        },
+        {
+          "attributes": {},
+          "input_names": {
+            "input": {
+              "dt": "Int8",
+              "layout": "NHWC",
+              "name": "yolo_ra8p1_tiny_192_f6_refine_pw_relu2_Relu_yolo_ra8p1_tiny_192_f6_refine_pw_bn2_FusedBatchNormV3_yolo_ra8p1_tiny_192_f6_refine_pw_Conv2D_70075_70140_10234",
+              "shape": [
+                1,
+                6,
+                6,
+                128
+              ]
+            }
+          },
+          "op_name": "TFLiteDequantize",
+          "output": {
+            "dt": "Float32",
+            "layout": "NHWC",
+            "name": "yolo_ra8p1_tiny_192_f6_refine_pw_relu2_Relu_yolo_ra8p1_tiny_192_f6_refine_pw_bn2_FusedBatchNormV3_yolo_ra8p1_tiny_192_f6_refine_pw_Conv2D_70075_70140",
+            "shape": [
+              1,
+              6,
+              6,
+              128
+            ]
+          }
+        },
+        {
+          "attributes": {},
+          "input_names": {
+            "bias": {
+              "dt": "Int32",
+              "layout": "C",
+              "name": "FloatVecConstant_70020_10233",
+              "shape": [
+                128
+              ]
+            },
+            "input": {
+              "dt": "Int8",
+              "layout": "NHWC",
+              "name": "yolo_ra8p1_tiny_192_f6_refine_dw_relu_Relu_yolo_ra8p1_tiny_192_f6_refine_dw_bn_FusedBatchNormV3_yolo_ra8p1_tiny_192_f6_refine_pw_Conv2D_yolo_ra8p1_tiny_192_f6_refine_dw_depthwise_70074_10232",
+              "shape": [
+                1,
+                6,
+                6,
+                128
+              ]
+            },
+            "kernel": {
+              "dt": "Int8",
+              "layout": "OHWI",
+              "name": "FloatVecConstant_70046_10231",
+              "shape": [
+                128,
+                1,
+                1,
+                128
+              ]
+            }
+          },
+          "op_name": "TFLiteQConv2dBias",
+          "output": {
+            "dt": "Int8",
+            "layout": "NHWC",
+            "name": "yolo_ra8p1_tiny_192_f6_refine_pw_relu2_Relu_yolo_ra8p1_tiny_192_f6_refine_pw_bn2_FusedBatchNormV3_yolo_ra8p1_tiny_192_f6_refine_pw_Conv2D_70075_70140_10234",
+            "shape": [
+              1,
+              6,
+              6,
+              128
+            ]
+          }
+        },
+        {
+          "attributes": {},
+          "input_names": {
+            "input": {
+              "dt": "Float32",
+              "layout": "NHWC",
+              "name": "yolo_ra8p1_tiny_192_f6_refine_pw_relu2_Relu_yolo_ra8p1_tiny_192_f6_refine_pw_bn2_FusedBatchNormV3_yolo_ra8p1_tiny_192_f6_refine_pw_Conv2D_70075_70140",
+              "shape": [
+                1,
+                6,
+                6,
+                128
+              ]
+            }
+          },
+          "op_name": "TFLiteQuantize",
+          "output": {
+            "dt": "Int8",
+            "layout": "NHWC",
+            "name": "yolo_ra8p1_tiny_192_f6_refine_pw_relu2_Relu_yolo_ra8p1_tiny_192_f6_refine_pw_bn2_FusedBatchNormV3_yolo_ra8p1_tiny_192_f6_refine_pw_Conv2D_70075_70140_10304",
+            "shape": [
+              1,
+              6,
+              6,
+              128
+            ]
+          }
+        },
+        {
+          "attributes": {},
+          "input_names": {
+            "input": {
+              "dt": "Int8",
+              "layout": "NHWC",
+              "name": "yolo_ra8p1_tiny_192_stem_relu_Relu_yolo_ra8p1_tiny_192_stem_bn_FusedBatchNormV3_yolo_ra8p1_tiny_192_b1_dw_depthwise_yolo_ra8p1_tiny_192_stem_conv_Conv2D_70050_10308",
+              "shape": [
+                1,
+                192,
+                192,
+                16
+              ]
+            }
+          },
+          "op_name": "TFLiteDequantize",
+          "output": {
+            "dt": "Float32",
+            "layout": "NHWC",
+            "name": "yolo_ra8p1_tiny_192_stem_relu_Relu_yolo_ra8p1_tiny_192_stem_bn_FusedBatchNormV3_yolo_ra8p1_tiny_192_b1_dw_depthwise_yolo_ra8p1_tiny_192_stem_conv_Conv2D_70050",
+            "shape": [
+              1,
+              192,
+              192,
+              16
+            ]
+          }
+        },
+        {
+          "attributes": {},
+          "input_names": {
+            "input": {
+              "dt": "Float32",
+              "layout": "NHWC",
+              "name": "yolo_ra8p1_tiny_192_stem_relu_Relu_yolo_ra8p1_tiny_192_stem_bn_FusedBatchNormV3_yolo_ra8p1_tiny_192_b1_dw_depthwise_yolo_ra8p1_tiny_192_stem_conv_Conv2D_70050",
+              "shape": [
+                1,
+                192,
+                192,
+                16
+              ]
+            }
+          },
+          "op_name": "TFLiteQuantize",
+          "output": {
+            "dt": "Int8",
+            "layout": "NHWC",
+            "name": "yolo_ra8p1_tiny_192_stem_relu_Relu_yolo_ra8p1_tiny_192_stem_bn_FusedBatchNormV3_yolo_ra8p1_tiny_192_b1_dw_depthwise_yolo_ra8p1_tiny_192_stem_conv_Conv2D_70050_10127",
+            "shape": [
+              1,
+              192,
+              192,
+              16
+            ]
+          }
+        },
+        {
+          "attributes": {},
+          "input_names": {
+            "input": {
+              "dt": "Int8",
+              "layout": "NHWC",
+              "name": "yolo_ra8p1_tiny_192_stem_relu_Relu_yolo_ra8p1_tiny_192_stem_bn_FusedBatchNormV3_yolo_ra8p1_tiny_192_b1_dw_depthwise_yolo_ra8p1_tiny_192_stem_conv_Conv2D_70050_70142_10307",
+              "shape": [
+                1,
+                192,
+                192,
+                16
+              ]
+            }
+          },
+          "op_name": "TFLiteRelu",
+          "output": {
+            "dt": "Int8",
+            "layout": "NHWC",
+            "name": "yolo_ra8p1_tiny_192_stem_relu_Relu_yolo_ra8p1_tiny_192_stem_bn_FusedBatchNormV3_yolo_ra8p1_tiny_192_b1_dw_depthwise_yolo_ra8p1_tiny_192_stem_conv_Conv2D_70050_10308",
+            "shape": [
+              1,
+              192,
+              192,
+              16
+            ]
+          }
+        },
+        {
+          "attributes": {},
+          "input_names": {
+            "input": {
+              "dt": "Int8",
+              "layout": "NHWC",
+              "name": "yolo_ra8p1_tiny_192_stem_relu_Relu_yolo_ra8p1_tiny_192_stem_bn_FusedBatchNormV3_yolo_ra8p1_tiny_192_b1_dw_depthwise_yolo_ra8p1_tiny_192_stem_conv_Conv2D_70050_70142_10239",
+              "shape": [
+                1,
+                192,
+                192,
+                16
+              ]
+            }
+          },
+          "op_name": "TFLiteDequantize",
+          "output": {
+            "dt": "Float32",
+            "layout": "NHWC",
+            "name": "yolo_ra8p1_tiny_192_stem_relu_Relu_yolo_ra8p1_tiny_192_stem_bn_FusedBatchNormV3_yolo_ra8p1_tiny_192_b1_dw_depthwise_yolo_ra8p1_tiny_192_stem_conv_Conv2D_70050_70142",
+            "shape": [
+              1,
+              192,
+              192,
+              16
+            ]
+          }
+        },
+        {
+          "attributes": {},
+          "input_names": {
+            "bias": {
+              "dt": "Int32",
+              "layout": "C",
+              "name": "FloatVecConstant_70000_10238",
+              "shape": [
+                16
+              ]
+            },
+            "input": {
+              "dt": "Int8",
+              "layout": "NHWC",
+              "name": "serving_default_input_0_10237",
+              "shape": [
+                1,
+                192,
+                192,
+                1
+              ]
+            },
+            "kernel": {
+              "dt": "Int8",
+              "layout": "OHWI",
+              "name": "FloatVecConstant_70036_10236",
+              "shape": [
+                16,
+                3,
+                3,
+                1
+              ]
+            }
+          },
+          "op_name": "TFLiteQConv2dBias",
+          "output": {
+            "dt": "Int8",
+            "layout": "NHWC",
+            "name": "yolo_ra8p1_tiny_192_stem_relu_Relu_yolo_ra8p1_tiny_192_stem_bn_FusedBatchNormV3_yolo_ra8p1_tiny_192_b1_dw_depthwise_yolo_ra8p1_tiny_192_stem_conv_Conv2D_70050_70142_10239",
+            "shape": [
+              1,
+              192,
+              192,
+              16
+            ]
+          }
+        },
+        {
+          "attributes": {},
+          "input_names": {
+            "input": {
+              "dt": "Float32",
+              "layout": "NHWC",
+              "name": "yolo_ra8p1_tiny_192_stem_relu_Relu_yolo_ra8p1_tiny_192_stem_bn_FusedBatchNormV3_yolo_ra8p1_tiny_192_b1_dw_depthwise_yolo_ra8p1_tiny_192_stem_conv_Conv2D_70050_70142",
+              "shape": [
+                1,
+                192,
+                192,
+                16
+              ]
+            }
+          },
+          "op_name": "TFLiteQuantize",
+          "output": {
+            "dt": "Int8",
+            "layout": "NHWC",
+            "name": "yolo_ra8p1_tiny_192_stem_relu_Relu_yolo_ra8p1_tiny_192_stem_bn_FusedBatchNormV3_yolo_ra8p1_tiny_192_b1_dw_depthwise_yolo_ra8p1_tiny_192_stem_conv_Conv2D_70050_70142_10307",
+            "shape": [
+              1,
+              192,
+              192,
+              16
+            ]
+          }
+        }
+      ],
+      "subgraph_name": "sub_0",
+      "target_name": "UNDEFINED"
+    }
+  ]
+}

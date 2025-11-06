@@ -1,0 +1,2757 @@
+{
+  "subgraphs": [
+    {
+      "nodes": [
+        {
+          "attributes": {},
+          "input_names": {
+            "in_0": {
+              "dt": "Float32",
+              "layout": "NHWC",
+              "name": "StatefulPartitionedCall_0_70079",
+              "shape": [
+                1,
+                12,
+                12,
+                24
+              ]
+            },
+            "in_1": {
+              "dt": "Float32",
+              "layout": "NHWC",
+              "name": "StatefulPartitionedCall_1_70076",
+              "shape": [
+                1,
+                6,
+                6,
+                24
+              ]
+            }
+          },
+          "node_data": {
+            "mac_count": 0,
+            "mem_parameter_bytes": 0,
+            "mem_tensor_bytes": 1
+          },
+          "op_name": "OutputNode",
+          "output": {
+            "dt": "UInt8",
+            "layout": "x",
+            "name": "GraphOutputs",
+            "shape": [
+              1
+            ]
+          }
+        },
+        {
+          "attributes": {},
+          "input_names": {
+            "input": {
+              "dt": "Int8",
+              "layout": "NHWC",
+              "name": "StatefulPartitionedCall_0_70079_10119",
+              "shape": [
+                1,
+                12,
+                12,
+                24
+              ]
+            }
+          },
+          "node_data": {
+            "mac_count": 0,
+            "mem_parameter_bytes": 0,
+            "mem_tensor_bytes": 13824
+          },
+          "op_name": "TFLiteDequantize",
+          "output": {
+            "dt": "Float32",
+            "layout": "NHWC",
+            "name": "StatefulPartitionedCall_0_70079",
+            "shape": [
+              1,
+              12,
+              12,
+              24
+            ]
+          }
+        },
+        {
+          "attributes": {},
+          "input_names": {},
+          "node_data": {
+            "mac_count": 331776,
+            "mem_parameter_bytes": 2400,
+            "mem_tensor_bytes": 3456
+          },
+          "op_name": "Var",
+          "output": {
+            "dt": "Int8",
+            "layout": "NHWC",
+            "name": "StatefulPartitionedCall_0_70079_10119",
+            "shape": [
+              1,
+              12,
+              12,
+              24
+            ]
+          }
+        },
+        {
+          "attributes": {},
+          "input_names": {
+            "input": {
+              "dt": "Int8",
+              "layout": "NHWC",
+              "name": "StatefulPartitionedCall_1_70076_10124",
+              "shape": [
+                1,
+                6,
+                6,
+                24
+              ]
+            }
+          },
+          "node_data": {
+            "mac_count": 0,
+            "mem_parameter_bytes": 0,
+            "mem_tensor_bytes": 3456
+          },
+          "op_name": "TFLiteDequantize",
+          "output": {
+            "dt": "Float32",
+            "layout": "NHWC",
+            "name": "StatefulPartitionedCall_1_70076",
+            "shape": [
+              1,
+              6,
+              6,
+              24
+            ]
+          }
+        },
+        {
+          "attributes": {},
+          "input_names": {},
+          "node_data": {
+            "mac_count": 110592,
+            "mem_parameter_bytes": 3168,
+            "mem_tensor_bytes": 864
+          },
+          "op_name": "Var",
+          "output": {
+            "dt": "Int8",
+            "layout": "NHWC",
+            "name": "StatefulPartitionedCall_1_70076_10124",
+            "shape": [
+              1,
+              6,
+              6,
+              24
+            ]
+          }
+        }
+      ],
+      "subgraph_name": "sub_0",
+      "target_name": "C_CODEGEN"
+    },
+    {
+      "nodes": [
+        {
+          "attributes": {},
+          "input_names": {
+            "in_0": {
+              "dt": "Int8",
+              "layout": "NHWC",
+              "name": "serving_default_input_0_10237",
+              "shape": [
+                1,
+                192,
+                192,
+                1
+              ]
+            }
+          },
+          "node_data": {
+            "mac_count": 0,
+            "mem_parameter_bytes": 0,
+            "mem_tensor_bytes": 1
+          },
+          "op_name": "OutputNode",
+          "output": {
+            "dt": "UInt8",
+            "layout": "x",
+            "name": "GraphOutputs",
+            "shape": [
+              1
+            ]
+          }
+        },
+        {
+          "attributes": {},
+          "input_names": {},
+          "node_data": {
+            "mac_count": 0,
+            "mem_parameter_bytes": 0,
+            "mem_tensor_bytes": 147456
+          },
+          "op_name": "Var",
+          "output": {
+            "dt": "Float32",
+            "layout": "NHWC",
+            "name": "serving_default_input_0",
+            "shape": [
+              1,
+              192,
+              192,
+              1
+            ]
+          }
+        },
+        {
+          "attributes": {},
+          "input_names": {
+            "input": {
+              "dt": "Float32",
+              "layout": "NHWC",
+              "name": "serving_default_input_0",
+              "shape": [
+                1,
+                192,
+                192,
+                1
+              ]
+            }
+          },
+          "node_data": {
+            "mac_count": 0,
+            "mem_parameter_bytes": 0,
+            "mem_tensor_bytes": 36864
+          },
+          "op_name": "TFLiteQuantize",
+          "output": {
+            "dt": "Int8",
+            "layout": "NHWC",
+            "name": "serving_default_input_0_10237",
+            "shape": [
+              1,
+              192,
+              192,
+              1
+            ]
+          }
+        }
+      ],
+      "subgraph_name": "sub_1",
+      "target_name": "C_CODEGEN"
+    },
+    {
+      "nodes": [
+        {
+          "attributes": {},
+          "input_names": {},
+          "node_data": {
+            "mac_count": 0,
+            "mem_parameter_bytes": 0,
+            "mem_tensor_bytes": 64
+          },
+          "op_name": "Int32VecConstant",
+          "output": {
+            "dt": "Int32",
+            "layout": "C",
+            "name": "FloatVecConstant_70000_10238",
+            "shape": [
+              16
+            ]
+          }
+        },
+        {
+          "attributes": {},
+          "input_names": {},
+          "node_data": {
+            "mac_count": 0,
+            "mem_parameter_bytes": 0,
+            "mem_tensor_bytes": 64
+          },
+          "op_name": "Int32VecConstant",
+          "output": {
+            "dt": "Int32",
+            "layout": "C",
+            "name": "FloatVecConstant_70001_10128",
+            "shape": [
+              16
+            ]
+          }
+        },
+        {
+          "attributes": {},
+          "input_names": {},
+          "node_data": {
+            "mac_count": 0,
+            "mem_parameter_bytes": 0,
+            "mem_tensor_bytes": 96
+          },
+          "op_name": "Int32VecConstant",
+          "output": {
+            "dt": "Int32",
+            "layout": "C",
+            "name": "FloatVecConstant_70002_10133",
+            "shape": [
+              24
+            ]
+          }
+        },
+        {
+          "attributes": {},
+          "input_names": {},
+          "node_data": {
+            "mac_count": 0,
+            "mem_parameter_bytes": 0,
+            "mem_tensor_bytes": 96
+          },
+          "op_name": "Int32VecConstant",
+          "output": {
+            "dt": "Int32",
+            "layout": "C",
+            "name": "FloatVecConstant_70003_10168",
+            "shape": [
+              24
+            ]
+          }
+        },
+        {
+          "attributes": {},
+          "input_names": {},
+          "node_data": {
+            "mac_count": 0,
+            "mem_parameter_bytes": 0,
+            "mem_tensor_bytes": 96
+          },
+          "op_name": "Int32VecConstant",
+          "output": {
+            "dt": "Int32",
+            "layout": "C",
+            "name": "FloatVecConstant_70004_10173",
+            "shape": [
+              24
+            ]
+          }
+        },
+        {
+          "attributes": {},
+          "input_names": {},
+          "node_data": {
+            "mac_count": 0,
+            "mem_parameter_bytes": 0,
+            "mem_tensor_bytes": 96
+          },
+          "op_name": "Int32VecConstant",
+          "output": {
+            "dt": "Int32",
+            "layout": "C",
+            "name": "FloatVecConstant_70005_10138",
+            "shape": [
+              24
+            ]
+          }
+        },
+        {
+          "attributes": {},
+          "input_names": {},
+          "node_data": {
+            "mac_count": 0,
+            "mem_parameter_bytes": 0,
+            "mem_tensor_bytes": 128
+          },
+          "op_name": "Int32VecConstant",
+          "output": {
+            "dt": "Int32",
+            "layout": "C",
+            "name": "FloatVecConstant_70006_10143",
+            "shape": [
+              32
+            ]
+          }
+        },
+        {
+          "attributes": {},
+          "input_names": {},
+          "node_data": {
+            "mac_count": 0,
+            "mem_parameter_bytes": 0,
+            "mem_tensor_bytes": 128
+          },
+          "op_name": "Int32VecConstant",
+          "output": {
+            "dt": "Int32",
+            "layout": "C",
+            "name": "FloatVecConstant_70007_10178",
+            "shape": [
+              32
+            ]
+          }
+        },
+        {
+          "attributes": {},
+          "input_names": {},
+          "node_data": {
+            "mac_count": 0,
+            "mem_parameter_bytes": 0,
+            "mem_tensor_bytes": 128
+          },
+          "op_name": "Int32VecConstant",
+          "output": {
+            "dt": "Int32",
+            "layout": "C",
+            "name": "FloatVecConstant_70008_10183",
+            "shape": [
+              32
+            ]
+          }
+        },
+        {
+          "attributes": {},
+          "input_names": {},
+          "node_data": {
+            "mac_count": 0,
+            "mem_parameter_bytes": 0,
+            "mem_tensor_bytes": 128
+          },
+          "op_name": "Int32VecConstant",
+          "output": {
+            "dt": "Int32",
+            "layout": "C",
+            "name": "FloatVecConstant_70009_10148",
+            "shape": [
+              32
+            ]
+          }
+        },
+        {
+          "attributes": {},
+          "input_names": {},
+          "node_data": {
+            "mac_count": 0,
+            "mem_parameter_bytes": 0,
+            "mem_tensor_bytes": 192
+          },
+          "op_name": "Int32VecConstant",
+          "output": {
+            "dt": "Int32",
+            "layout": "C",
+            "name": "FloatVecConstant_70010_10153",
+            "shape": [
+              48
+            ]
+          }
+        },
+        {
+          "attributes": {},
+          "input_names": {},
+          "node_data": {
+            "mac_count": 0,
+            "mem_parameter_bytes": 0,
+            "mem_tensor_bytes": 192
+          },
+          "op_name": "Int32VecConstant",
+          "output": {
+            "dt": "Int32",
+            "layout": "C",
+            "name": "FloatVecConstant_70011_10188",
+            "shape": [
+              48
+            ]
+          }
+        },
+        {
+          "attributes": {},
+          "input_names": {},
+          "node_data": {
+            "mac_count": 0,
+            "mem_parameter_bytes": 0,
+            "mem_tensor_bytes": 192
+          },
+          "op_name": "Int32VecConstant",
+          "output": {
+            "dt": "Int32",
+            "layout": "C",
+            "name": "FloatVecConstant_70012_10193",
+            "shape": [
+              48
+            ]
+          }
+        },
+        {
+          "attributes": {},
+          "input_names": {},
+          "node_data": {
+            "mac_count": 0,
+            "mem_parameter_bytes": 0,
+            "mem_tensor_bytes": 192
+          },
+          "op_name": "Int32VecConstant",
+          "output": {
+            "dt": "Int32",
+            "layout": "C",
+            "name": "FloatVecConstant_70013_10158",
+            "shape": [
+              48
+            ]
+          }
+        },
+        {
+          "attributes": {},
+          "input_names": {},
+          "node_data": {
+            "mac_count": 0,
+            "mem_parameter_bytes": 0,
+            "mem_tensor_bytes": 256
+          },
+          "op_name": "Int32VecConstant",
+          "output": {
+            "dt": "Int32",
+            "layout": "C",
+            "name": "FloatVecConstant_70014_10163",
+            "shape": [
+              64
+            ]
+          }
+        },
+        {
+          "attributes": {},
+          "input_names": {},
+          "node_data": {
+            "mac_count": 0,
+            "mem_parameter_bytes": 0,
+            "mem_tensor_bytes": 256
+          },
+          "op_name": "Int32VecConstant",
+          "output": {
+            "dt": "Int32",
+            "layout": "C",
+            "name": "FloatVecConstant_70015_10198",
+            "shape": [
+              64
+            ]
+          }
+        },
+        {
+          "attributes": {},
+          "input_names": {},
+          "node_data": {
+            "mac_count": 0,
+            "mem_parameter_bytes": 0,
+            "mem_tensor_bytes": 256
+          },
+          "op_name": "Int32VecConstant",
+          "output": {
+            "dt": "Int32",
+            "layout": "C",
+            "name": "FloatVecConstant_70016_10203",
+            "shape": [
+              64
+            ]
+          }
+        },
+        {
+          "attributes": {},
+          "input_names": {},
+          "node_data": {
+            "mac_count": 0,
+            "mem_parameter_bytes": 0,
+            "mem_tensor_bytes": 256
+          },
+          "op_name": "Int32VecConstant",
+          "output": {
+            "dt": "Int32",
+            "layout": "C",
+            "name": "FloatVecConstant_70017_10208",
+            "shape": [
+              64
+            ]
+          }
+        },
+        {
+          "attributes": {},
+          "input_names": {},
+          "node_data": {
+            "mac_count": 0,
+            "mem_parameter_bytes": 0,
+            "mem_tensor_bytes": 512
+          },
+          "op_name": "Int32VecConstant",
+          "output": {
+            "dt": "Int32",
+            "layout": "C",
+            "name": "FloatVecConstant_70018_10213",
+            "shape": [
+              128
+            ]
+          }
+        },
+        {
+          "attributes": {},
+          "input_names": {},
+          "node_data": {
+            "mac_count": 0,
+            "mem_parameter_bytes": 0,
+            "mem_tensor_bytes": 512
+          },
+          "op_name": "Int32VecConstant",
+          "output": {
+            "dt": "Int32",
+            "layout": "C",
+            "name": "FloatVecConstant_70019_10228",
+            "shape": [
+              128
+            ]
+          }
+        },
+        {
+          "attributes": {},
+          "input_names": {},
+          "node_data": {
+            "mac_count": 0,
+            "mem_parameter_bytes": 0,
+            "mem_tensor_bytes": 512
+          },
+          "op_name": "Int32VecConstant",
+          "output": {
+            "dt": "Int32",
+            "layout": "C",
+            "name": "FloatVecConstant_70020_10233",
+            "shape": [
+              128
+            ]
+          }
+        },
+        {
+          "attributes": {},
+          "input_names": {},
+          "node_data": {
+            "mac_count": 0,
+            "mem_parameter_bytes": 0,
+            "mem_tensor_bytes": 256
+          },
+          "op_name": "Int32VecConstant",
+          "output": {
+            "dt": "Int32",
+            "layout": "C",
+            "name": "FloatVecConstant_70021_10218",
+            "shape": [
+              64
+            ]
+          }
+        },
+        {
+          "attributes": {},
+          "input_names": {},
+          "node_data": {
+            "mac_count": 0,
+            "mem_parameter_bytes": 0,
+            "mem_tensor_bytes": 384
+          },
+          "op_name": "Int32VecConstant",
+          "output": {
+            "dt": "Int32",
+            "layout": "C",
+            "name": "FloatVecConstant_70022_10223",
+            "shape": [
+              96
+            ]
+          }
+        },
+        {
+          "attributes": {},
+          "input_names": {},
+          "node_data": {
+            "mac_count": 0,
+            "mem_parameter_bytes": 0,
+            "mem_tensor_bytes": 144
+          },
+          "op_name": "Int8VecConstant",
+          "output": {
+            "dt": "Int8",
+            "layout": "OHWI",
+            "name": "FloatVecConstant_70023_transposed_70087_10126",
+            "shape": [
+              1,
+              3,
+              3,
+              16
+            ]
+          }
+        },
+        {
+          "attributes": {},
+          "input_names": {},
+          "node_data": {
+            "mac_count": 0,
+            "mem_parameter_bytes": 0,
+            "mem_tensor_bytes": 216
+          },
+          "op_name": "Int8VecConstant",
+          "output": {
+            "dt": "Int8",
+            "layout": "OHWI",
+            "name": "FloatVecConstant_70024_transposed_70107_10166",
+            "shape": [
+              1,
+              3,
+              3,
+              24
+            ]
+          }
+        },
+        {
+          "attributes": {},
+          "input_names": {},
+          "node_data": {
+            "mac_count": 0,
+            "mem_parameter_bytes": 0,
+            "mem_tensor_bytes": 216
+          },
+          "op_name": "Int8VecConstant",
+          "output": {
+            "dt": "Int8",
+            "layout": "OHWI",
+            "name": "FloatVecConstant_70025_transposed_70092_10136",
+            "shape": [
+              1,
+              3,
+              3,
+              24
+            ]
+          }
+        },
+        {
+          "attributes": {},
+          "input_names": {},
+          "node_data": {
+            "mac_count": 0,
+            "mem_parameter_bytes": 0,
+            "mem_tensor_bytes": 288
+          },
+          "op_name": "Int8VecConstant",
+          "output": {
+            "dt": "Int8",
+            "layout": "OHWI",
+            "name": "FloatVecConstant_70026_transposed_70112_10176",
+            "shape": [
+              1,
+              3,
+              3,
+              32
+            ]
+          }
+        },
+        {
+          "attributes": {},
+          "input_names": {},
+          "node_data": {
+            "mac_count": 0,
+            "mem_parameter_bytes": 0,
+            "mem_tensor_bytes": 288
+          },
+          "op_name": "Int8VecConstant",
+          "output": {
+            "dt": "Int8",
+            "layout": "OHWI",
+            "name": "FloatVecConstant_70027_transposed_70097_10146",
+            "shape": [
+              1,
+              3,
+              3,
+              32
+            ]
+          }
+        },
+        {
+          "attributes": {},
+          "input_names": {},
+          "node_data": {
+            "mac_count": 0,
+            "mem_parameter_bytes": 0,
+            "mem_tensor_bytes": 432
+          },
+          "op_name": "Int8VecConstant",
+          "output": {
+            "dt": "Int8",
+            "layout": "OHWI",
+            "name": "FloatVecConstant_70028_transposed_70117_10186",
+            "shape": [
+              1,
+              3,
+              3,
+              48
+            ]
+          }
+        },
+        {
+          "attributes": {},
+          "input_names": {},
+          "node_data": {
+            "mac_count": 0,
+            "mem_parameter_bytes": 0,
+            "mem_tensor_bytes": 432
+          },
+          "op_name": "Int8VecConstant",
+          "output": {
+            "dt": "Int8",
+            "layout": "OHWI",
+            "name": "FloatVecConstant_70029_transposed_70102_10156",
+            "shape": [
+              1,
+              3,
+              3,
+              48
+            ]
+          }
+        },
+        {
+          "attributes": {},
+          "input_names": {},
+          "node_data": {
+            "mac_count": 0,
+            "mem_parameter_bytes": 0,
+            "mem_tensor_bytes": 576
+          },
+          "op_name": "Int8VecConstant",
+          "output": {
+            "dt": "Int8",
+            "layout": "OHWI",
+            "name": "FloatVecConstant_70030_transposed_70122_10196",
+            "shape": [
+              1,
+              3,
+              3,
+              64
+            ]
+          }
+        },
+        {
+          "attributes": {},
+          "input_names": {},
+          "node_data": {
+            "mac_count": 0,
+            "mem_parameter_bytes": 0,
+            "mem_tensor_bytes": 576
+          },
+          "op_name": "Int8VecConstant",
+          "output": {
+            "dt": "Int8",
+            "layout": "OHWI",
+            "name": "FloatVecConstant_70031_transposed_70127_10206",
+            "shape": [
+              1,
+              3,
+              3,
+              64
+            ]
+          }
+        },
+        {
+          "attributes": {},
+          "input_names": {},
+          "node_data": {
+            "mac_count": 0,
+            "mem_parameter_bytes": 0,
+            "mem_tensor_bytes": 1152
+          },
+          "op_name": "Int8VecConstant",
+          "output": {
+            "dt": "Int8",
+            "layout": "OHWI",
+            "name": "FloatVecConstant_70032_transposed_70137_10226",
+            "shape": [
+              1,
+              3,
+              3,
+              128
+            ]
+          }
+        },
+        {
+          "attributes": {},
+          "input_names": {},
+          "node_data": {
+            "mac_count": 0,
+            "mem_parameter_bytes": 0,
+            "mem_tensor_bytes": 96
+          },
+          "op_name": "Int32VecConstant",
+          "output": {
+            "dt": "Int32",
+            "layout": "C",
+            "name": "FloatVecConstant_70033_10123",
+            "shape": [
+              24
+            ]
+          }
+        },
+        {
+          "attributes": {},
+          "input_names": {},
+          "node_data": {
+            "mac_count": 0,
+            "mem_parameter_bytes": 0,
+            "mem_tensor_bytes": 576
+          },
+          "op_name": "Int8VecConstant",
+          "output": {
+            "dt": "Int8",
+            "layout": "OHWI",
+            "name": "FloatVecConstant_70034_transposed_70132_10216",
+            "shape": [
+              1,
+              3,
+              3,
+              64
+            ]
+          }
+        },
+        {
+          "attributes": {},
+          "input_names": {},
+          "node_data": {
+            "mac_count": 0,
+            "mem_parameter_bytes": 0,
+            "mem_tensor_bytes": 96
+          },
+          "op_name": "Int32VecConstant",
+          "output": {
+            "dt": "Int32",
+            "layout": "C",
+            "name": "FloatVecConstant_70035_10118",
+            "shape": [
+              24
+            ]
+          }
+        },
+        {
+          "attributes": {},
+          "input_names": {},
+          "node_data": {
+            "mac_count": 0,
+            "mem_parameter_bytes": 0,
+            "mem_tensor_bytes": 144
+          },
+          "op_name": "Int8VecConstant",
+          "output": {
+            "dt": "Int8",
+            "layout": "OHWI",
+            "name": "FloatVecConstant_70036_10236",
+            "shape": [
+              16,
+              3,
+              3,
+              1
+            ]
+          }
+        },
+        {
+          "attributes": {},
+          "input_names": {},
+          "node_data": {
+            "mac_count": 0,
+            "mem_parameter_bytes": 0,
+            "mem_tensor_bytes": 384
+          },
+          "op_name": "Int8VecConstant",
+          "output": {
+            "dt": "Int8",
+            "layout": "OHWI",
+            "name": "FloatVecConstant_70037_10131",
+            "shape": [
+              24,
+              1,
+              1,
+              16
+            ]
+          }
+        },
+        {
+          "attributes": {},
+          "input_names": {},
+          "node_data": {
+            "mac_count": 0,
+            "mem_parameter_bytes": 0,
+            "mem_tensor_bytes": 576
+          },
+          "op_name": "Int8VecConstant",
+          "output": {
+            "dt": "Int8",
+            "layout": "OHWI",
+            "name": "FloatVecConstant_70038_10171",
+            "shape": [
+              24,
+              1,
+              1,
+              24
+            ]
+          }
+        },
+        {
+          "attributes": {},
+          "input_names": {},
+          "node_data": {
+            "mac_count": 0,
+            "mem_parameter_bytes": 0,
+            "mem_tensor_bytes": 768
+          },
+          "op_name": "Int8VecConstant",
+          "output": {
+            "dt": "Int8",
+            "layout": "OHWI",
+            "name": "FloatVecConstant_70039_10141",
+            "shape": [
+              32,
+              1,
+              1,
+              24
+            ]
+          }
+        },
+        {
+          "attributes": {},
+          "input_names": {},
+          "node_data": {
+            "mac_count": 0,
+            "mem_parameter_bytes": 0,
+            "mem_tensor_bytes": 1024
+          },
+          "op_name": "Int8VecConstant",
+          "output": {
+            "dt": "Int8",
+            "layout": "OHWI",
+            "name": "FloatVecConstant_70040_10181",
+            "shape": [
+              32,
+              1,
+              1,
+              32
+            ]
+          }
+        },
+        {
+          "attributes": {},
+          "input_names": {},
+          "node_data": {
+            "mac_count": 0,
+            "mem_parameter_bytes": 0,
+            "mem_tensor_bytes": 1536
+          },
+          "op_name": "Int8VecConstant",
+          "output": {
+            "dt": "Int8",
+            "layout": "OHWI",
+            "name": "FloatVecConstant_70041_10151",
+            "shape": [
+              48,
+              1,
+              1,
+              32
+            ]
+          }
+        },
+        {
+          "attributes": {},
+          "input_names": {},
+          "node_data": {
+            "mac_count": 0,
+            "mem_parameter_bytes": 0,
+            "mem_tensor_bytes": 2304
+          },
+          "op_name": "Int8VecConstant",
+          "output": {
+            "dt": "Int8",
+            "layout": "OHWI",
+            "name": "FloatVecConstant_70042_10191",
+            "shape": [
+              48,
+              1,
+              1,
+              48
+            ]
+          }
+        },
+        {
+          "attributes": {},
+          "input_names": {},
+          "node_data": {
+            "mac_count": 0,
+            "mem_parameter_bytes": 0,
+            "mem_tensor_bytes": 3072
+          },
+          "op_name": "Int8VecConstant",
+          "output": {
+            "dt": "Int8",
+            "layout": "OHWI",
+            "name": "FloatVecConstant_70043_10161",
+            "shape": [
+              64,
+              1,
+              1,
+              48
+            ]
+          }
+        },
+        {
+          "attributes": {},
+          "input_names": {},
+          "node_data": {
+            "mac_count": 0,
+            "mem_parameter_bytes": 0,
+            "mem_tensor_bytes": 4096
+          },
+          "op_name": "Int8VecConstant",
+          "output": {
+            "dt": "Int8",
+            "layout": "OHWI",
+            "name": "FloatVecConstant_70044_10201",
+            "shape": [
+              64,
+              1,
+              1,
+              64
+            ]
+          }
+        },
+        {
+          "attributes": {},
+          "input_names": {},
+          "node_data": {
+            "mac_count": 0,
+            "mem_parameter_bytes": 0,
+            "mem_tensor_bytes": 8192
+          },
+          "op_name": "Int8VecConstant",
+          "output": {
+            "dt": "Int8",
+            "layout": "OHWI",
+            "name": "FloatVecConstant_70045_10211",
+            "shape": [
+              128,
+              1,
+              1,
+              64
+            ]
+          }
+        },
+        {
+          "attributes": {},
+          "input_names": {},
+          "node_data": {
+            "mac_count": 0,
+            "mem_parameter_bytes": 0,
+            "mem_tensor_bytes": 16384
+          },
+          "op_name": "Int8VecConstant",
+          "output": {
+            "dt": "Int8",
+            "layout": "OHWI",
+            "name": "FloatVecConstant_70046_10231",
+            "shape": [
+              128,
+              1,
+              1,
+              128
+            ]
+          }
+        },
+        {
+          "attributes": {},
+          "input_names": {},
+          "node_data": {
+            "mac_count": 0,
+            "mem_parameter_bytes": 0,
+            "mem_tensor_bytes": 3072
+          },
+          "op_name": "Int8VecConstant",
+          "output": {
+            "dt": "Int8",
+            "layout": "OHWI",
+            "name": "FloatVecConstant_70047_10121",
+            "shape": [
+              24,
+              1,
+              1,
+              128
+            ]
+          }
+        },
+        {
+          "attributes": {},
+          "input_names": {},
+          "node_data": {
+            "mac_count": 0,
+            "mem_parameter_bytes": 0,
+            "mem_tensor_bytes": 6144
+          },
+          "op_name": "Int8VecConstant",
+          "output": {
+            "dt": "Int8",
+            "layout": "OHWI",
+            "name": "FloatVecConstant_70048_10221",
+            "shape": [
+              96,
+              1,
+              1,
+              64
+            ]
+          }
+        },
+        {
+          "attributes": {},
+          "input_names": {},
+          "node_data": {
+            "mac_count": 0,
+            "mem_parameter_bytes": 0,
+            "mem_tensor_bytes": 2304
+          },
+          "op_name": "Int8VecConstant",
+          "output": {
+            "dt": "Int8",
+            "layout": "OHWI",
+            "name": "FloatVecConstant_70049_10116",
+            "shape": [
+              24,
+              1,
+              1,
+              96
+            ]
+          }
+        },
+        {
+          "attributes": {},
+          "input_names": {
+            "in_0": {
+              "dt": "Int8",
+              "layout": "NHWC",
+              "name": "StatefulPartitionedCall_0_70079_10119",
+              "shape": [
+                1,
+                12,
+                12,
+                24
+              ]
+            },
+            "in_1": {
+              "dt": "Int8",
+              "layout": "NHWC",
+              "name": "StatefulPartitionedCall_1_70076_10124",
+              "shape": [
+                1,
+                6,
+                6,
+                24
+              ]
+            }
+          },
+          "node_data": {
+            "mac_count": 0,
+            "mem_parameter_bytes": 0,
+            "mem_tensor_bytes": 1
+          },
+          "op_name": "OutputNode",
+          "output": {
+            "dt": "UInt8",
+            "layout": "x",
+            "name": "GraphOutputs",
+            "shape": [
+              1
+            ]
+          }
+        },
+        {
+          "attributes": {},
+          "input_names": {
+            "bias": {
+              "dt": "Int32",
+              "layout": "C",
+              "name": "FloatVecConstant_70035_10118",
+              "shape": [
+                24
+              ]
+            },
+            "input": {
+              "dt": "Int8",
+              "layout": "NHWC",
+              "name": "yolo_ra8p1_tiny_192_f12_refine_pw_relu2_Relu_yolo_ra8p1_tiny_192_f12_refine_pw_bn2_FusedBatchNormV3_yolo_ra8p1_tiny_192_f12_refine_pw_Conv2D_70078_10299",
+              "shape": [
+                1,
+                12,
+                12,
+                96
+              ]
+            },
+            "kernel": {
+              "dt": "Int8",
+              "layout": "OHWI",
+              "name": "FloatVecConstant_70049_10116",
+              "shape": [
+                24,
+                1,
+                1,
+                96
+              ]
+            }
+          },
+          "node_data": {
+            "mac_count": 331776,
+            "mem_parameter_bytes": 2400,
+            "mem_tensor_bytes": 3456
+          },
+          "op_name": "TFLiteQConv2dBias",
+          "output": {
+            "dt": "Int8",
+            "layout": "NHWC",
+            "name": "StatefulPartitionedCall_0_70079_10119",
+            "shape": [
+              1,
+              12,
+              12,
+              24
+            ]
+          }
+        },
+        {
+          "attributes": {},
+          "input_names": {
+            "bias": {
+              "dt": "Int32",
+              "layout": "C",
+              "name": "FloatVecConstant_70033_10123",
+              "shape": [
+                24
+              ]
+            },
+            "input": {
+              "dt": "Int8",
+              "layout": "NHWC",
+              "name": "yolo_ra8p1_tiny_192_f6_refine_pw_relu2_Relu_yolo_ra8p1_tiny_192_f6_refine_pw_bn2_FusedBatchNormV3_yolo_ra8p1_tiny_192_f6_refine_pw_Conv2D_70075_10305",
+              "shape": [
+                1,
+                6,
+                6,
+                128
+              ]
+            },
+            "kernel": {
+              "dt": "Int8",
+              "layout": "OHWI",
+              "name": "FloatVecConstant_70047_10121",
+              "shape": [
+                24,
+                1,
+                1,
+                128
+              ]
+            }
+          },
+          "node_data": {
+            "mac_count": 110592,
+            "mem_parameter_bytes": 3168,
+            "mem_tensor_bytes": 864
+          },
+          "op_name": "TFLiteQConv2dBias",
+          "output": {
+            "dt": "Int8",
+            "layout": "NHWC",
+            "name": "StatefulPartitionedCall_1_70076_10124",
+            "shape": [
+              1,
+              6,
+              6,
+              24
+            ]
+          }
+        },
+        {
+          "attributes": {},
+          "input_names": {},
+          "node_data": {
+            "mac_count": 0,
+            "mem_parameter_bytes": 0,
+            "mem_tensor_bytes": 36864
+          },
+          "op_name": "Var",
+          "output": {
+            "dt": "Int8",
+            "layout": "NHWC",
+            "name": "serving_default_input_0_10237",
+            "shape": [
+              1,
+              192,
+              192,
+              1
+            ]
+          }
+        },
+        {
+          "attributes": {},
+          "input_names": {
+            "bias": {
+              "dt": "Int32",
+              "layout": "C",
+              "name": "FloatVecConstant_70001_10128",
+              "shape": [
+                16
+              ]
+            },
+            "input": {
+              "dt": "Int8",
+              "layout": "NHWC",
+              "name": "yolo_ra8p1_tiny_192_stem_relu_Relu_yolo_ra8p1_tiny_192_stem_bn_FusedBatchNormV3_yolo_ra8p1_tiny_192_b1_dw_depthwise_yolo_ra8p1_tiny_192_stem_conv_Conv2D_70050_10308",
+              "shape": [
+                1,
+                192,
+                192,
+                16
+              ]
+            },
+            "kernel": {
+              "dt": "Int8",
+              "layout": "OHWI",
+              "name": "FloatVecConstant_70023_transposed_70087_10126",
+              "shape": [
+                1,
+                3,
+                3,
+                16
+              ]
+            }
+          },
+          "node_data": {
+            "mac_count": 5308416,
+            "mem_parameter_bytes": 208,
+            "mem_tensor_bytes": 589824
+          },
+          "op_name": "TFLiteQConv2dBias",
+          "output": {
+            "dt": "Int8",
+            "layout": "NHWC",
+            "name": "yolo_ra8p1_tiny_192_b1_dw_relu_Relu_yolo_ra8p1_tiny_192_b1_dw_bn_FusedBatchNormV3_yolo_ra8p1_tiny_192_b1_dw_depthwise_70051_10242",
+            "shape": [
+              1,
+              192,
+              192,
+              16
+            ]
+          }
+        },
+        {
+          "attributes": {},
+          "input_names": {
+            "bias": {
+              "dt": "Int32",
+              "layout": "C",
+              "name": "FloatVecConstant_70002_10133",
+              "shape": [
+                24
+              ]
+            },
+            "input": {
+              "dt": "Int8",
+              "layout": "NHWC",
+              "name": "yolo_ra8p1_tiny_192_b1_dw_relu_Relu_yolo_ra8p1_tiny_192_b1_dw_bn_FusedBatchNormV3_yolo_ra8p1_tiny_192_b1_dw_depthwise_70051_10242",
+              "shape": [
+                1,
+                192,
+                192,
+                16
+              ]
+            },
+            "kernel": {
+              "dt": "Int8",
+              "layout": "OHWI",
+              "name": "FloatVecConstant_70037_10131",
+              "shape": [
+                24,
+                1,
+                1,
+                16
+              ]
+            }
+          },
+          "node_data": {
+            "mac_count": 14155776,
+            "mem_parameter_bytes": 480,
+            "mem_tensor_bytes": 884736
+          },
+          "op_name": "TFLiteQConv2dBias",
+          "output": {
+            "dt": "Int8",
+            "layout": "NHWC",
+            "name": "yolo_ra8p1_tiny_192_b1_pw_relu2_Relu_yolo_ra8p1_tiny_192_b1_pw_bn2_FusedBatchNormV3_yolo_ra8p1_tiny_192_det_12x12_conv_Conv2D_yolo_ra8p1_tiny_192_b1_pw_Conv2D_70052_10245",
+            "shape": [
+              1,
+              192,
+              192,
+              24
+            ]
+          }
+        },
+        {
+          "attributes": {},
+          "input_names": {
+            "bias": {
+              "dt": "Int32",
+              "layout": "C",
+              "name": "FloatVecConstant_70005_10138",
+              "shape": [
+                24
+              ]
+            },
+            "input": {
+              "dt": "Int8",
+              "layout": "NHWC",
+              "name": "yolo_ra8p1_tiny_192_down1_pool_MaxPool_70055_10311",
+              "shape": [
+                1,
+                96,
+                96,
+                24
+              ]
+            },
+            "kernel": {
+              "dt": "Int8",
+              "layout": "OHWI",
+              "name": "FloatVecConstant_70025_transposed_70092_10136",
+              "shape": [
+                1,
+                3,
+                3,
+                24
+              ]
+            }
+          },
+          "node_data": {
+            "mac_count": 1990656,
+            "mem_parameter_bytes": 312,
+            "mem_tensor_bytes": 221184
+          },
+          "op_name": "TFLiteQConv2dBias",
+          "output": {
+            "dt": "Int8",
+            "layout": "NHWC",
+            "name": "yolo_ra8p1_tiny_192_b2_dw_relu_Relu_yolo_ra8p1_tiny_192_b2_dw_bn_FusedBatchNormV3_yolo_ra8p1_tiny_192_det_12x12_conv_Conv2D_yolo_ra8p1_tiny_192_b2_dw_depthwise_70056_10248",
+            "shape": [
+              1,
+              96,
+              96,
+              24
+            ]
+          }
+        },
+        {
+          "attributes": {},
+          "input_names": {
+            "bias": {
+              "dt": "Int32",
+              "layout": "C",
+              "name": "FloatVecConstant_70006_10143",
+              "shape": [
+                32
+              ]
+            },
+            "input": {
+              "dt": "Int8",
+              "layout": "NHWC",
+              "name": "yolo_ra8p1_tiny_192_b2_dw_relu_Relu_yolo_ra8p1_tiny_192_b2_dw_bn_FusedBatchNormV3_yolo_ra8p1_tiny_192_det_12x12_conv_Conv2D_yolo_ra8p1_tiny_192_b2_dw_depthwise_70056_10248",
+              "shape": [
+                1,
+                96,
+                96,
+                24
+              ]
+            },
+            "kernel": {
+              "dt": "Int8",
+              "layout": "OHWI",
+              "name": "FloatVecConstant_70039_10141",
+              "shape": [
+                32,
+                1,
+                1,
+                24
+              ]
+            }
+          },
+          "node_data": {
+            "mac_count": 7077888,
+            "mem_parameter_bytes": 896,
+            "mem_tensor_bytes": 294912
+          },
+          "op_name": "TFLiteQConv2dBias",
+          "output": {
+            "dt": "Int8",
+            "layout": "NHWC",
+            "name": "yolo_ra8p1_tiny_192_b2_pw_relu2_Relu_yolo_ra8p1_tiny_192_b2_pw_bn2_FusedBatchNormV3_yolo_ra8p1_tiny_192_b3_dw_depthwise_yolo_ra8p1_tiny_192_b2_pw_Conv2D_70057_10251",
+            "shape": [
+              1,
+              96,
+              96,
+              32
+            ]
+          }
+        },
+        {
+          "attributes": {},
+          "input_names": {
+            "bias": {
+              "dt": "Int32",
+              "layout": "C",
+              "name": "FloatVecConstant_70009_10148",
+              "shape": [
+                32
+              ]
+            },
+            "input": {
+              "dt": "Int8",
+              "layout": "NHWC",
+              "name": "yolo_ra8p1_tiny_192_down2_pool_MaxPool_70060_10314",
+              "shape": [
+                1,
+                48,
+                48,
+                32
+              ]
+            },
+            "kernel": {
+              "dt": "Int8",
+              "layout": "OHWI",
+              "name": "FloatVecConstant_70027_transposed_70097_10146",
+              "shape": [
+                1,
+                3,
+                3,
+                32
+              ]
+            }
+          },
+          "node_data": {
+            "mac_count": 663552,
+            "mem_parameter_bytes": 416,
+            "mem_tensor_bytes": 73728
+          },
+          "op_name": "TFLiteQConv2dBias",
+          "output": {
+            "dt": "Int8",
+            "layout": "NHWC",
+            "name": "yolo_ra8p1_tiny_192_b3_dw_relu_Relu_yolo_ra8p1_tiny_192_b3_dw_bn_FusedBatchNormV3_yolo_ra8p1_tiny_192_b3_dw_depthwise_70061_10254",
+            "shape": [
+              1,
+              48,
+              48,
+              32
+            ]
+          }
+        },
+        {
+          "attributes": {},
+          "input_names": {
+            "bias": {
+              "dt": "Int32",
+              "layout": "C",
+              "name": "FloatVecConstant_70010_10153",
+              "shape": [
+                48
+              ]
+            },
+            "input": {
+              "dt": "Int8",
+              "layout": "NHWC",
+              "name": "yolo_ra8p1_tiny_192_b3_dw_relu_Relu_yolo_ra8p1_tiny_192_b3_dw_bn_FusedBatchNormV3_yolo_ra8p1_tiny_192_b3_dw_depthwise_70061_10254",
+              "shape": [
+                1,
+                48,
+                48,
+                32
+              ]
+            },
+            "kernel": {
+              "dt": "Int8",
+              "layout": "OHWI",
+              "name": "FloatVecConstant_70041_10151",
+              "shape": [
+                48,
+                1,
+                1,
+                32
+              ]
+            }
+          },
+          "node_data": {
+            "mac_count": 3538944,
+            "mem_parameter_bytes": 1728,
+            "mem_tensor_bytes": 110592
+          },
+          "op_name": "TFLiteQConv2dBias",
+          "output": {
+            "dt": "Int8",
+            "layout": "NHWC",
+            "name": "yolo_ra8p1_tiny_192_b3_pw_relu2_Relu_yolo_ra8p1_tiny_192_b3_pw_bn2_FusedBatchNormV3_yolo_ra8p1_tiny_192_b4_dw_depthwise_yolo_ra8p1_tiny_192_b3_pw_Conv2D_70062_10257",
+            "shape": [
+              1,
+              48,
+              48,
+              48
+            ]
+          }
+        },
+        {
+          "attributes": {},
+          "input_names": {
+            "bias": {
+              "dt": "Int32",
+              "layout": "C",
+              "name": "FloatVecConstant_70013_10158",
+              "shape": [
+                48
+              ]
+            },
+            "input": {
+              "dt": "Int8",
+              "layout": "NHWC",
+              "name": "yolo_ra8p1_tiny_192_down3_pool_MaxPool_70065_10317",
+              "shape": [
+                1,
+                24,
+                24,
+                48
+              ]
+            },
+            "kernel": {
+              "dt": "Int8",
+              "layout": "OHWI",
+              "name": "FloatVecConstant_70029_transposed_70102_10156",
+              "shape": [
+                1,
+                3,
+                3,
+                48
+              ]
+            }
+          },
+          "node_data": {
+            "mac_count": 248832,
+            "mem_parameter_bytes": 624,
+            "mem_tensor_bytes": 27648
+          },
+          "op_name": "TFLiteQConv2dBias",
+          "output": {
+            "dt": "Int8",
+            "layout": "NHWC",
+            "name": "yolo_ra8p1_tiny_192_b4_dw_relu_Relu_yolo_ra8p1_tiny_192_b4_dw_bn_FusedBatchNormV3_yolo_ra8p1_tiny_192_b4_dw_depthwise_70066_10260",
+            "shape": [
+              1,
+              24,
+              24,
+              48
+            ]
+          }
+        },
+        {
+          "attributes": {},
+          "input_names": {
+            "bias": {
+              "dt": "Int32",
+              "layout": "C",
+              "name": "FloatVecConstant_70014_10163",
+              "shape": [
+                64
+              ]
+            },
+            "input": {
+              "dt": "Int8",
+              "layout": "NHWC",
+              "name": "yolo_ra8p1_tiny_192_b4_dw_relu_Relu_yolo_ra8p1_tiny_192_b4_dw_bn_FusedBatchNormV3_yolo_ra8p1_tiny_192_b4_dw_depthwise_70066_10260",
+              "shape": [
+                1,
+                24,
+                24,
+                48
+              ]
+            },
+            "kernel": {
+              "dt": "Int8",
+              "layout": "OHWI",
+              "name": "FloatVecConstant_70043_10161",
+              "shape": [
+                64,
+                1,
+                1,
+                48
+              ]
+            }
+          },
+          "node_data": {
+            "mac_count": 1769472,
+            "mem_parameter_bytes": 3328,
+            "mem_tensor_bytes": 36864
+          },
+          "op_name": "TFLiteQConv2dBias",
+          "output": {
+            "dt": "Int8",
+            "layout": "NHWC",
+            "name": "yolo_ra8p1_tiny_192_b4_pw_relu2_Relu_yolo_ra8p1_tiny_192_b4_pw_bn2_FusedBatchNormV3_yolo_ra8p1_tiny_192_f12_refine_dw_depthwise_yolo_ra8p1_tiny_192_b4_pw_Conv2D_70067_10263",
+            "shape": [
+              1,
+              24,
+              24,
+              64
+            ]
+          }
+        },
+        {
+          "attributes": {},
+          "input_names": {
+            "bias": {
+              "dt": "Int32",
+              "layout": "C",
+              "name": "FloatVecConstant_70003_10168",
+              "shape": [
+                24
+              ]
+            },
+            "input": {
+              "dt": "Int8",
+              "layout": "NHWC",
+              "name": "yolo_ra8p1_tiny_192_b1_pw_relu2_Relu_yolo_ra8p1_tiny_192_b1_pw_bn2_FusedBatchNormV3_yolo_ra8p1_tiny_192_det_12x12_conv_Conv2D_yolo_ra8p1_tiny_192_b1_pw_Conv2D_70052_10245",
+              "shape": [
+                1,
+                192,
+                192,
+                24
+              ]
+            },
+            "kernel": {
+              "dt": "Int8",
+              "layout": "OHWI",
+              "name": "FloatVecConstant_70024_transposed_70107_10166",
+              "shape": [
+                1,
+                3,
+                3,
+                24
+              ]
+            }
+          },
+          "node_data": {
+            "mac_count": 7962624,
+            "mem_parameter_bytes": 312,
+            "mem_tensor_bytes": 884736
+          },
+          "op_name": "TFLiteQConv2dBias",
+          "output": {
+            "dt": "Int8",
+            "layout": "NHWC",
+            "name": "yolo_ra8p1_tiny_192_down1_dwpw_dw_relu_Relu_yolo_ra8p1_tiny_192_down1_dwpw_dw_bn_FusedBatchNormV3_yolo_ra8p1_tiny_192_det_12x12_conv_Conv2D_yolo_ra8p1_tiny_192_down1_dwpw_dw_depthwise_70053_10266",
+            "shape": [
+              1,
+              192,
+              192,
+              24
+            ]
+          }
+        },
+        {
+          "attributes": {},
+          "input_names": {
+            "bias": {
+              "dt": "Int32",
+              "layout": "C",
+              "name": "FloatVecConstant_70004_10173",
+              "shape": [
+                24
+              ]
+            },
+            "input": {
+              "dt": "Int8",
+              "layout": "NHWC",
+              "name": "yolo_ra8p1_tiny_192_down1_dwpw_dw_relu_Relu_yolo_ra8p1_tiny_192_down1_dwpw_dw_bn_FusedBatchNormV3_yolo_ra8p1_tiny_192_det_12x12_conv_Conv2D_yolo_ra8p1_tiny_192_down1_dwpw_dw_depthwise_70053_10266",
+              "shape": [
+                1,
+                192,
+                192,
+                24
+              ]
+            },
+            "kernel": {
+              "dt": "Int8",
+              "layout": "OHWI",
+              "name": "FloatVecConstant_70038_10171",
+              "shape": [
+                24,
+                1,
+                1,
+                24
+              ]
+            }
+          },
+          "node_data": {
+            "mac_count": 21233664,
+            "mem_parameter_bytes": 672,
+            "mem_tensor_bytes": 884736
+          },
+          "op_name": "TFLiteQConv2dBias",
+          "output": {
+            "dt": "Int8",
+            "layout": "NHWC",
+            "name": "yolo_ra8p1_tiny_192_down1_dwpw_pw_relu2_Relu_yolo_ra8p1_tiny_192_down1_dwpw_pw_bn2_FusedBatchNormV3_yolo_ra8p1_tiny_192_det_12x12_conv_Conv2D_yolo_ra8p1_tiny_192_down1_dwpw_pw_Conv2D_70054_10269",
+            "shape": [
+              1,
+              192,
+              192,
+              24
+            ]
+          }
+        },
+        {
+          "attributes": {},
+          "input_names": {
+            "input": {
+              "dt": "Int8",
+              "layout": "NHWC",
+              "name": "yolo_ra8p1_tiny_192_down1_dwpw_pw_relu2_Relu_yolo_ra8p1_tiny_192_down1_dwpw_pw_bn2_FusedBatchNormV3_yolo_ra8p1_tiny_192_det_12x12_conv_Conv2D_yolo_ra8p1_tiny_192_down1_dwpw_pw_Conv2D_70054_10269",
+              "shape": [
+                1,
+                192,
+                192,
+                24
+              ]
+            }
+          },
+          "node_data": {
+            "mac_count": 0,
+            "mem_parameter_bytes": 0,
+            "mem_tensor_bytes": 221184
+          },
+          "op_name": "TFLiteMaxPool",
+          "output": {
+            "dt": "Int8",
+            "layout": "NHWC",
+            "name": "yolo_ra8p1_tiny_192_down1_pool_MaxPool_70055_10311",
+            "shape": [
+              1,
+              96,
+              96,
+              24
+            ]
+          }
+        },
+        {
+          "attributes": {},
+          "input_names": {
+            "bias": {
+              "dt": "Int32",
+              "layout": "C",
+              "name": "FloatVecConstant_70007_10178",
+              "shape": [
+                32
+              ]
+            },
+            "input": {
+              "dt": "Int8",
+              "layout": "NHWC",
+              "name": "yolo_ra8p1_tiny_192_b2_pw_relu2_Relu_yolo_ra8p1_tiny_192_b2_pw_bn2_FusedBatchNormV3_yolo_ra8p1_tiny_192_b3_dw_depthwise_yolo_ra8p1_tiny_192_b2_pw_Conv2D_70057_10251",
+              "shape": [
+                1,
+                96,
+                96,
+                32
+              ]
+            },
+            "kernel": {
+              "dt": "Int8",
+              "layout": "OHWI",
+              "name": "FloatVecConstant_70026_transposed_70112_10176",
+              "shape": [
+                1,
+                3,
+                3,
+                32
+              ]
+            }
+          },
+          "node_data": {
+            "mac_count": 2654208,
+            "mem_parameter_bytes": 416,
+            "mem_tensor_bytes": 294912
+          },
+          "op_name": "TFLiteQConv2dBias",
+          "output": {
+            "dt": "Int8",
+            "layout": "NHWC",
+            "name": "yolo_ra8p1_tiny_192_down2_dwpw_dw_relu_Relu_yolo_ra8p1_tiny_192_down2_dwpw_dw_bn_FusedBatchNormV3_yolo_ra8p1_tiny_192_b3_dw_depthwise_yolo_ra8p1_tiny_192_down2_dwpw_dw_depthwise_70058_10272",
+            "shape": [
+              1,
+              96,
+              96,
+              32
+            ]
+          }
+        },
+        {
+          "attributes": {},
+          "input_names": {
+            "bias": {
+              "dt": "Int32",
+              "layout": "C",
+              "name": "FloatVecConstant_70008_10183",
+              "shape": [
+                32
+              ]
+            },
+            "input": {
+              "dt": "Int8",
+              "layout": "NHWC",
+              "name": "yolo_ra8p1_tiny_192_down2_dwpw_dw_relu_Relu_yolo_ra8p1_tiny_192_down2_dwpw_dw_bn_FusedBatchNormV3_yolo_ra8p1_tiny_192_b3_dw_depthwise_yolo_ra8p1_tiny_192_down2_dwpw_dw_depthwise_70058_10272",
+              "shape": [
+                1,
+                96,
+                96,
+                32
+              ]
+            },
+            "kernel": {
+              "dt": "Int8",
+              "layout": "OHWI",
+              "name": "FloatVecConstant_70040_10181",
+              "shape": [
+                32,
+                1,
+                1,
+                32
+              ]
+            }
+          },
+          "node_data": {
+            "mac_count": 9437184,
+            "mem_parameter_bytes": 1152,
+            "mem_tensor_bytes": 294912
+          },
+          "op_name": "TFLiteQConv2dBias",
+          "output": {
+            "dt": "Int8",
+            "layout": "NHWC",
+            "name": "yolo_ra8p1_tiny_192_down2_dwpw_pw_relu2_Relu_yolo_ra8p1_tiny_192_down2_dwpw_pw_bn2_FusedBatchNormV3_yolo_ra8p1_tiny_192_b3_dw_depthwise_yolo_ra8p1_tiny_192_down2_dwpw_pw_Conv2D_70059_10275",
+            "shape": [
+              1,
+              96,
+              96,
+              32
+            ]
+          }
+        },
+        {
+          "attributes": {},
+          "input_names": {
+            "input": {
+              "dt": "Int8",
+              "layout": "NHWC",
+              "name": "yolo_ra8p1_tiny_192_down2_dwpw_pw_relu2_Relu_yolo_ra8p1_tiny_192_down2_dwpw_pw_bn2_FusedBatchNormV3_yolo_ra8p1_tiny_192_b3_dw_depthwise_yolo_ra8p1_tiny_192_down2_dwpw_pw_Conv2D_70059_10275",
+              "shape": [
+                1,
+                96,
+                96,
+                32
+              ]
+            }
+          },
+          "node_data": {
+            "mac_count": 0,
+            "mem_parameter_bytes": 0,
+            "mem_tensor_bytes": 73728
+          },
+          "op_name": "TFLiteMaxPool",
+          "output": {
+            "dt": "Int8",
+            "layout": "NHWC",
+            "name": "yolo_ra8p1_tiny_192_down2_pool_MaxPool_70060_10314",
+            "shape": [
+              1,
+              48,
+              48,
+              32
+            ]
+          }
+        },
+        {
+          "attributes": {},
+          "input_names": {
+            "bias": {
+              "dt": "Int32",
+              "layout": "C",
+              "name": "FloatVecConstant_70011_10188",
+              "shape": [
+                48
+              ]
+            },
+            "input": {
+              "dt": "Int8",
+              "layout": "NHWC",
+              "name": "yolo_ra8p1_tiny_192_b3_pw_relu2_Relu_yolo_ra8p1_tiny_192_b3_pw_bn2_FusedBatchNormV3_yolo_ra8p1_tiny_192_b4_dw_depthwise_yolo_ra8p1_tiny_192_b3_pw_Conv2D_70062_10257",
+              "shape": [
+                1,
+                48,
+                48,
+                48
+              ]
+            },
+            "kernel": {
+              "dt": "Int8",
+              "layout": "OHWI",
+              "name": "FloatVecConstant_70028_transposed_70117_10186",
+              "shape": [
+                1,
+                3,
+                3,
+                48
+              ]
+            }
+          },
+          "node_data": {
+            "mac_count": 995328,
+            "mem_parameter_bytes": 624,
+            "mem_tensor_bytes": 110592
+          },
+          "op_name": "TFLiteQConv2dBias",
+          "output": {
+            "dt": "Int8",
+            "layout": "NHWC",
+            "name": "yolo_ra8p1_tiny_192_down3_dwpw_dw_relu_Relu_yolo_ra8p1_tiny_192_down3_dwpw_dw_bn_FusedBatchNormV3_yolo_ra8p1_tiny_192_b4_dw_depthwise_yolo_ra8p1_tiny_192_down3_dwpw_dw_depthwise_70063_10278",
+            "shape": [
+              1,
+              48,
+              48,
+              48
+            ]
+          }
+        },
+        {
+          "attributes": {},
+          "input_names": {
+            "bias": {
+              "dt": "Int32",
+              "layout": "C",
+              "name": "FloatVecConstant_70012_10193",
+              "shape": [
+                48
+              ]
+            },
+            "input": {
+              "dt": "Int8",
+              "layout": "NHWC",
+              "name": "yolo_ra8p1_tiny_192_down3_dwpw_dw_relu_Relu_yolo_ra8p1_tiny_192_down3_dwpw_dw_bn_FusedBatchNormV3_yolo_ra8p1_tiny_192_b4_dw_depthwise_yolo_ra8p1_tiny_192_down3_dwpw_dw_depthwise_70063_10278",
+              "shape": [
+                1,
+                48,
+                48,
+                48
+              ]
+            },
+            "kernel": {
+              "dt": "Int8",
+              "layout": "OHWI",
+              "name": "FloatVecConstant_70042_10191",
+              "shape": [
+                48,
+                1,
+                1,
+                48
+              ]
+            }
+          },
+          "node_data": {
+            "mac_count": 5308416,
+            "mem_parameter_bytes": 2496,
+            "mem_tensor_bytes": 110592
+          },
+          "op_name": "TFLiteQConv2dBias",
+          "output": {
+            "dt": "Int8",
+            "layout": "NHWC",
+            "name": "yolo_ra8p1_tiny_192_down3_dwpw_pw_relu2_Relu_yolo_ra8p1_tiny_192_down3_dwpw_pw_bn2_FusedBatchNormV3_yolo_ra8p1_tiny_192_b4_dw_depthwise_yolo_ra8p1_tiny_192_down3_dwpw_pw_Conv2D_70064_10281",
+            "shape": [
+              1,
+              48,
+              48,
+              48
+            ]
+          }
+        },
+        {
+          "attributes": {},
+          "input_names": {
+            "input": {
+              "dt": "Int8",
+              "layout": "NHWC",
+              "name": "yolo_ra8p1_tiny_192_down3_dwpw_pw_relu2_Relu_yolo_ra8p1_tiny_192_down3_dwpw_pw_bn2_FusedBatchNormV3_yolo_ra8p1_tiny_192_b4_dw_depthwise_yolo_ra8p1_tiny_192_down3_dwpw_pw_Conv2D_70064_10281",
+              "shape": [
+                1,
+                48,
+                48,
+                48
+              ]
+            }
+          },
+          "node_data": {
+            "mac_count": 0,
+            "mem_parameter_bytes": 0,
+            "mem_tensor_bytes": 27648
+          },
+          "op_name": "TFLiteMaxPool",
+          "output": {
+            "dt": "Int8",
+            "layout": "NHWC",
+            "name": "yolo_ra8p1_tiny_192_down3_pool_MaxPool_70065_10317",
+            "shape": [
+              1,
+              24,
+              24,
+              48
+            ]
+          }
+        },
+        {
+          "attributes": {},
+          "input_names": {
+            "bias": {
+              "dt": "Int32",
+              "layout": "C",
+              "name": "FloatVecConstant_70015_10198",
+              "shape": [
+                64
+              ]
+            },
+            "input": {
+              "dt": "Int8",
+              "layout": "NHWC",
+              "name": "yolo_ra8p1_tiny_192_b4_pw_relu2_Relu_yolo_ra8p1_tiny_192_b4_pw_bn2_FusedBatchNormV3_yolo_ra8p1_tiny_192_f12_refine_dw_depthwise_yolo_ra8p1_tiny_192_b4_pw_Conv2D_70067_10263",
+              "shape": [
+                1,
+                24,
+                24,
+                64
+              ]
+            },
+            "kernel": {
+              "dt": "Int8",
+              "layout": "OHWI",
+              "name": "FloatVecConstant_70030_transposed_70122_10196",
+              "shape": [
+                1,
+                3,
+                3,
+                64
+              ]
+            }
+          },
+          "node_data": {
+            "mac_count": 331776,
+            "mem_parameter_bytes": 832,
+            "mem_tensor_bytes": 36864
+          },
+          "op_name": "TFLiteQConv2dBias",
+          "output": {
+            "dt": "Int8",
+            "layout": "NHWC",
+            "name": "yolo_ra8p1_tiny_192_down4_dwpw_dw_relu_Relu_yolo_ra8p1_tiny_192_down4_dwpw_dw_bn_FusedBatchNormV3_yolo_ra8p1_tiny_192_f12_refine_dw_depthwise_yolo_ra8p1_tiny_192_down4_dwpw_dw_depthwise_70068_10284",
+            "shape": [
+              1,
+              24,
+              24,
+              64
+            ]
+          }
+        },
+        {
+          "attributes": {},
+          "input_names": {
+            "bias": {
+              "dt": "Int32",
+              "layout": "C",
+              "name": "FloatVecConstant_70016_10203",
+              "shape": [
+                64
+              ]
+            },
+            "input": {
+              "dt": "Int8",
+              "layout": "NHWC",
+              "name": "yolo_ra8p1_tiny_192_down4_dwpw_dw_relu_Relu_yolo_ra8p1_tiny_192_down4_dwpw_dw_bn_FusedBatchNormV3_yolo_ra8p1_tiny_192_f12_refine_dw_depthwise_yolo_ra8p1_tiny_192_down4_dwpw_dw_depthwise_70068_10284",
+              "shape": [
+                1,
+                24,
+                24,
+                64
+              ]
+            },
+            "kernel": {
+              "dt": "Int8",
+              "layout": "OHWI",
+              "name": "FloatVecConstant_70044_10201",
+              "shape": [
+                64,
+                1,
+                1,
+                64
+              ]
+            }
+          },
+          "node_data": {
+            "mac_count": 2359296,
+            "mem_parameter_bytes": 4352,
+            "mem_tensor_bytes": 36864
+          },
+          "op_name": "TFLiteQConv2dBias",
+          "output": {
+            "dt": "Int8",
+            "layout": "NHWC",
+            "name": "yolo_ra8p1_tiny_192_down4_dwpw_pw_relu2_Relu_yolo_ra8p1_tiny_192_down4_dwpw_pw_bn2_FusedBatchNormV3_yolo_ra8p1_tiny_192_f12_refine_dw_depthwise_yolo_ra8p1_tiny_192_down4_dwpw_pw_Conv2D_70069_10287",
+            "shape": [
+              1,
+              24,
+              24,
+              64
+            ]
+          }
+        },
+        {
+          "attributes": {},
+          "input_names": {
+            "input": {
+              "dt": "Int8",
+              "layout": "NHWC",
+              "name": "yolo_ra8p1_tiny_192_down4_dwpw_pw_relu2_Relu_yolo_ra8p1_tiny_192_down4_dwpw_pw_bn2_FusedBatchNormV3_yolo_ra8p1_tiny_192_f12_refine_dw_depthwise_yolo_ra8p1_tiny_192_down4_dwpw_pw_Conv2D_70069_10287",
+              "shape": [
+                1,
+                24,
+                24,
+                64
+              ]
+            }
+          },
+          "node_data": {
+            "mac_count": 0,
+            "mem_parameter_bytes": 0,
+            "mem_tensor_bytes": 9216
+          },
+          "op_name": "TFLiteMaxPool",
+          "output": {
+            "dt": "Int8",
+            "layout": "NHWC",
+            "name": "yolo_ra8p1_tiny_192_down4_pool_MaxPool_70070_10320",
+            "shape": [
+              1,
+              12,
+              12,
+              64
+            ]
+          }
+        },
+        {
+          "attributes": {},
+          "input_names": {
+            "bias": {
+              "dt": "Int32",
+              "layout": "C",
+              "name": "FloatVecConstant_70017_10208",
+              "shape": [
+                64
+              ]
+            },
+            "input": {
+              "dt": "Int8",
+              "layout": "NHWC",
+              "name": "yolo_ra8p1_tiny_192_down4_pool_MaxPool_70070_10320",
+              "shape": [
+                1,
+                12,
+                12,
+                64
+              ]
+            },
+            "kernel": {
+              "dt": "Int8",
+              "layout": "OHWI",
+              "name": "FloatVecConstant_70031_transposed_70127_10206",
+              "shape": [
+                1,
+                3,
+                3,
+                64
+              ]
+            }
+          },
+          "node_data": {
+            "mac_count": 82944,
+            "mem_parameter_bytes": 832,
+            "mem_tensor_bytes": 9216
+          },
+          "op_name": "TFLiteQConv2dBias",
+          "output": {
+            "dt": "Int8",
+            "layout": "NHWC",
+            "name": "yolo_ra8p1_tiny_192_down5_dwpw_dw_relu_Relu_yolo_ra8p1_tiny_192_down5_dwpw_dw_bn_FusedBatchNormV3_yolo_ra8p1_tiny_192_f12_refine_dw_depthwise_yolo_ra8p1_tiny_192_down5_dwpw_dw_depthwise_70071_10290",
+            "shape": [
+              1,
+              12,
+              12,
+              64
+            ]
+          }
+        },
+        {
+          "attributes": {},
+          "input_names": {
+            "bias": {
+              "dt": "Int32",
+              "layout": "C",
+              "name": "FloatVecConstant_70018_10213",
+              "shape": [
+                128
+              ]
+            },
+            "input": {
+              "dt": "Int8",
+              "layout": "NHWC",
+              "name": "yolo_ra8p1_tiny_192_down5_dwpw_dw_relu_Relu_yolo_ra8p1_tiny_192_down5_dwpw_dw_bn_FusedBatchNormV3_yolo_ra8p1_tiny_192_f12_refine_dw_depthwise_yolo_ra8p1_tiny_192_down5_dwpw_dw_depthwise_70071_10290",
+              "shape": [
+                1,
+                12,
+                12,
+                64
+              ]
+            },
+            "kernel": {
+              "dt": "Int8",
+              "layout": "OHWI",
+              "name": "FloatVecConstant_70045_10211",
+              "shape": [
+                128,
+                1,
+                1,
+                64
+              ]
+            }
+          },
+          "node_data": {
+            "mac_count": 1179648,
+            "mem_parameter_bytes": 8704,
+            "mem_tensor_bytes": 18432
+          },
+          "op_name": "TFLiteQConv2dBias",
+          "output": {
+            "dt": "Int8",
+            "layout": "NHWC",
+            "name": "yolo_ra8p1_tiny_192_down5_dwpw_pw_relu2_Relu_yolo_ra8p1_tiny_192_down5_dwpw_pw_bn2_FusedBatchNormV3_yolo_ra8p1_tiny_192_f6_refine_pw_Conv2D_yolo_ra8p1_tiny_192_down5_dwpw_pw_Conv2D_70072_10293",
+            "shape": [
+              1,
+              12,
+              12,
+              128
+            ]
+          }
+        },
+        {
+          "attributes": {},
+          "input_names": {
+            "input": {
+              "dt": "Int8",
+              "layout": "NHWC",
+              "name": "yolo_ra8p1_tiny_192_down5_dwpw_pw_relu2_Relu_yolo_ra8p1_tiny_192_down5_dwpw_pw_bn2_FusedBatchNormV3_yolo_ra8p1_tiny_192_f6_refine_pw_Conv2D_yolo_ra8p1_tiny_192_down5_dwpw_pw_Conv2D_70072_10293",
+              "shape": [
+                1,
+                12,
+                12,
+                128
+              ]
+            }
+          },
+          "node_data": {
+            "mac_count": 0,
+            "mem_parameter_bytes": 0,
+            "mem_tensor_bytes": 4608
+          },
+          "op_name": "TFLiteMaxPool",
+          "output": {
+            "dt": "Int8",
+            "layout": "NHWC",
+            "name": "yolo_ra8p1_tiny_192_down5_pool_MaxPool_70073_10323",
+            "shape": [
+              1,
+              6,
+              6,
+              128
+            ]
+          }
+        },
+        {
+          "attributes": {},
+          "input_names": {
+            "bias": {
+              "dt": "Int32",
+              "layout": "C",
+              "name": "FloatVecConstant_70021_10218",
+              "shape": [
+                64
+              ]
+            },
+            "input": {
+              "dt": "Int8",
+              "layout": "NHWC",
+              "name": "yolo_ra8p1_tiny_192_down4_pool_MaxPool_70070_10320",
+              "shape": [
+                1,
+                12,
+                12,
+                64
+              ]
+            },
+            "kernel": {
+              "dt": "Int8",
+              "layout": "OHWI",
+              "name": "FloatVecConstant_70034_transposed_70132_10216",
+              "shape": [
+                1,
+                3,
+                3,
+                64
+              ]
+            }
+          },
+          "node_data": {
+            "mac_count": 82944,
+            "mem_parameter_bytes": 832,
+            "mem_tensor_bytes": 9216
+          },
+          "op_name": "TFLiteQConv2dBias",
+          "output": {
+            "dt": "Int8",
+            "layout": "NHWC",
+            "name": "yolo_ra8p1_tiny_192_f12_refine_dw_relu_Relu_yolo_ra8p1_tiny_192_f12_refine_dw_bn_FusedBatchNormV3_yolo_ra8p1_tiny_192_f12_refine_dw_depthwise_70077_10296",
+            "shape": [
+              1,
+              12,
+              12,
+              64
+            ]
+          }
+        },
+        {
+          "attributes": {},
+          "input_names": {
+            "bias": {
+              "dt": "Int32",
+              "layout": "C",
+              "name": "FloatVecConstant_70022_10223",
+              "shape": [
+                96
+              ]
+            },
+            "input": {
+              "dt": "Int8",
+              "layout": "NHWC",
+              "name": "yolo_ra8p1_tiny_192_f12_refine_dw_relu_Relu_yolo_ra8p1_tiny_192_f12_refine_dw_bn_FusedBatchNormV3_yolo_ra8p1_tiny_192_f12_refine_dw_depthwise_70077_10296",
+              "shape": [
+                1,
+                12,
+                12,
+                64
+              ]
+            },
+            "kernel": {
+              "dt": "Int8",
+              "layout": "OHWI",
+              "name": "FloatVecConstant_70048_10221",
+              "shape": [
+                96,
+                1,
+                1,
+                64
+              ]
+            }
+          },
+          "node_data": {
+            "mac_count": 884736,
+            "mem_parameter_bytes": 6528,
+            "mem_tensor_bytes": 13824
+          },
+          "op_name": "TFLiteQConv2dBias",
+          "output": {
+            "dt": "Int8",
+            "layout": "NHWC",
+            "name": "yolo_ra8p1_tiny_192_f12_refine_pw_relu2_Relu_yolo_ra8p1_tiny_192_f12_refine_pw_bn2_FusedBatchNormV3_yolo_ra8p1_tiny_192_f12_refine_pw_Conv2D_70078_10299",
+            "shape": [
+              1,
+              12,
+              12,
+              96
+            ]
+          }
+        },
+        {
+          "attributes": {},
+          "input_names": {
+            "bias": {
+              "dt": "Int32",
+              "layout": "C",
+              "name": "FloatVecConstant_70019_10228",
+              "shape": [
+                128
+              ]
+            },
+            "input": {
+              "dt": "Int8",
+              "layout": "NHWC",
+              "name": "yolo_ra8p1_tiny_192_down5_pool_MaxPool_70073_10323",
+              "shape": [
+                1,
+                6,
+                6,
+                128
+              ]
+            },
+            "kernel": {
+              "dt": "Int8",
+              "layout": "OHWI",
+              "name": "FloatVecConstant_70032_transposed_70137_10226",
+              "shape": [
+                1,
+                3,
+                3,
+                128
+              ]
+            }
+          },
+          "node_data": {
+            "mac_count": 41472,
+            "mem_parameter_bytes": 1664,
+            "mem_tensor_bytes": 4608
+          },
+          "op_name": "TFLiteQConv2dBias",
+          "output": {
+            "dt": "Int8",
+            "layout": "NHWC",
+            "name": "yolo_ra8p1_tiny_192_f6_refine_dw_relu_Relu_yolo_ra8p1_tiny_192_f6_refine_dw_bn_FusedBatchNormV3_yolo_ra8p1_tiny_192_f6_refine_pw_Conv2D_yolo_ra8p1_tiny_192_f6_refine_dw_depthwise_70074_10302",
+            "shape": [
+              1,
+              6,
+              6,
+              128
+            ]
+          }
+        },
+        {
+          "attributes": {},
+          "input_names": {
+            "bias": {
+              "dt": "Int32",
+              "layout": "C",
+              "name": "FloatVecConstant_70020_10233",
+              "shape": [
+                128
+              ]
+            },
+            "input": {
+              "dt": "Int8",
+              "layout": "NHWC",
+              "name": "yolo_ra8p1_tiny_192_f6_refine_dw_relu_Relu_yolo_ra8p1_tiny_192_f6_refine_dw_bn_FusedBatchNormV3_yolo_ra8p1_tiny_192_f6_refine_pw_Conv2D_yolo_ra8p1_tiny_192_f6_refine_dw_depthwise_70074_10302",
+              "shape": [
+                1,
+                6,
+                6,
+                128
+              ]
+            },
+            "kernel": {
+              "dt": "Int8",
+              "layout": "OHWI",
+              "name": "FloatVecConstant_70046_10231",
+              "shape": [
+                128,
+                1,
+                1,
+                128
+              ]
+            }
+          },
+          "node_data": {
+            "mac_count": 589824,
+            "mem_parameter_bytes": 16896,
+            "mem_tensor_bytes": 4608
+          },
+          "op_name": "TFLiteQConv2dBias",
+          "output": {
+            "dt": "Int8",
+            "layout": "NHWC",
+            "name": "yolo_ra8p1_tiny_192_f6_refine_pw_relu2_Relu_yolo_ra8p1_tiny_192_f6_refine_pw_bn2_FusedBatchNormV3_yolo_ra8p1_tiny_192_f6_refine_pw_Conv2D_70075_10305",
+            "shape": [
+              1,
+              6,
+              6,
+              128
+            ]
+          }
+        },
+        {
+          "attributes": {},
+          "input_names": {
+            "bias": {
+              "dt": "Int32",
+              "layout": "C",
+              "name": "FloatVecConstant_70000_10238",
+              "shape": [
+                16
+              ]
+            },
+            "input": {
+              "dt": "Int8",
+              "layout": "NHWC",
+              "name": "serving_default_input_0_10237",
+              "shape": [
+                1,
+                192,
+                192,
+                1
+              ]
+            },
+            "kernel": {
+              "dt": "Int8",
+              "layout": "OHWI",
+              "name": "FloatVecConstant_70036_10236",
+              "shape": [
+                16,
+                3,
+                3,
+                1
+              ]
+            }
+          },
+          "node_data": {
+            "mac_count": 5308416,
+            "mem_parameter_bytes": 208,
+            "mem_tensor_bytes": 589824
+          },
+          "op_name": "TFLiteQConv2dBias",
+          "output": {
+            "dt": "Int8",
+            "layout": "NHWC",
+            "name": "yolo_ra8p1_tiny_192_stem_relu_Relu_yolo_ra8p1_tiny_192_stem_bn_FusedBatchNormV3_yolo_ra8p1_tiny_192_b1_dw_depthwise_yolo_ra8p1_tiny_192_stem_conv_Conv2D_70050_10308",
+            "shape": [
+              1,
+              192,
+              192,
+              16
+            ]
+          }
+        }
+      ],
+      "subgraph_name": "sub_2",
+      "target_name": "ARM_ETHOS_U55"
+    }
+  ]
+}

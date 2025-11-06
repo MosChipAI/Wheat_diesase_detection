@@ -1,0 +1,28 @@
+ra/arm/CMSIS-DSP/Source/SVMFunctions/arm_svm_linear_predict_f16.o: \
+  ..\ra\arm\CMSIS-DSP\Source\SVMFunctions\arm_svm_linear_predict_f16.c \
+  C:\Users\Rajarajeswari\e2_studio\work\ruhmi-framework-mcu-release-2025-06-30\application_examples\face_detection\face_detection\ra\arm\CMSIS-DSP\Include\dsp\svm_functions_f16.h \
+  C:\Users\Rajarajeswari\e2_studio\work\ruhmi-framework-mcu-release-2025-06-30\application_examples\face_detection\face_detection\ra\arm\CMSIS-DSP\Include\arm_math_types_f16.h \
+  C:\Users\Rajarajeswari\e2_studio\work\ruhmi-framework-mcu-release-2025-06-30\application_examples\face_detection\face_detection\ra\arm\CMSIS-DSP\Include\arm_math_types.h \
+  C:\Users\Rajarajeswari\e2_studio\work\ruhmi-framework-mcu-release-2025-06-30\application_examples\face_detection\face_detection\ra\arm\CMSIS_6\CMSIS\Core\Include\cmsis_compiler.h \
+  C:\Users\Rajarajeswari\e2_studio\work\ruhmi-framework-mcu-release-2025-06-30\application_examples\face_detection\face_detection\ra\arm\CMSIS_6\CMSIS\Core\Include\cmsis_clang.h \
+  C:\Users\Rajarajeswari\e2_studio\work\ruhmi-framework-mcu-release-2025-06-30\application_examples\face_detection\face_detection\ra\arm\CMSIS-DSP\Include\arm_math_memory.h \
+  C:\Users\Rajarajeswari\e2_studio\work\ruhmi-framework-mcu-release-2025-06-30\application_examples\face_detection\face_detection\ra\arm\CMSIS-DSP\Include\dsp\none.h \
+  C:\Users\Rajarajeswari\e2_studio\work\ruhmi-framework-mcu-release-2025-06-30\application_examples\face_detection\face_detection\ra\arm\CMSIS-DSP\Include\dsp\utils.h \
+  C:\Users\Rajarajeswari\e2_studio\work\ruhmi-framework-mcu-release-2025-06-30\application_examples\face_detection\face_detection\ra\arm\CMSIS-DSP\Include\dsp\svm_defines.h \
+  C:\Users\Rajarajeswari\e2_studio\work\ruhmi-framework-mcu-release-2025-06-30\application_examples\face_detection\face_detection\ra\arm\CMSIS-DSP\Include\arm_helium_utils.h \
+  C:\Users\Rajarajeswari\e2_studio\work\ruhmi-framework-mcu-release-2025-06-30\application_examples\face_detection\face_detection\ra\arm\CMSIS-DSP\Include\arm_common_tables.h \
+  C:\Users\Rajarajeswari\e2_studio\work\ruhmi-framework-mcu-release-2025-06-30\application_examples\face_detection\face_detection\ra\arm\CMSIS-DSP\Include\dsp\fast_math_functions.h \
+  C:\Users\Rajarajeswari\e2_studio\work\ruhmi-framework-mcu-release-2025-06-30\application_examples\face_detection\face_detection\ra\arm\CMSIS-DSP\Include\dsp\basic_math_functions.h
+C:\Users\Rajarajeswari\e2_studio\work\ruhmi-framework-mcu-release-2025-06-30\application_examples\face_detection\face_detection\ra\arm\CMSIS-DSP\Include\dsp\svm_functions_f16.h:
+C:\Users\Rajarajeswari\e2_studio\work\ruhmi-framework-mcu-release-2025-06-30\application_examples\face_detection\face_detection\ra\arm\CMSIS-DSP\Include\arm_math_types_f16.h:
+C:\Users\Rajarajeswari\e2_studio\work\ruhmi-framework-mcu-release-2025-06-30\application_examples\face_detection\face_detection\ra\arm\CMSIS-DSP\Include\arm_math_types.h:
+C:\Users\Rajarajeswari\e2_studio\work\ruhmi-framework-mcu-release-2025-06-30\application_examples\face_detection\face_detection\ra\arm\CMSIS_6\CMSIS\Core\Include\cmsis_compiler.h:
+C:\Users\Rajarajeswari\e2_studio\work\ruhmi-framework-mcu-release-2025-06-30\application_examples\face_detection\face_detection\ra\arm\CMSIS_6\CMSIS\Core\Include\cmsis_clang.h:
+C:\Users\Rajarajeswari\e2_studio\work\ruhmi-framework-mcu-release-2025-06-30\application_examples\face_detection\face_detection\ra\arm\CMSIS-DSP\Include\arm_math_memory.h:
+C:\Users\Rajarajeswari\e2_studio\work\ruhmi-framework-mcu-release-2025-06-30\application_examples\face_detection\face_detection\ra\arm\CMSIS-DSP\Include\dsp\none.h:
+C:\Users\Rajarajeswari\e2_studio\work\ruhmi-framework-mcu-release-2025-06-30\application_examples\face_detection\face_detection\ra\arm\CMSIS-DSP\Include\dsp\utils.h:
+C:\Users\Rajarajeswari\e2_studio\work\ruhmi-framework-mcu-release-2025-06-30\application_examples\face_detection\face_detection\ra\arm\CMSIS-DSP\Include\dsp\svm_defines.h:
+C:\Users\Rajarajeswari\e2_studio\work\ruhmi-framework-mcu-release-2025-06-30\application_examples\face_detection\face_detection\ra\arm\CMSIS-DSP\Include\arm_helium_utils.h:
+C:\Users\Rajarajeswari\e2_studio\work\ruhmi-framework-mcu-release-2025-06-30\application_examples\face_detection\face_detection\ra\arm\CMSIS-DSP\Include\arm_common_tables.h:
+C:\Users\Rajarajeswari\e2_studio\work\ruhmi-framework-mcu-release-2025-06-30\application_examples\face_detection\face_detection\ra\arm\CMSIS-DSP\Include\dsp\fast_math_functions.h:
+C:\Users\Rajarajeswari\e2_studio\work\ruhmi-framework-mcu-release-2025-06-30\application_examples\face_detection\face_detection\ra\arm\CMSIS-DSP\Include\dsp\basic_math_functions.h:

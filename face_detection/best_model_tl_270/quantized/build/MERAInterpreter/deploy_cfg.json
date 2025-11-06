@@ -1,0 +1,29 @@
+{
+    "schema": 2,
+    "metadata": {},
+    "checksums": {},
+    "devices": [
+        "CPU",
+        "EC_C_CODEGEN"
+    ],
+    "model_path": "C:\\Users\\Rajarajeswari\\Desktop\\wheat_classification_models\\best_model_tl_270.tflite",
+    "output_dir": "C:\\Users\\Rajarajeswari\\e2_studio\\work\\ruhmi-framework-mcu-release-2025-06-30\\application_examples\\face_detection\\face_detection\\best_model_tl_270\\quantized\\build\\MERAInterpreter",
+    "symbolic_dimensions": {},
+    "model_info": {},
+    "backend_options": {
+        "cpu": {
+            "host_arch": "x86"
+        },
+        "dna": {
+            "arch_cfg": "ALT2",
+            "ccfg": "{}"
+        },
+        "ccodegen": {
+            "enable_ethos": true,
+            "enable_ospi": false,
+            "enable_ref_data": false,
+            "convert_canonical": true
+        }
+    },
+    "fe_mode": "CONVERTED_ONLY"
+}

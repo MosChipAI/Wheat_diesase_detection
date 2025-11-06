@@ -1,0 +1,443 @@
+digraph g {
+subgraph cluster_graph{
+label = "graph";
+color = red;
+graphFloatVecConstant_70000 [shape=cylinder, fillcolor=antiquewhite, fontsize="12pt", style=filled, label="FloatVecConstant_70000\nFloat32(16)"];
+graphFloatVecConstant_70001 [shape=cylinder, fillcolor=antiquewhite, fontsize="12pt", style=filled, label="FloatVecConstant_70001\nFloat32(16)"];
+graphFloatVecConstant_70002 [shape=cylinder, fillcolor=antiquewhite, fontsize="12pt", style=filled, label="FloatVecConstant_70002\nFloat32(24)"];
+graphFloatVecConstant_70003 [shape=cylinder, fillcolor=antiquewhite, fontsize="12pt", style=filled, label="FloatVecConstant_70003\nFloat32(24)"];
+graphFloatVecConstant_70004 [shape=cylinder, fillcolor=antiquewhite, fontsize="12pt", style=filled, label="FloatVecConstant_70004\nFloat32(24)"];
+graphFloatVecConstant_70005 [shape=cylinder, fillcolor=antiquewhite, fontsize="12pt", style=filled, label="FloatVecConstant_70005\nFloat32(24)"];
+graphFloatVecConstant_70006 [shape=cylinder, fillcolor=antiquewhite, fontsize="12pt", style=filled, label="FloatVecConstant_70006\nFloat32(32)"];
+graphFloatVecConstant_70007 [shape=cylinder, fillcolor=antiquewhite, fontsize="12pt", style=filled, label="FloatVecConstant_70007\nFloat32(32)"];
+graphFloatVecConstant_70008 [shape=cylinder, fillcolor=antiquewhite, fontsize="12pt", style=filled, label="FloatVecConstant_70008\nFloat32(32)"];
+graphFloatVecConstant_70009 [shape=cylinder, fillcolor=antiquewhite, fontsize="12pt", style=filled, label="FloatVecConstant_70009\nFloat32(32)"];
+graphFloatVecConstant_70010 [shape=cylinder, fillcolor=antiquewhite, fontsize="12pt", style=filled, label="FloatVecConstant_70010\nFloat32(48)"];
+graphFloatVecConstant_70011 [shape=cylinder, fillcolor=antiquewhite, fontsize="12pt", style=filled, label="FloatVecConstant_70011\nFloat32(48)"];
+graphFloatVecConstant_70012 [shape=cylinder, fillcolor=antiquewhite, fontsize="12pt", style=filled, label="FloatVecConstant_70012\nFloat32(48)"];
+graphFloatVecConstant_70013 [shape=cylinder, fillcolor=antiquewhite, fontsize="12pt", style=filled, label="FloatVecConstant_70013\nFloat32(48)"];
+graphFloatVecConstant_70014 [shape=cylinder, fillcolor=antiquewhite, fontsize="12pt", style=filled, label="FloatVecConstant_70014\nFloat32(64)"];
+graphFloatVecConstant_70015 [shape=cylinder, fillcolor=antiquewhite, fontsize="12pt", style=filled, label="FloatVecConstant_70015\nFloat32(64)"];
+graphFloatVecConstant_70016 [shape=cylinder, fillcolor=antiquewhite, fontsize="12pt", style=filled, label="FloatVecConstant_70016\nFloat32(64)"];
+graphFloatVecConstant_70017 [shape=cylinder, fillcolor=antiquewhite, fontsize="12pt", style=filled, label="FloatVecConstant_70017\nFloat32(64)"];
+graphFloatVecConstant_70018 [shape=cylinder, fillcolor=antiquewhite, fontsize="12pt", style=filled, label="FloatVecConstant_70018\nFloat32(128)"];
+graphFloatVecConstant_70019 [shape=cylinder, fillcolor=antiquewhite, fontsize="12pt", style=filled, label="FloatVecConstant_70019\nFloat32(128)"];
+graphFloatVecConstant_70020 [shape=cylinder, fillcolor=antiquewhite, fontsize="12pt", style=filled, label="FloatVecConstant_70020\nFloat32(128)"];
+graphFloatVecConstant_70021 [shape=cylinder, fillcolor=antiquewhite, fontsize="12pt", style=filled, label="FloatVecConstant_70021\nFloat32(64)"];
+graphFloatVecConstant_70022 [shape=cylinder, fillcolor=antiquewhite, fontsize="12pt", style=filled, label="FloatVecConstant_70022\nFloat32(96)"];
+graphFloatVecConstant_70023 [shape=cylinder, fillcolor=antiquewhite, fontsize="12pt", style=filled, label="FloatVecConstant_70023\nFloat32(1x3x3x16)"];
+graphFloatVecConstant_70023_transposed_70087 [shape=cylinder, fillcolor=antiquewhite, fontsize="12pt", style=filled, label="FloatVecConstant_70023_transposed_70087\nFloat32(1x3x3x16)"];
+graphFloatVecConstant_70024 [shape=cylinder, fillcolor=antiquewhite, fontsize="12pt", style=filled, label="FloatVecConstant_70024\nFloat32(1x3x3x24)"];
+graphFloatVecConstant_70024_transposed_70107 [shape=cylinder, fillcolor=antiquewhite, fontsize="12pt", style=filled, label="FloatVecConstant_70024_transposed_70107\nFloat32(1x3x3x24)"];
+graphFloatVecConstant_70025 [shape=cylinder, fillcolor=antiquewhite, fontsize="12pt", style=filled, label="FloatVecConstant_70025\nFloat32(1x3x3x24)"];
+graphFloatVecConstant_70025_transposed_70092 [shape=cylinder, fillcolor=antiquewhite, fontsize="12pt", style=filled, label="FloatVecConstant_70025_transposed_70092\nFloat32(1x3x3x24)"];
+graphFloatVecConstant_70026 [shape=cylinder, fillcolor=antiquewhite, fontsize="12pt", style=filled, label="FloatVecConstant_70026\nFloat32(1x3x3x32)"];
+graphFloatVecConstant_70026_transposed_70112 [shape=cylinder, fillcolor=antiquewhite, fontsize="12pt", style=filled, label="FloatVecConstant_70026_transposed_70112\nFloat32(1x3x3x32)"];
+graphFloatVecConstant_70027 [shape=cylinder, fillcolor=antiquewhite, fontsize="12pt", style=filled, label="FloatVecConstant_70027\nFloat32(1x3x3x32)"];
+graphFloatVecConstant_70027_transposed_70097 [shape=cylinder, fillcolor=antiquewhite, fontsize="12pt", style=filled, label="FloatVecConstant_70027_transposed_70097\nFloat32(1x3x3x32)"];
+graphFloatVecConstant_70028 [shape=cylinder, fillcolor=antiquewhite, fontsize="12pt", style=filled, label="FloatVecConstant_70028\nFloat32(1x3x3x48)"];
+graphFloatVecConstant_70028_transposed_70117 [shape=cylinder, fillcolor=antiquewhite, fontsize="12pt", style=filled, label="FloatVecConstant_70028_transposed_70117\nFloat32(1x3x3x48)"];
+graphFloatVecConstant_70029 [shape=cylinder, fillcolor=antiquewhite, fontsize="12pt", style=filled, label="FloatVecConstant_70029\nFloat32(1x3x3x48)"];
+graphFloatVecConstant_70029_transposed_70102 [shape=cylinder, fillcolor=antiquewhite, fontsize="12pt", style=filled, label="FloatVecConstant_70029_transposed_70102\nFloat32(1x3x3x48)"];
+graphFloatVecConstant_70030 [shape=cylinder, fillcolor=antiquewhite, fontsize="12pt", style=filled, label="FloatVecConstant_70030\nFloat32(1x3x3x64)"];
+graphFloatVecConstant_70030_transposed_70122 [shape=cylinder, fillcolor=antiquewhite, fontsize="12pt", style=filled, label="FloatVecConstant_70030_transposed_70122\nFloat32(1x3x3x64)"];
+graphFloatVecConstant_70031 [shape=cylinder, fillcolor=antiquewhite, fontsize="12pt", style=filled, label="FloatVecConstant_70031\nFloat32(1x3x3x64)"];
+graphFloatVecConstant_70031_transposed_70127 [shape=cylinder, fillcolor=antiquewhite, fontsize="12pt", style=filled, label="FloatVecConstant_70031_transposed_70127\nFloat32(1x3x3x64)"];
+graphFloatVecConstant_70032 [shape=cylinder, fillcolor=antiquewhite, fontsize="12pt", style=filled, label="FloatVecConstant_70032\nFloat32(1x3x3x128)"];
+graphFloatVecConstant_70032_transposed_70137 [shape=cylinder, fillcolor=antiquewhite, fontsize="12pt", style=filled, label="FloatVecConstant_70032_transposed_70137\nFloat32(1x3x3x128)"];
+graphFloatVecConstant_70033 [shape=cylinder, fillcolor=antiquewhite, fontsize="12pt", style=filled, label="FloatVecConstant_70033\nFloat32(24)"];
+graphFloatVecConstant_70034 [shape=cylinder, fillcolor=antiquewhite, fontsize="12pt", style=filled, label="FloatVecConstant_70034\nFloat32(1x3x3x64)"];
+graphFloatVecConstant_70034_transposed_70132 [shape=cylinder, fillcolor=antiquewhite, fontsize="12pt", style=filled, label="FloatVecConstant_70034_transposed_70132\nFloat32(1x3x3x64)"];
+graphFloatVecConstant_70035 [shape=cylinder, fillcolor=antiquewhite, fontsize="12pt", style=filled, label="FloatVecConstant_70035\nFloat32(24)"];
+graphFloatVecConstant_70036 [shape=cylinder, fillcolor=antiquewhite, fontsize="12pt", style=filled, label="FloatVecConstant_70036\nFloat32(16x3x3x1)"];
+graphFloatVecConstant_70037 [shape=cylinder, fillcolor=antiquewhite, fontsize="12pt", style=filled, label="FloatVecConstant_70037\nFloat32(24x1x1x16)"];
+graphFloatVecConstant_70038 [shape=cylinder, fillcolor=antiquewhite, fontsize="12pt", style=filled, label="FloatVecConstant_70038\nFloat32(24x1x1x24)"];
+graphFloatVecConstant_70039 [shape=cylinder, fillcolor=antiquewhite, fontsize="12pt", style=filled, label="FloatVecConstant_70039\nFloat32(32x1x1x24)"];
+graphFloatVecConstant_70040 [shape=cylinder, fillcolor=antiquewhite, fontsize="12pt", style=filled, label="FloatVecConstant_70040\nFloat32(32x1x1x32)"];
+graphFloatVecConstant_70041 [shape=cylinder, fillcolor=antiquewhite, fontsize="12pt", style=filled, label="FloatVecConstant_70041\nFloat32(48x1x1x32)"];
+graphFloatVecConstant_70042 [shape=cylinder, fillcolor=antiquewhite, fontsize="12pt", style=filled, label="FloatVecConstant_70042\nFloat32(48x1x1x48)"];
+graphFloatVecConstant_70043 [shape=cylinder, fillcolor=antiquewhite, fontsize="12pt", style=filled, label="FloatVecConstant_70043\nFloat32(64x1x1x48)"];
+graphFloatVecConstant_70044 [shape=cylinder, fillcolor=antiquewhite, fontsize="12pt", style=filled, label="FloatVecConstant_70044\nFloat32(64x1x1x64)"];
+graphFloatVecConstant_70045 [shape=cylinder, fillcolor=antiquewhite, fontsize="12pt", style=filled, label="FloatVecConstant_70045\nFloat32(128x1x1x64)"];
+graphFloatVecConstant_70046 [shape=cylinder, fillcolor=antiquewhite, fontsize="12pt", style=filled, label="FloatVecConstant_70046\nFloat32(128x1x1x128)"];
+graphFloatVecConstant_70047 [shape=cylinder, fillcolor=antiquewhite, fontsize="12pt", style=filled, label="FloatVecConstant_70047\nFloat32(24x1x1x128)"];
+graphFloatVecConstant_70048 [shape=cylinder, fillcolor=antiquewhite, fontsize="12pt", style=filled, label="FloatVecConstant_70048\nFloat32(96x1x1x64)"];
+graphFloatVecConstant_70049 [shape=cylinder, fillcolor=antiquewhite, fontsize="12pt", style=filled, label="FloatVecConstant_70049\nFloat32(24x1x1x96)"];
+graphGraphOutputs [shape=none, label=<<TABLE BGCOLOR="coral" BORDER="2">
+<TR><TD PORT="StatefulPartitionedCall_1_70076" BGCOLOR="white">StatefulPartitionedCall_1_70076 f32(1x6x6x24)[NHWC]</TD><TD PORT="StatefulPartitionedCall_0_70079" BGCOLOR="white">StatefulPartitionedCall_0_70079 f32(1x12x12x24)[NHWC]</TD></TR>
+</TABLE>>];
+graphStatefulPartitionedCall_0_70079 [shape=none, label=<<TABLE BGCOLOR="gray90">
+<TR><TD PORT="x" BGCOLOR="white">x f32(1x12x12x96)[NHWC]</TD><TD PORT="w" BGCOLOR="white">w f32(24x1x1x96)[OHWI]</TD><TD PORT="b" BGCOLOR="white">b f32(24)[C]</TD></TR>
+<TR><TD COLSPAN="3" BORDER="0">CanConv, StatefulPartitionedCall_0_70079</TD></TR>
+<TR><TD COLSPAN="3" BGCOLOR="white" PORT="out"> Output f32(1x12x12x24)[NHWC]</TD></TR>
+</TABLE>>];
+graphStatefulPartitionedCall_1_70076 [shape=none, label=<<TABLE BGCOLOR="gray90">
+<TR><TD PORT="x" BGCOLOR="white">x f32(1x6x6x128)[NHWC]</TD><TD PORT="w" BGCOLOR="white">w f32(24x1x1x128)[OHWI]</TD><TD PORT="b" BGCOLOR="white">b f32(24)[C]</TD></TR>
+<TR><TD COLSPAN="3" BORDER="0">CanConv, StatefulPartitionedCall_1_70076</TD></TR>
+<TR><TD COLSPAN="3" BGCOLOR="white" PORT="out"> Output f32(1x6x6x24)[NHWC]</TD></TR>
+</TABLE>>];
+graphserving_default_input_0 [shape=none, label=<<TABLE BGCOLOR="coral" BORDER="2">
+<TR><TD BORDER="0">serving_default_input_0</TD></TR>
+<TR><TD PORT="out" BGCOLOR="white" BORDER="1">Output f32(1x192x192x1)[NHWC]</TD></TR>
+</TABLE>>];
+graphyolo_ra8p1_tiny_192_b1_dw_relu_Relu_yolo_ra8p1_tiny_192_b1_dw_bn_FusedBatchNormV3_yolo_ra8p1_tiny_192_b1_dw_depthwise_70051 [shape=none, label=<<TABLE BGCOLOR="gray90">
+<TR><TD PORT="input" BGCOLOR="white">input f32(1x192x192x16)[NHWC]</TD></TR>
+<TR><TD COLSPAN="1" BORDER="0">CanReLU, yolo_ra8p1_tiny_192_b1_dw_relu_Relu_yolo_ra8p1_tiny_192_b1_dw_bn_FusedBatchNormV3_yolo_ra8p1_tiny_192_b1_dw_depthwise_70051</TD></TR>
+<TR><TD COLSPAN="1" BGCOLOR="white" PORT="out"> Output f32(1x192x192x16)[NHWC]</TD></TR>
+</TABLE>>];
+graphyolo_ra8p1_tiny_192_b1_dw_relu_Relu_yolo_ra8p1_tiny_192_b1_dw_bn_FusedBatchNormV3_yolo_ra8p1_tiny_192_b1_dw_depthwise_70051_70088 [shape=none, label=<<TABLE BGCOLOR="gray90">
+<TR><TD PORT="x" BGCOLOR="white">x f32(1x192x192x16)[NHWC]</TD><TD PORT="w" BGCOLOR="white">w f32(1x3x3x16)[OHWI]</TD><TD PORT="b" BGCOLOR="white">b f32(16)[C]</TD></TR>
+<TR><TD COLSPAN="3" BORDER="0">CanConv, yolo_ra8p1_tiny_192_b1_dw_relu_Relu_yolo_ra8p1_tiny_192_b1_dw_bn_FusedBatchNormV3_yolo_ra8p1_tiny_192_b1_dw_depthwise_70051_70088</TD></TR>
+<TR><TD COLSPAN="3" BGCOLOR="white" PORT="out"> Output f32(1x192x192x16)[NHWC]</TD></TR>
+</TABLE>>];
+graphyolo_ra8p1_tiny_192_b1_pw_relu2_Relu_yolo_ra8p1_tiny_192_b1_pw_bn2_FusedBatchNormV3_yolo_ra8p1_tiny_192_det_12x12_conv_Conv2D_yolo_ra8p1_tiny_192_b1_pw_Conv2D_70052 [shape=none, label=<<TABLE BGCOLOR="gray90">
+<TR><TD PORT="input" BGCOLOR="white">input f32(1x192x192x24)[NHWC]</TD></TR>
+<TR><TD COLSPAN="1" BORDER="0">CanReLU, yolo_ra8p1_tiny_192_b1_pw_relu2_Relu_yolo_ra8p1_tiny_192_b1_pw_bn2_FusedBatchNormV3_yolo_ra8p1_tiny_192_det_12x12_conv_Conv2D_yolo_ra8p1_tiny_192_b1_pw_Conv2D_70052</TD></TR>
+<TR><TD COLSPAN="1" BGCOLOR="white" PORT="out"> Output f32(1x192x192x24)[NHWC]</TD></TR>
+</TABLE>>];
+graphyolo_ra8p1_tiny_192_b1_pw_relu2_Relu_yolo_ra8p1_tiny_192_b1_pw_bn2_FusedBatchNormV3_yolo_ra8p1_tiny_192_det_12x12_conv_Conv2D_yolo_ra8p1_tiny_192_b1_pw_Conv2D_70052_70090 [shape=none, label=<<TABLE BGCOLOR="gray90">
+<TR><TD PORT="x" BGCOLOR="white">x f32(1x192x192x16)[NHWC]</TD><TD PORT="w" BGCOLOR="white">w f32(24x1x1x16)[OHWI]</TD><TD PORT="b" BGCOLOR="white">b f32(24)[C]</TD></TR>
+<TR><TD COLSPAN="3" BORDER="0">CanConv, yolo_ra8p1_tiny_192_b1_pw_relu2_Relu_yolo_ra8p1_tiny_192_b1_pw_bn2_FusedBatchNormV3_yolo_ra8p1_tiny_192_det_12x12_conv_Conv2D_yolo_ra8p1_tiny_192_b1_pw_Conv2D_70052_70090</TD></TR>
+<TR><TD COLSPAN="3" BGCOLOR="white" PORT="out"> Output f32(1x192x192x24)[NHWC]</TD></TR>
+</TABLE>>];
+graphyolo_ra8p1_tiny_192_b2_dw_relu_Relu_yolo_ra8p1_tiny_192_b2_dw_bn_FusedBatchNormV3_yolo_ra8p1_tiny_192_det_12x12_conv_Conv2D_yolo_ra8p1_tiny_192_b2_dw_depthwise_70056 [shape=none, label=<<TABLE BGCOLOR="gray90">
+<TR><TD PORT="input" BGCOLOR="white">input f32(1x96x96x24)[NHWC]</TD></TR>
+<TR><TD COLSPAN="1" BORDER="0">CanReLU, yolo_ra8p1_tiny_192_b2_dw_relu_Relu_yolo_ra8p1_tiny_192_b2_dw_bn_FusedBatchNormV3_yolo_ra8p1_tiny_192_det_12x12_conv_Conv2D_yolo_ra8p1_tiny_192_b2_dw_depthwise_70056</TD></TR>
+<TR><TD COLSPAN="1" BGCOLOR="white" PORT="out"> Output f32(1x96x96x24)[NHWC]</TD></TR>
+</TABLE>>];
+graphyolo_ra8p1_tiny_192_b2_dw_relu_Relu_yolo_ra8p1_tiny_192_b2_dw_bn_FusedBatchNormV3_yolo_ra8p1_tiny_192_det_12x12_conv_Conv2D_yolo_ra8p1_tiny_192_b2_dw_depthwise_70056_70093 [shape=none, label=<<TABLE BGCOLOR="gray90">
+<TR><TD PORT="x" BGCOLOR="white">x f32(1x96x96x24)[NHWC]</TD><TD PORT="w" BGCOLOR="white">w f32(1x3x3x24)[OHWI]</TD><TD PORT="b" BGCOLOR="white">b f32(24)[C]</TD></TR>
+<TR><TD COLSPAN="3" BORDER="0">CanConv, yolo_ra8p1_tiny_192_b2_dw_relu_Relu_yolo_ra8p1_tiny_192_b2_dw_bn_FusedBatchNormV3_yolo_ra8p1_tiny_192_det_12x12_conv_Conv2D_yolo_ra8p1_tiny_192_b2_dw_depthwise_70056_70093</TD></TR>
+<TR><TD COLSPAN="3" BGCOLOR="white" PORT="out"> Output f32(1x96x96x24)[NHWC]</TD></TR>
+</TABLE>>];
+graphyolo_ra8p1_tiny_192_b2_pw_relu2_Relu_yolo_ra8p1_tiny_192_b2_pw_bn2_FusedBatchNormV3_yolo_ra8p1_tiny_192_b3_dw_depthwise_yolo_ra8p1_tiny_192_b2_pw_Conv2D_70057 [shape=none, label=<<TABLE BGCOLOR="gray90">
+<TR><TD PORT="input" BGCOLOR="white">input f32(1x96x96x32)[NHWC]</TD></TR>
+<TR><TD COLSPAN="1" BORDER="0">CanReLU, yolo_ra8p1_tiny_192_b2_pw_relu2_Relu_yolo_ra8p1_tiny_192_b2_pw_bn2_FusedBatchNormV3_yolo_ra8p1_tiny_192_b3_dw_depthwise_yolo_ra8p1_tiny_192_b2_pw_Conv2D_70057</TD></TR>
+<TR><TD COLSPAN="1" BGCOLOR="white" PORT="out"> Output f32(1x96x96x32)[NHWC]</TD></TR>
+</TABLE>>];
+graphyolo_ra8p1_tiny_192_b2_pw_relu2_Relu_yolo_ra8p1_tiny_192_b2_pw_bn2_FusedBatchNormV3_yolo_ra8p1_tiny_192_b3_dw_depthwise_yolo_ra8p1_tiny_192_b2_pw_Conv2D_70057_70095 [shape=none, label=<<TABLE BGCOLOR="gray90">
+<TR><TD PORT="x" BGCOLOR="white">x f32(1x96x96x24)[NHWC]</TD><TD PORT="w" BGCOLOR="white">w f32(32x1x1x24)[OHWI]</TD><TD PORT="b" BGCOLOR="white">b f32(32)[C]</TD></TR>
+<TR><TD COLSPAN="3" BORDER="0">CanConv, yolo_ra8p1_tiny_192_b2_pw_relu2_Relu_yolo_ra8p1_tiny_192_b2_pw_bn2_FusedBatchNormV3_yolo_ra8p1_tiny_192_b3_dw_depthwise_yolo_ra8p1_tiny_192_b2_pw_Conv2D_70057_70095</TD></TR>
+<TR><TD COLSPAN="3" BGCOLOR="white" PORT="out"> Output f32(1x96x96x32)[NHWC]</TD></TR>
+</TABLE>>];
+graphyolo_ra8p1_tiny_192_b3_dw_relu_Relu_yolo_ra8p1_tiny_192_b3_dw_bn_FusedBatchNormV3_yolo_ra8p1_tiny_192_b3_dw_depthwise_70061 [shape=none, label=<<TABLE BGCOLOR="gray90">
+<TR><TD PORT="input" BGCOLOR="white">input f32(1x48x48x32)[NHWC]</TD></TR>
+<TR><TD COLSPAN="1" BORDER="0">CanReLU, yolo_ra8p1_tiny_192_b3_dw_relu_Relu_yolo_ra8p1_tiny_192_b3_dw_bn_FusedBatchNormV3_yolo_ra8p1_tiny_192_b3_dw_depthwise_70061</TD></TR>
+<TR><TD COLSPAN="1" BGCOLOR="white" PORT="out"> Output f32(1x48x48x32)[NHWC]</TD></TR>
+</TABLE>>];
+graphyolo_ra8p1_tiny_192_b3_dw_relu_Relu_yolo_ra8p1_tiny_192_b3_dw_bn_FusedBatchNormV3_yolo_ra8p1_tiny_192_b3_dw_depthwise_70061_70098 [shape=none, label=<<TABLE BGCOLOR="gray90">
+<TR><TD PORT="x" BGCOLOR="white">x f32(1x48x48x32)[NHWC]</TD><TD PORT="w" BGCOLOR="white">w f32(1x3x3x32)[OHWI]</TD><TD PORT="b" BGCOLOR="white">b f32(32)[C]</TD></TR>
+<TR><TD COLSPAN="3" BORDER="0">CanConv, yolo_ra8p1_tiny_192_b3_dw_relu_Relu_yolo_ra8p1_tiny_192_b3_dw_bn_FusedBatchNormV3_yolo_ra8p1_tiny_192_b3_dw_depthwise_70061_70098</TD></TR>
+<TR><TD COLSPAN="3" BGCOLOR="white" PORT="out"> Output f32(1x48x48x32)[NHWC]</TD></TR>
+</TABLE>>];
+graphyolo_ra8p1_tiny_192_b3_pw_relu2_Relu_yolo_ra8p1_tiny_192_b3_pw_bn2_FusedBatchNormV3_yolo_ra8p1_tiny_192_b4_dw_depthwise_yolo_ra8p1_tiny_192_b3_pw_Conv2D_70062 [shape=none, label=<<TABLE BGCOLOR="gray90">
+<TR><TD PORT="input" BGCOLOR="white">input f32(1x48x48x48)[NHWC]</TD></TR>
+<TR><TD COLSPAN="1" BORDER="0">CanReLU, yolo_ra8p1_tiny_192_b3_pw_relu2_Relu_yolo_ra8p1_tiny_192_b3_pw_bn2_FusedBatchNormV3_yolo_ra8p1_tiny_192_b4_dw_depthwise_yolo_ra8p1_tiny_192_b3_pw_Conv2D_70062</TD></TR>
+<TR><TD COLSPAN="1" BGCOLOR="white" PORT="out"> Output f32(1x48x48x48)[NHWC]</TD></TR>
+</TABLE>>];
+graphyolo_ra8p1_tiny_192_b3_pw_relu2_Relu_yolo_ra8p1_tiny_192_b3_pw_bn2_FusedBatchNormV3_yolo_ra8p1_tiny_192_b4_dw_depthwise_yolo_ra8p1_tiny_192_b3_pw_Conv2D_70062_70100 [shape=none, label=<<TABLE BGCOLOR="gray90">
+<TR><TD PORT="x" BGCOLOR="white">x f32(1x48x48x32)[NHWC]</TD><TD PORT="w" BGCOLOR="white">w f32(48x1x1x32)[OHWI]</TD><TD PORT="b" BGCOLOR="white">b f32(48)[C]</TD></TR>
+<TR><TD COLSPAN="3" BORDER="0">CanConv, yolo_ra8p1_tiny_192_b3_pw_relu2_Relu_yolo_ra8p1_tiny_192_b3_pw_bn2_FusedBatchNormV3_yolo_ra8p1_tiny_192_b4_dw_depthwise_yolo_ra8p1_tiny_192_b3_pw_Conv2D_70062_70100</TD></TR>
+<TR><TD COLSPAN="3" BGCOLOR="white" PORT="out"> Output f32(1x48x48x48)[NHWC]</TD></TR>
+</TABLE>>];
+graphyolo_ra8p1_tiny_192_b4_dw_relu_Relu_yolo_ra8p1_tiny_192_b4_dw_bn_FusedBatchNormV3_yolo_ra8p1_tiny_192_b4_dw_depthwise_70066 [shape=none, label=<<TABLE BGCOLOR="gray90">
+<TR><TD PORT="input" BGCOLOR="white">input f32(1x24x24x48)[NHWC]</TD></TR>
+<TR><TD COLSPAN="1" BORDER="0">CanReLU, yolo_ra8p1_tiny_192_b4_dw_relu_Relu_yolo_ra8p1_tiny_192_b4_dw_bn_FusedBatchNormV3_yolo_ra8p1_tiny_192_b4_dw_depthwise_70066</TD></TR>
+<TR><TD COLSPAN="1" BGCOLOR="white" PORT="out"> Output f32(1x24x24x48)[NHWC]</TD></TR>
+</TABLE>>];
+graphyolo_ra8p1_tiny_192_b4_dw_relu_Relu_yolo_ra8p1_tiny_192_b4_dw_bn_FusedBatchNormV3_yolo_ra8p1_tiny_192_b4_dw_depthwise_70066_70103 [shape=none, label=<<TABLE BGCOLOR="gray90">
+<TR><TD PORT="x" BGCOLOR="white">x f32(1x24x24x48)[NHWC]</TD><TD PORT="w" BGCOLOR="white">w f32(1x3x3x48)[OHWI]</TD><TD PORT="b" BGCOLOR="white">b f32(48)[C]</TD></TR>
+<TR><TD COLSPAN="3" BORDER="0">CanConv, yolo_ra8p1_tiny_192_b4_dw_relu_Relu_yolo_ra8p1_tiny_192_b4_dw_bn_FusedBatchNormV3_yolo_ra8p1_tiny_192_b4_dw_depthwise_70066_70103</TD></TR>
+<TR><TD COLSPAN="3" BGCOLOR="white" PORT="out"> Output f32(1x24x24x48)[NHWC]</TD></TR>
+</TABLE>>];
+graphyolo_ra8p1_tiny_192_b4_pw_relu2_Relu_yolo_ra8p1_tiny_192_b4_pw_bn2_FusedBatchNormV3_yolo_ra8p1_tiny_192_f12_refine_dw_depthwise_yolo_ra8p1_tiny_192_b4_pw_Conv2D_70067 [shape=none, label=<<TABLE BGCOLOR="gray90">
+<TR><TD PORT="input" BGCOLOR="white">input f32(1x24x24x64)[NHWC]</TD></TR>
+<TR><TD COLSPAN="1" BORDER="0">CanReLU, yolo_ra8p1_tiny_192_b4_pw_relu2_Relu_yolo_ra8p1_tiny_192_b4_pw_bn2_FusedBatchNormV3_yolo_ra8p1_tiny_192_f12_refine_dw_depthwise_yolo_ra8p1_tiny_192_b4_pw_Conv2D_70067</TD></TR>
+<TR><TD COLSPAN="1" BGCOLOR="white" PORT="out"> Output f32(1x24x24x64)[NHWC]</TD></TR>
+</TABLE>>];
+graphyolo_ra8p1_tiny_192_b4_pw_relu2_Relu_yolo_ra8p1_tiny_192_b4_pw_bn2_FusedBatchNormV3_yolo_ra8p1_tiny_192_f12_refine_dw_depthwise_yolo_ra8p1_tiny_192_b4_pw_Conv2D_70067_70105 [shape=none, label=<<TABLE BGCOLOR="gray90">
+<TR><TD PORT="x" BGCOLOR="white">x f32(1x24x24x48)[NHWC]</TD><TD PORT="w" BGCOLOR="white">w f32(64x1x1x48)[OHWI]</TD><TD PORT="b" BGCOLOR="white">b f32(64)[C]</TD></TR>
+<TR><TD COLSPAN="3" BORDER="0">CanConv, yolo_ra8p1_tiny_192_b4_pw_relu2_Relu_yolo_ra8p1_tiny_192_b4_pw_bn2_FusedBatchNormV3_yolo_ra8p1_tiny_192_f12_refine_dw_depthwise_yolo_ra8p1_tiny_192_b4_pw_Conv2D_70067_70105</TD></TR>
+<TR><TD COLSPAN="3" BGCOLOR="white" PORT="out"> Output f32(1x24x24x64)[NHWC]</TD></TR>
+</TABLE>>];
+graphyolo_ra8p1_tiny_192_down1_dwpw_dw_relu_Relu_yolo_ra8p1_tiny_192_down1_dwpw_dw_bn_FusedBatchNormV3_yolo_ra8p1_tiny_192_det_12x12_conv_Conv2D_yolo_ra8p1_tiny_192_down1_dwpw_dw_depthwise_70053 [shape=none, label=<<TABLE BGCOLOR="gray90">
+<TR><TD PORT="input" BGCOLOR="white">input f32(1x192x192x24)[NHWC]</TD></TR>
+<TR><TD COLSPAN="1" BORDER="0">CanReLU, yolo_ra8p1_tiny_192_down1_dwpw_dw_relu_Relu_yolo_ra8p1_tiny_192_down1_dwpw_dw_bn_FusedBatchNormV3_yolo_ra8p1_tiny_192_det_12x12_conv_Conv2D_yolo_ra8p1_tiny_192_down1_dwpw_dw_depthwise_70053</TD></TR>
+<TR><TD COLSPAN="1" BGCOLOR="white" PORT="out"> Output f32(1x192x192x24)[NHWC]</TD></TR>
+</TABLE>>];
+graphyolo_ra8p1_tiny_192_down1_dwpw_dw_relu_Relu_yolo_ra8p1_tiny_192_down1_dwpw_dw_bn_FusedBatchNormV3_yolo_ra8p1_tiny_192_det_12x12_conv_Conv2D_yolo_ra8p1_tiny_192_down1_dwpw_dw_depthwise_70053_70108 [shape=none, label=<<TABLE BGCOLOR="gray90">
+<TR><TD PORT="x" BGCOLOR="white">x f32(1x192x192x24)[NHWC]</TD><TD PORT="w" BGCOLOR="white">w f32(1x3x3x24)[OHWI]</TD><TD PORT="b" BGCOLOR="white">b f32(24)[C]</TD></TR>
+<TR><TD COLSPAN="3" BORDER="0">CanConv, yolo_ra8p1_tiny_192_down1_dwpw_dw_relu_Relu_yolo_ra8p1_tiny_192_down1_dwpw_dw_bn_FusedBatchNormV3_yolo_ra8p1_tiny_192_det_12x12_conv_Conv2D_yolo_ra8p1_tiny_192_down1_dwpw_dw_depthwise_70053_70108</TD></TR>
+<TR><TD COLSPAN="3" BGCOLOR="white" PORT="out"> Output f32(1x192x192x24)[NHWC]</TD></TR>
+</TABLE>>];
+graphyolo_ra8p1_tiny_192_down1_dwpw_pw_relu2_Relu_yolo_ra8p1_tiny_192_down1_dwpw_pw_bn2_FusedBatchNormV3_yolo_ra8p1_tiny_192_det_12x12_conv_Conv2D_yolo_ra8p1_tiny_192_down1_dwpw_pw_Conv2D_70054 [shape=none, label=<<TABLE BGCOLOR="gray90">
+<TR><TD PORT="input" BGCOLOR="white">input f32(1x192x192x24)[NHWC]</TD></TR>
+<TR><TD COLSPAN="1" BORDER="0">CanReLU, yolo_ra8p1_tiny_192_down1_dwpw_pw_relu2_Relu_yolo_ra8p1_tiny_192_down1_dwpw_pw_bn2_FusedBatchNormV3_yolo_ra8p1_tiny_192_det_12x12_conv_Conv2D_yolo_ra8p1_tiny_192_down1_dwpw_pw_Conv2D_70054</TD></TR>
+<TR><TD COLSPAN="1" BGCOLOR="white" PORT="out"> Output f32(1x192x192x24)[NHWC]</TD></TR>
+</TABLE>>];
+graphyolo_ra8p1_tiny_192_down1_dwpw_pw_relu2_Relu_yolo_ra8p1_tiny_192_down1_dwpw_pw_bn2_FusedBatchNormV3_yolo_ra8p1_tiny_192_det_12x12_conv_Conv2D_yolo_ra8p1_tiny_192_down1_dwpw_pw_Conv2D_70054_70110 [shape=none, label=<<TABLE BGCOLOR="gray90">
+<TR><TD PORT="x" BGCOLOR="white">x f32(1x192x192x24)[NHWC]</TD><TD PORT="w" BGCOLOR="white">w f32(24x1x1x24)[OHWI]</TD><TD PORT="b" BGCOLOR="white">b f32(24)[C]</TD></TR>
+<TR><TD COLSPAN="3" BORDER="0">CanConv, yolo_ra8p1_tiny_192_down1_dwpw_pw_relu2_Relu_yolo_ra8p1_tiny_192_down1_dwpw_pw_bn2_FusedBatchNormV3_yolo_ra8p1_tiny_192_det_12x12_conv_Conv2D_yolo_ra8p1_tiny_192_down1_dwpw_pw_Conv2D_70054_70110</TD></TR>
+<TR><TD COLSPAN="3" BGCOLOR="white" PORT="out"> Output f32(1x192x192x24)[NHWC]</TD></TR>
+</TABLE>>];
+graphyolo_ra8p1_tiny_192_down1_pool_MaxPool_70055 [shape=none, label=<<TABLE BGCOLOR="gray90">
+<TR><TD PORT="x" BGCOLOR="white">x f32(1x192x192x24)[NHWC]</TD></TR>
+<TR><TD COLSPAN="1" BORDER="0">CanMaxPool, yolo_ra8p1_tiny_192_down1_pool_MaxPool_70055</TD></TR>
+<TR><TD COLSPAN="1" BGCOLOR="white" PORT="out"> Output f32(1x96x96x24)[NHWC]</TD></TR>
+</TABLE>>];
+graphyolo_ra8p1_tiny_192_down2_dwpw_dw_relu_Relu_yolo_ra8p1_tiny_192_down2_dwpw_dw_bn_FusedBatchNormV3_yolo_ra8p1_tiny_192_b3_dw_depthwise_yolo_ra8p1_tiny_192_down2_dwpw_dw_depthwise_70058 [shape=none, label=<<TABLE BGCOLOR="gray90">
+<TR><TD PORT="input" BGCOLOR="white">input f32(1x96x96x32)[NHWC]</TD></TR>
+<TR><TD COLSPAN="1" BORDER="0">CanReLU, yolo_ra8p1_tiny_192_down2_dwpw_dw_relu_Relu_yolo_ra8p1_tiny_192_down2_dwpw_dw_bn_FusedBatchNormV3_yolo_ra8p1_tiny_192_b3_dw_depthwise_yolo_ra8p1_tiny_192_down2_dwpw_dw_depthwise_70058</TD></TR>
+<TR><TD COLSPAN="1" BGCOLOR="white" PORT="out"> Output f32(1x96x96x32)[NHWC]</TD></TR>
+</TABLE>>];
+graphyolo_ra8p1_tiny_192_down2_dwpw_dw_relu_Relu_yolo_ra8p1_tiny_192_down2_dwpw_dw_bn_FusedBatchNormV3_yolo_ra8p1_tiny_192_b3_dw_depthwise_yolo_ra8p1_tiny_192_down2_dwpw_dw_depthwise_70058_70113 [shape=none, label=<<TABLE BGCOLOR="gray90">
+<TR><TD PORT="x" BGCOLOR="white">x f32(1x96x96x32)[NHWC]</TD><TD PORT="w" BGCOLOR="white">w f32(1x3x3x32)[OHWI]</TD><TD PORT="b" BGCOLOR="white">b f32(32)[C]</TD></TR>
+<TR><TD COLSPAN="3" BORDER="0">CanConv, yolo_ra8p1_tiny_192_down2_dwpw_dw_relu_Relu_yolo_ra8p1_tiny_192_down2_dwpw_dw_bn_FusedBatchNormV3_yolo_ra8p1_tiny_192_b3_dw_depthwise_yolo_ra8p1_tiny_192_down2_dwpw_dw_depthwise_70058_70113</TD></TR>
+<TR><TD COLSPAN="3" BGCOLOR="white" PORT="out"> Output f32(1x96x96x32)[NHWC]</TD></TR>
+</TABLE>>];
+graphyolo_ra8p1_tiny_192_down2_dwpw_pw_relu2_Relu_yolo_ra8p1_tiny_192_down2_dwpw_pw_bn2_FusedBatchNormV3_yolo_ra8p1_tiny_192_b3_dw_depthwise_yolo_ra8p1_tiny_192_down2_dwpw_pw_Conv2D_70059 [shape=none, label=<<TABLE BGCOLOR="gray90">
+<TR><TD PORT="input" BGCOLOR="white">input f32(1x96x96x32)[NHWC]</TD></TR>
+<TR><TD COLSPAN="1" BORDER="0">CanReLU, yolo_ra8p1_tiny_192_down2_dwpw_pw_relu2_Relu_yolo_ra8p1_tiny_192_down2_dwpw_pw_bn2_FusedBatchNormV3_yolo_ra8p1_tiny_192_b3_dw_depthwise_yolo_ra8p1_tiny_192_down2_dwpw_pw_Conv2D_70059</TD></TR>
+<TR><TD COLSPAN="1" BGCOLOR="white" PORT="out"> Output f32(1x96x96x32)[NHWC]</TD></TR>
+</TABLE>>];
+graphyolo_ra8p1_tiny_192_down2_dwpw_pw_relu2_Relu_yolo_ra8p1_tiny_192_down2_dwpw_pw_bn2_FusedBatchNormV3_yolo_ra8p1_tiny_192_b3_dw_depthwise_yolo_ra8p1_tiny_192_down2_dwpw_pw_Conv2D_70059_70115 [shape=none, label=<<TABLE BGCOLOR="gray90">
+<TR><TD PORT="x" BGCOLOR="white">x f32(1x96x96x32)[NHWC]</TD><TD PORT="w" BGCOLOR="white">w f32(32x1x1x32)[OHWI]</TD><TD PORT="b" BGCOLOR="white">b f32(32)[C]</TD></TR>
+<TR><TD COLSPAN="3" BORDER="0">CanConv, yolo_ra8p1_tiny_192_down2_dwpw_pw_relu2_Relu_yolo_ra8p1_tiny_192_down2_dwpw_pw_bn2_FusedBatchNormV3_yolo_ra8p1_tiny_192_b3_dw_depthwise_yolo_ra8p1_tiny_192_down2_dwpw_pw_Conv2D_70059_70115</TD></TR>
+<TR><TD COLSPAN="3" BGCOLOR="white" PORT="out"> Output f32(1x96x96x32)[NHWC]</TD></TR>
+</TABLE>>];
+graphyolo_ra8p1_tiny_192_down2_pool_MaxPool_70060 [shape=none, label=<<TABLE BGCOLOR="gray90">
+<TR><TD PORT="x" BGCOLOR="white">x f32(1x96x96x32)[NHWC]</TD></TR>
+<TR><TD COLSPAN="1" BORDER="0">CanMaxPool, yolo_ra8p1_tiny_192_down2_pool_MaxPool_70060</TD></TR>
+<TR><TD COLSPAN="1" BGCOLOR="white" PORT="out"> Output f32(1x48x48x32)[NHWC]</TD></TR>
+</TABLE>>];
+graphyolo_ra8p1_tiny_192_down3_dwpw_dw_relu_Relu_yolo_ra8p1_tiny_192_down3_dwpw_dw_bn_FusedBatchNormV3_yolo_ra8p1_tiny_192_b4_dw_depthwise_yolo_ra8p1_tiny_192_down3_dwpw_dw_depthwise_70063 [shape=none, label=<<TABLE BGCOLOR="gray90">
+<TR><TD PORT="input" BGCOLOR="white">input f32(1x48x48x48)[NHWC]</TD></TR>
+<TR><TD COLSPAN="1" BORDER="0">CanReLU, yolo_ra8p1_tiny_192_down3_dwpw_dw_relu_Relu_yolo_ra8p1_tiny_192_down3_dwpw_dw_bn_FusedBatchNormV3_yolo_ra8p1_tiny_192_b4_dw_depthwise_yolo_ra8p1_tiny_192_down3_dwpw_dw_depthwise_70063</TD></TR>
+<TR><TD COLSPAN="1" BGCOLOR="white" PORT="out"> Output f32(1x48x48x48)[NHWC]</TD></TR>
+</TABLE>>];
+graphyolo_ra8p1_tiny_192_down3_dwpw_dw_relu_Relu_yolo_ra8p1_tiny_192_down3_dwpw_dw_bn_FusedBatchNormV3_yolo_ra8p1_tiny_192_b4_dw_depthwise_yolo_ra8p1_tiny_192_down3_dwpw_dw_depthwise_70063_70118 [shape=none, label=<<TABLE BGCOLOR="gray90">
+<TR><TD PORT="x" BGCOLOR="white">x f32(1x48x48x48)[NHWC]</TD><TD PORT="w" BGCOLOR="white">w f32(1x3x3x48)[OHWI]</TD><TD PORT="b" BGCOLOR="white">b f32(48)[C]</TD></TR>
+<TR><TD COLSPAN="3" BORDER="0">CanConv, yolo_ra8p1_tiny_192_down3_dwpw_dw_relu_Relu_yolo_ra8p1_tiny_192_down3_dwpw_dw_bn_FusedBatchNormV3_yolo_ra8p1_tiny_192_b4_dw_depthwise_yolo_ra8p1_tiny_192_down3_dwpw_dw_depthwise_70063_70118</TD></TR>
+<TR><TD COLSPAN="3" BGCOLOR="white" PORT="out"> Output f32(1x48x48x48)[NHWC]</TD></TR>
+</TABLE>>];
+graphyolo_ra8p1_tiny_192_down3_dwpw_pw_relu2_Relu_yolo_ra8p1_tiny_192_down3_dwpw_pw_bn2_FusedBatchNormV3_yolo_ra8p1_tiny_192_b4_dw_depthwise_yolo_ra8p1_tiny_192_down3_dwpw_pw_Conv2D_70064 [shape=none, label=<<TABLE BGCOLOR="gray90">
+<TR><TD PORT="input" BGCOLOR="white">input f32(1x48x48x48)[NHWC]</TD></TR>
+<TR><TD COLSPAN="1" BORDER="0">CanReLU, yolo_ra8p1_tiny_192_down3_dwpw_pw_relu2_Relu_yolo_ra8p1_tiny_192_down3_dwpw_pw_bn2_FusedBatchNormV3_yolo_ra8p1_tiny_192_b4_dw_depthwise_yolo_ra8p1_tiny_192_down3_dwpw_pw_Conv2D_70064</TD></TR>
+<TR><TD COLSPAN="1" BGCOLOR="white" PORT="out"> Output f32(1x48x48x48)[NHWC]</TD></TR>
+</TABLE>>];
+graphyolo_ra8p1_tiny_192_down3_dwpw_pw_relu2_Relu_yolo_ra8p1_tiny_192_down3_dwpw_pw_bn2_FusedBatchNormV3_yolo_ra8p1_tiny_192_b4_dw_depthwise_yolo_ra8p1_tiny_192_down3_dwpw_pw_Conv2D_70064_70120 [shape=none, label=<<TABLE BGCOLOR="gray90">
+<TR><TD PORT="x" BGCOLOR="white">x f32(1x48x48x48)[NHWC]</TD><TD PORT="w" BGCOLOR="white">w f32(48x1x1x48)[OHWI]</TD><TD PORT="b" BGCOLOR="white">b f32(48)[C]</TD></TR>
+<TR><TD COLSPAN="3" BORDER="0">CanConv, yolo_ra8p1_tiny_192_down3_dwpw_pw_relu2_Relu_yolo_ra8p1_tiny_192_down3_dwpw_pw_bn2_FusedBatchNormV3_yolo_ra8p1_tiny_192_b4_dw_depthwise_yolo_ra8p1_tiny_192_down3_dwpw_pw_Conv2D_70064_70120</TD></TR>
+<TR><TD COLSPAN="3" BGCOLOR="white" PORT="out"> Output f32(1x48x48x48)[NHWC]</TD></TR>
+</TABLE>>];
+graphyolo_ra8p1_tiny_192_down3_pool_MaxPool_70065 [shape=none, label=<<TABLE BGCOLOR="gray90">
+<TR><TD PORT="x" BGCOLOR="white">x f32(1x48x48x48)[NHWC]</TD></TR>
+<TR><TD COLSPAN="1" BORDER="0">CanMaxPool, yolo_ra8p1_tiny_192_down3_pool_MaxPool_70065</TD></TR>
+<TR><TD COLSPAN="1" BGCOLOR="white" PORT="out"> Output f32(1x24x24x48)[NHWC]</TD></TR>
+</TABLE>>];
+graphyolo_ra8p1_tiny_192_down4_dwpw_dw_relu_Relu_yolo_ra8p1_tiny_192_down4_dwpw_dw_bn_FusedBatchNormV3_yolo_ra8p1_tiny_192_f12_refine_dw_depthwise_yolo_ra8p1_tiny_192_down4_dwpw_dw_depthwise_70068 [shape=none, label=<<TABLE BGCOLOR="gray90">
+<TR><TD PORT="input" BGCOLOR="white">input f32(1x24x24x64)[NHWC]</TD></TR>
+<TR><TD COLSPAN="1" BORDER="0">CanReLU, yolo_ra8p1_tiny_192_down4_dwpw_dw_relu_Relu_yolo_ra8p1_tiny_192_down4_dwpw_dw_bn_FusedBatchNormV3_yolo_ra8p1_tiny_192_f12_refine_dw_depthwise_yolo_ra8p1_tiny_192_down4_dwpw_dw_depthwise_70068</TD></TR>
+<TR><TD COLSPAN="1" BGCOLOR="white" PORT="out"> Output f32(1x24x24x64)[NHWC]</TD></TR>
+</TABLE>>];
+graphyolo_ra8p1_tiny_192_down4_dwpw_dw_relu_Relu_yolo_ra8p1_tiny_192_down4_dwpw_dw_bn_FusedBatchNormV3_yolo_ra8p1_tiny_192_f12_refine_dw_depthwise_yolo_ra8p1_tiny_192_down4_dwpw_dw_depthwise_70068_70123 [shape=none, label=<<TABLE BGCOLOR="gray90">
+<TR><TD PORT="x" BGCOLOR="white">x f32(1x24x24x64)[NHWC]</TD><TD PORT="w" BGCOLOR="white">w f32(1x3x3x64)[OHWI]</TD><TD PORT="b" BGCOLOR="white">b f32(64)[C]</TD></TR>
+<TR><TD COLSPAN="3" BORDER="0">CanConv, yolo_ra8p1_tiny_192_down4_dwpw_dw_relu_Relu_yolo_ra8p1_tiny_192_down4_dwpw_dw_bn_FusedBatchNormV3_yolo_ra8p1_tiny_192_f12_refine_dw_depthwise_yolo_ra8p1_tiny_192_down4_dwpw_dw_depthwise_70068_70123</TD></TR>
+<TR><TD COLSPAN="3" BGCOLOR="white" PORT="out"> Output f32(1x24x24x64)[NHWC]</TD></TR>
+</TABLE>>];
+graphyolo_ra8p1_tiny_192_down4_dwpw_pw_relu2_Relu_yolo_ra8p1_tiny_192_down4_dwpw_pw_bn2_FusedBatchNormV3_yolo_ra8p1_tiny_192_f12_refine_dw_depthwise_yolo_ra8p1_tiny_192_down4_dwpw_pw_Conv2D_70069 [shape=none, label=<<TABLE BGCOLOR="gray90">
+<TR><TD PORT="input" BGCOLOR="white">input f32(1x24x24x64)[NHWC]</TD></TR>
+<TR><TD COLSPAN="1" BORDER="0">CanReLU, yolo_ra8p1_tiny_192_down4_dwpw_pw_relu2_Relu_yolo_ra8p1_tiny_192_down4_dwpw_pw_bn2_FusedBatchNormV3_yolo_ra8p1_tiny_192_f12_refine_dw_depthwise_yolo_ra8p1_tiny_192_down4_dwpw_pw_Conv2D_70069</TD></TR>
+<TR><TD COLSPAN="1" BGCOLOR="white" PORT="out"> Output f32(1x24x24x64)[NHWC]</TD></TR>
+</TABLE>>];
+graphyolo_ra8p1_tiny_192_down4_dwpw_pw_relu2_Relu_yolo_ra8p1_tiny_192_down4_dwpw_pw_bn2_FusedBatchNormV3_yolo_ra8p1_tiny_192_f12_refine_dw_depthwise_yolo_ra8p1_tiny_192_down4_dwpw_pw_Conv2D_70069_70125 [shape=none, label=<<TABLE BGCOLOR="gray90">
+<TR><TD PORT="x" BGCOLOR="white">x f32(1x24x24x64)[NHWC]</TD><TD PORT="w" BGCOLOR="white">w f32(64x1x1x64)[OHWI]</TD><TD PORT="b" BGCOLOR="white">b f32(64)[C]</TD></TR>
+<TR><TD COLSPAN="3" BORDER="0">CanConv, yolo_ra8p1_tiny_192_down4_dwpw_pw_relu2_Relu_yolo_ra8p1_tiny_192_down4_dwpw_pw_bn2_FusedBatchNormV3_yolo_ra8p1_tiny_192_f12_refine_dw_depthwise_yolo_ra8p1_tiny_192_down4_dwpw_pw_Conv2D_70069_70125</TD></TR>
+<TR><TD COLSPAN="3" BGCOLOR="white" PORT="out"> Output f32(1x24x24x64)[NHWC]</TD></TR>
+</TABLE>>];
+graphyolo_ra8p1_tiny_192_down4_pool_MaxPool_70070 [shape=none, label=<<TABLE BGCOLOR="gray90">
+<TR><TD PORT="x" BGCOLOR="white">x f32(1x24x24x64)[NHWC]</TD></TR>
+<TR><TD COLSPAN="1" BORDER="0">CanMaxPool, yolo_ra8p1_tiny_192_down4_pool_MaxPool_70070</TD></TR>
+<TR><TD COLSPAN="1" BGCOLOR="white" PORT="out"> Output f32(1x12x12x64)[NHWC]</TD></TR>
+</TABLE>>];
+graphyolo_ra8p1_tiny_192_down5_dwpw_dw_relu_Relu_yolo_ra8p1_tiny_192_down5_dwpw_dw_bn_FusedBatchNormV3_yolo_ra8p1_tiny_192_f12_refine_dw_depthwise_yolo_ra8p1_tiny_192_down5_dwpw_dw_depthwise_70071 [shape=none, label=<<TABLE BGCOLOR="gray90">
+<TR><TD PORT="input" BGCOLOR="white">input f32(1x12x12x64)[NHWC]</TD></TR>
+<TR><TD COLSPAN="1" BORDER="0">CanReLU, yolo_ra8p1_tiny_192_down5_dwpw_dw_relu_Relu_yolo_ra8p1_tiny_192_down5_dwpw_dw_bn_FusedBatchNormV3_yolo_ra8p1_tiny_192_f12_refine_dw_depthwise_yolo_ra8p1_tiny_192_down5_dwpw_dw_depthwise_70071</TD></TR>
+<TR><TD COLSPAN="1" BGCOLOR="white" PORT="out"> Output f32(1x12x12x64)[NHWC]</TD></TR>
+</TABLE>>];
+graphyolo_ra8p1_tiny_192_down5_dwpw_dw_relu_Relu_yolo_ra8p1_tiny_192_down5_dwpw_dw_bn_FusedBatchNormV3_yolo_ra8p1_tiny_192_f12_refine_dw_depthwise_yolo_ra8p1_tiny_192_down5_dwpw_dw_depthwise_70071_70128 [shape=none, label=<<TABLE BGCOLOR="gray90">
+<TR><TD PORT="x" BGCOLOR="white">x f32(1x12x12x64)[NHWC]</TD><TD PORT="w" BGCOLOR="white">w f32(1x3x3x64)[OHWI]</TD><TD PORT="b" BGCOLOR="white">b f32(64)[C]</TD></TR>
+<TR><TD COLSPAN="3" BORDER="0">CanConv, yolo_ra8p1_tiny_192_down5_dwpw_dw_relu_Relu_yolo_ra8p1_tiny_192_down5_dwpw_dw_bn_FusedBatchNormV3_yolo_ra8p1_tiny_192_f12_refine_dw_depthwise_yolo_ra8p1_tiny_192_down5_dwpw_dw_depthwise_70071_70128</TD></TR>
+<TR><TD COLSPAN="3" BGCOLOR="white" PORT="out"> Output f32(1x12x12x64)[NHWC]</TD></TR>
+</TABLE>>];
+graphyolo_ra8p1_tiny_192_down5_dwpw_pw_relu2_Relu_yolo_ra8p1_tiny_192_down5_dwpw_pw_bn2_FusedBatchNormV3_yolo_ra8p1_tiny_192_f6_refine_pw_Conv2D_yolo_ra8p1_tiny_192_down5_dwpw_pw_Conv2D_70072 [shape=none, label=<<TABLE BGCOLOR="gray90">
+<TR><TD PORT="input" BGCOLOR="white">input f32(1x12x12x128)[NHWC]</TD></TR>
+<TR><TD COLSPAN="1" BORDER="0">CanReLU, yolo_ra8p1_tiny_192_down5_dwpw_pw_relu2_Relu_yolo_ra8p1_tiny_192_down5_dwpw_pw_bn2_FusedBatchNormV3_yolo_ra8p1_tiny_192_f6_refine_pw_Conv2D_yolo_ra8p1_tiny_192_down5_dwpw_pw_Conv2D_70072</TD></TR>
+<TR><TD COLSPAN="1" BGCOLOR="white" PORT="out"> Output f32(1x12x12x128)[NHWC]</TD></TR>
+</TABLE>>];
+graphyolo_ra8p1_tiny_192_down5_dwpw_pw_relu2_Relu_yolo_ra8p1_tiny_192_down5_dwpw_pw_bn2_FusedBatchNormV3_yolo_ra8p1_tiny_192_f6_refine_pw_Conv2D_yolo_ra8p1_tiny_192_down5_dwpw_pw_Conv2D_70072_70130 [shape=none, label=<<TABLE BGCOLOR="gray90">
+<TR><TD PORT="x" BGCOLOR="white">x f32(1x12x12x64)[NHWC]</TD><TD PORT="w" BGCOLOR="white">w f32(128x1x1x64)[OHWI]</TD><TD PORT="b" BGCOLOR="white">b f32(128)[C]</TD></TR>
+<TR><TD COLSPAN="3" BORDER="0">CanConv, yolo_ra8p1_tiny_192_down5_dwpw_pw_relu2_Relu_yolo_ra8p1_tiny_192_down5_dwpw_pw_bn2_FusedBatchNormV3_yolo_ra8p1_tiny_192_f6_refine_pw_Conv2D_yolo_ra8p1_tiny_192_down5_dwpw_pw_Conv2D_70072_70130</TD></TR>
+<TR><TD COLSPAN="3" BGCOLOR="white" PORT="out"> Output f32(1x12x12x128)[NHWC]</TD></TR>
+</TABLE>>];
+graphyolo_ra8p1_tiny_192_down5_pool_MaxPool_70073 [shape=none, label=<<TABLE BGCOLOR="gray90">
+<TR><TD PORT="x" BGCOLOR="white">x f32(1x12x12x128)[NHWC]</TD></TR>
+<TR><TD COLSPAN="1" BORDER="0">CanMaxPool, yolo_ra8p1_tiny_192_down5_pool_MaxPool_70073</TD></TR>
+<TR><TD COLSPAN="1" BGCOLOR="white" PORT="out"> Output f32(1x6x6x128)[NHWC]</TD></TR>
+</TABLE>>];
+graphyolo_ra8p1_tiny_192_f12_refine_dw_relu_Relu_yolo_ra8p1_tiny_192_f12_refine_dw_bn_FusedBatchNormV3_yolo_ra8p1_tiny_192_f12_refine_dw_depthwise_70077 [shape=none, label=<<TABLE BGCOLOR="gray90">
+<TR><TD PORT="input" BGCOLOR="white">input f32(1x12x12x64)[NHWC]</TD></TR>
+<TR><TD COLSPAN="1" BORDER="0">CanReLU, yolo_ra8p1_tiny_192_f12_refine_dw_relu_Relu_yolo_ra8p1_tiny_192_f12_refine_dw_bn_FusedBatchNormV3_yolo_ra8p1_tiny_192_f12_refine_dw_depthwise_70077</TD></TR>
+<TR><TD COLSPAN="1" BGCOLOR="white" PORT="out"> Output f32(1x12x12x64)[NHWC]</TD></TR>
+</TABLE>>];
+graphyolo_ra8p1_tiny_192_f12_refine_dw_relu_Relu_yolo_ra8p1_tiny_192_f12_refine_dw_bn_FusedBatchNormV3_yolo_ra8p1_tiny_192_f12_refine_dw_depthwise_70077_70133 [shape=none, label=<<TABLE BGCOLOR="gray90">
+<TR><TD PORT="x" BGCOLOR="white">x f32(1x12x12x64)[NHWC]</TD><TD PORT="w" BGCOLOR="white">w f32(1x3x3x64)[OHWI]</TD><TD PORT="b" BGCOLOR="white">b f32(64)[C]</TD></TR>
+<TR><TD COLSPAN="3" BORDER="0">CanConv, yolo_ra8p1_tiny_192_f12_refine_dw_relu_Relu_yolo_ra8p1_tiny_192_f12_refine_dw_bn_FusedBatchNormV3_yolo_ra8p1_tiny_192_f12_refine_dw_depthwise_70077_70133</TD></TR>
+<TR><TD COLSPAN="3" BGCOLOR="white" PORT="out"> Output f32(1x12x12x64)[NHWC]</TD></TR>
+</TABLE>>];
+graphyolo_ra8p1_tiny_192_f12_refine_pw_relu2_Relu_yolo_ra8p1_tiny_192_f12_refine_pw_bn2_FusedBatchNormV3_yolo_ra8p1_tiny_192_f12_refine_pw_Conv2D_70078 [shape=none, label=<<TABLE BGCOLOR="gray90">
+<TR><TD PORT="input" BGCOLOR="white">input f32(1x12x12x96)[NHWC]</TD></TR>
+<TR><TD COLSPAN="1" BORDER="0">CanReLU, yolo_ra8p1_tiny_192_f12_refine_pw_relu2_Relu_yolo_ra8p1_tiny_192_f12_refine_pw_bn2_FusedBatchNormV3_yolo_ra8p1_tiny_192_f12_refine_pw_Conv2D_70078</TD></TR>
+<TR><TD COLSPAN="1" BGCOLOR="white" PORT="out"> Output f32(1x12x12x96)[NHWC]</TD></TR>
+</TABLE>>];
+graphyolo_ra8p1_tiny_192_f12_refine_pw_relu2_Relu_yolo_ra8p1_tiny_192_f12_refine_pw_bn2_FusedBatchNormV3_yolo_ra8p1_tiny_192_f12_refine_pw_Conv2D_70078_70135 [shape=none, label=<<TABLE BGCOLOR="gray90">
+<TR><TD PORT="x" BGCOLOR="white">x f32(1x12x12x64)[NHWC]</TD><TD PORT="w" BGCOLOR="white">w f32(96x1x1x64)[OHWI]</TD><TD PORT="b" BGCOLOR="white">b f32(96)[C]</TD></TR>
+<TR><TD COLSPAN="3" BORDER="0">CanConv, yolo_ra8p1_tiny_192_f12_refine_pw_relu2_Relu_yolo_ra8p1_tiny_192_f12_refine_pw_bn2_FusedBatchNormV3_yolo_ra8p1_tiny_192_f12_refine_pw_Conv2D_70078_70135</TD></TR>
+<TR><TD COLSPAN="3" BGCOLOR="white" PORT="out"> Output f32(1x12x12x96)[NHWC]</TD></TR>
+</TABLE>>];
+graphyolo_ra8p1_tiny_192_f6_refine_dw_relu_Relu_yolo_ra8p1_tiny_192_f6_refine_dw_bn_FusedBatchNormV3_yolo_ra8p1_tiny_192_f6_refine_pw_Conv2D_yolo_ra8p1_tiny_192_f6_refine_dw_depthwise_70074 [shape=none, label=<<TABLE BGCOLOR="gray90">
+<TR><TD PORT="input" BGCOLOR="white">input f32(1x6x6x128)[NHWC]</TD></TR>
+<TR><TD COLSPAN="1" BORDER="0">CanReLU, yolo_ra8p1_tiny_192_f6_refine_dw_relu_Relu_yolo_ra8p1_tiny_192_f6_refine_dw_bn_FusedBatchNormV3_yolo_ra8p1_tiny_192_f6_refine_pw_Conv2D_yolo_ra8p1_tiny_192_f6_refine_dw_depthwise_70074</TD></TR>
+<TR><TD COLSPAN="1" BGCOLOR="white" PORT="out"> Output f32(1x6x6x128)[NHWC]</TD></TR>
+</TABLE>>];
+graphyolo_ra8p1_tiny_192_f6_refine_dw_relu_Relu_yolo_ra8p1_tiny_192_f6_refine_dw_bn_FusedBatchNormV3_yolo_ra8p1_tiny_192_f6_refine_pw_Conv2D_yolo_ra8p1_tiny_192_f6_refine_dw_depthwise_70074_70138 [shape=none, label=<<TABLE BGCOLOR="gray90">
+<TR><TD PORT="x" BGCOLOR="white">x f32(1x6x6x128)[NHWC]</TD><TD PORT="w" BGCOLOR="white">w f32(1x3x3x128)[OHWI]</TD><TD PORT="b" BGCOLOR="white">b f32(128)[C]</TD></TR>
+<TR><TD COLSPAN="3" BORDER="0">CanConv, yolo_ra8p1_tiny_192_f6_refine_dw_relu_Relu_yolo_ra8p1_tiny_192_f6_refine_dw_bn_FusedBatchNormV3_yolo_ra8p1_tiny_192_f6_refine_pw_Conv2D_yolo_ra8p1_tiny_192_f6_refine_dw_depthwise_70074_70138</TD></TR>
+<TR><TD COLSPAN="3" BGCOLOR="white" PORT="out"> Output f32(1x6x6x128)[NHWC]</TD></TR>
+</TABLE>>];
+graphyolo_ra8p1_tiny_192_f6_refine_pw_relu2_Relu_yolo_ra8p1_tiny_192_f6_refine_pw_bn2_FusedBatchNormV3_yolo_ra8p1_tiny_192_f6_refine_pw_Conv2D_70075 [shape=none, label=<<TABLE BGCOLOR="gray90">
+<TR><TD PORT="input" BGCOLOR="white">input f32(1x6x6x128)[NHWC]</TD></TR>
+<TR><TD COLSPAN="1" BORDER="0">CanReLU, yolo_ra8p1_tiny_192_f6_refine_pw_relu2_Relu_yolo_ra8p1_tiny_192_f6_refine_pw_bn2_FusedBatchNormV3_yolo_ra8p1_tiny_192_f6_refine_pw_Conv2D_70075</TD></TR>
+<TR><TD COLSPAN="1" BGCOLOR="white" PORT="out"> Output f32(1x6x6x128)[NHWC]</TD></TR>
+</TABLE>>];
+graphyolo_ra8p1_tiny_192_f6_refine_pw_relu2_Relu_yolo_ra8p1_tiny_192_f6_refine_pw_bn2_FusedBatchNormV3_yolo_ra8p1_tiny_192_f6_refine_pw_Conv2D_70075_70140 [shape=none, label=<<TABLE BGCOLOR="gray90">
+<TR><TD PORT="x" BGCOLOR="white">x f32(1x6x6x128)[NHWC]</TD><TD PORT="w" BGCOLOR="white">w f32(128x1x1x128)[OHWI]</TD><TD PORT="b" BGCOLOR="white">b f32(128)[C]</TD></TR>
+<TR><TD COLSPAN="3" BORDER="0">CanConv, yolo_ra8p1_tiny_192_f6_refine_pw_relu2_Relu_yolo_ra8p1_tiny_192_f6_refine_pw_bn2_FusedBatchNormV3_yolo_ra8p1_tiny_192_f6_refine_pw_Conv2D_70075_70140</TD></TR>
+<TR><TD COLSPAN="3" BGCOLOR="white" PORT="out"> Output f32(1x6x6x128)[NHWC]</TD></TR>
+</TABLE>>];
+graphyolo_ra8p1_tiny_192_stem_relu_Relu_yolo_ra8p1_tiny_192_stem_bn_FusedBatchNormV3_yolo_ra8p1_tiny_192_b1_dw_depthwise_yolo_ra8p1_tiny_192_stem_conv_Conv2D_70050 [shape=none, label=<<TABLE BGCOLOR="gray90">
+<TR><TD PORT="input" BGCOLOR="white">input f32(1x192x192x16)[NHWC]</TD></TR>
+<TR><TD COLSPAN="1" BORDER="0">CanReLU, yolo_ra8p1_tiny_192_stem_relu_Relu_yolo_ra8p1_tiny_192_stem_bn_FusedBatchNormV3_yolo_ra8p1_tiny_192_b1_dw_depthwise_yolo_ra8p1_tiny_192_stem_conv_Conv2D_70050</TD></TR>
+<TR><TD COLSPAN="1" BGCOLOR="white" PORT="out"> Output f32(1x192x192x16)[NHWC]</TD></TR>
+</TABLE>>];
+graphyolo_ra8p1_tiny_192_stem_relu_Relu_yolo_ra8p1_tiny_192_stem_bn_FusedBatchNormV3_yolo_ra8p1_tiny_192_b1_dw_depthwise_yolo_ra8p1_tiny_192_stem_conv_Conv2D_70050_70142 [shape=none, label=<<TABLE BGCOLOR="gray90">
+<TR><TD PORT="x" BGCOLOR="white">x f32(1x192x192x1)[NHWC]</TD><TD PORT="w" BGCOLOR="white">w f32(16x3x3x1)[OHWI]</TD><TD PORT="b" BGCOLOR="white">b f32(16)[C]</TD></TR>
+<TR><TD COLSPAN="3" BORDER="0">CanConv, yolo_ra8p1_tiny_192_stem_relu_Relu_yolo_ra8p1_tiny_192_stem_bn_FusedBatchNormV3_yolo_ra8p1_tiny_192_b1_dw_depthwise_yolo_ra8p1_tiny_192_stem_conv_Conv2D_70050_70142</TD></TR>
+<TR><TD COLSPAN="3" BGCOLOR="white" PORT="out"> Output f32(1x192x192x16)[NHWC]</TD></TR>
+</TABLE>>];
+graphFloatVecConstant_70000:out:s -> graphyolo_ra8p1_tiny_192_stem_relu_Relu_yolo_ra8p1_tiny_192_stem_bn_FusedBatchNormV3_yolo_ra8p1_tiny_192_b1_dw_depthwise_yolo_ra8p1_tiny_192_stem_conv_Conv2D_70050_70142:b:n;
+graphFloatVecConstant_70001:out:s -> graphyolo_ra8p1_tiny_192_b1_dw_relu_Relu_yolo_ra8p1_tiny_192_b1_dw_bn_FusedBatchNormV3_yolo_ra8p1_tiny_192_b1_dw_depthwise_70051_70088:b:n;
+graphFloatVecConstant_70002:out:s -> graphyolo_ra8p1_tiny_192_b1_pw_relu2_Relu_yolo_ra8p1_tiny_192_b1_pw_bn2_FusedBatchNormV3_yolo_ra8p1_tiny_192_det_12x12_conv_Conv2D_yolo_ra8p1_tiny_192_b1_pw_Conv2D_70052_70090:b:n;
+graphFloatVecConstant_70003:out:s -> graphyolo_ra8p1_tiny_192_down1_dwpw_dw_relu_Relu_yolo_ra8p1_tiny_192_down1_dwpw_dw_bn_FusedBatchNormV3_yolo_ra8p1_tiny_192_det_12x12_conv_Conv2D_yolo_ra8p1_tiny_192_down1_dwpw_dw_depthwise_70053_70108:b:n;
+graphFloatVecConstant_70004:out:s -> graphyolo_ra8p1_tiny_192_down1_dwpw_pw_relu2_Relu_yolo_ra8p1_tiny_192_down1_dwpw_pw_bn2_FusedBatchNormV3_yolo_ra8p1_tiny_192_det_12x12_conv_Conv2D_yolo_ra8p1_tiny_192_down1_dwpw_pw_Conv2D_70054_70110:b:n;
+graphFloatVecConstant_70005:out:s -> graphyolo_ra8p1_tiny_192_b2_dw_relu_Relu_yolo_ra8p1_tiny_192_b2_dw_bn_FusedBatchNormV3_yolo_ra8p1_tiny_192_det_12x12_conv_Conv2D_yolo_ra8p1_tiny_192_b2_dw_depthwise_70056_70093:b:n;
+graphFloatVecConstant_70006:out:s -> graphyolo_ra8p1_tiny_192_b2_pw_relu2_Relu_yolo_ra8p1_tiny_192_b2_pw_bn2_FusedBatchNormV3_yolo_ra8p1_tiny_192_b3_dw_depthwise_yolo_ra8p1_tiny_192_b2_pw_Conv2D_70057_70095:b:n;
+graphFloatVecConstant_70007:out:s -> graphyolo_ra8p1_tiny_192_down2_dwpw_dw_relu_Relu_yolo_ra8p1_tiny_192_down2_dwpw_dw_bn_FusedBatchNormV3_yolo_ra8p1_tiny_192_b3_dw_depthwise_yolo_ra8p1_tiny_192_down2_dwpw_dw_depthwise_70058_70113:b:n;
+graphFloatVecConstant_70008:out:s -> graphyolo_ra8p1_tiny_192_down2_dwpw_pw_relu2_Relu_yolo_ra8p1_tiny_192_down2_dwpw_pw_bn2_FusedBatchNormV3_yolo_ra8p1_tiny_192_b3_dw_depthwise_yolo_ra8p1_tiny_192_down2_dwpw_pw_Conv2D_70059_70115:b:n;
+graphFloatVecConstant_70009:out:s -> graphyolo_ra8p1_tiny_192_b3_dw_relu_Relu_yolo_ra8p1_tiny_192_b3_dw_bn_FusedBatchNormV3_yolo_ra8p1_tiny_192_b3_dw_depthwise_70061_70098:b:n;
+graphFloatVecConstant_70010:out:s -> graphyolo_ra8p1_tiny_192_b3_pw_relu2_Relu_yolo_ra8p1_tiny_192_b3_pw_bn2_FusedBatchNormV3_yolo_ra8p1_tiny_192_b4_dw_depthwise_yolo_ra8p1_tiny_192_b3_pw_Conv2D_70062_70100:b:n;
+graphFloatVecConstant_70011:out:s -> graphyolo_ra8p1_tiny_192_down3_dwpw_dw_relu_Relu_yolo_ra8p1_tiny_192_down3_dwpw_dw_bn_FusedBatchNormV3_yolo_ra8p1_tiny_192_b4_dw_depthwise_yolo_ra8p1_tiny_192_down3_dwpw_dw_depthwise_70063_70118:b:n;
+graphFloatVecConstant_70012:out:s -> graphyolo_ra8p1_tiny_192_down3_dwpw_pw_relu2_Relu_yolo_ra8p1_tiny_192_down3_dwpw_pw_bn2_FusedBatchNormV3_yolo_ra8p1_tiny_192_b4_dw_depthwise_yolo_ra8p1_tiny_192_down3_dwpw_pw_Conv2D_70064_70120:b:n;
+graphFloatVecConstant_70013:out:s -> graphyolo_ra8p1_tiny_192_b4_dw_relu_Relu_yolo_ra8p1_tiny_192_b4_dw_bn_FusedBatchNormV3_yolo_ra8p1_tiny_192_b4_dw_depthwise_70066_70103:b:n;
+graphFloatVecConstant_70014:out:s -> graphyolo_ra8p1_tiny_192_b4_pw_relu2_Relu_yolo_ra8p1_tiny_192_b4_pw_bn2_FusedBatchNormV3_yolo_ra8p1_tiny_192_f12_refine_dw_depthwise_yolo_ra8p1_tiny_192_b4_pw_Conv2D_70067_70105:b:n;
+graphFloatVecConstant_70015:out:s -> graphyolo_ra8p1_tiny_192_down4_dwpw_dw_relu_Relu_yolo_ra8p1_tiny_192_down4_dwpw_dw_bn_FusedBatchNormV3_yolo_ra8p1_tiny_192_f12_refine_dw_depthwise_yolo_ra8p1_tiny_192_down4_dwpw_dw_depthwise_70068_70123:b:n;
+graphFloatVecConstant_70016:out:s -> graphyolo_ra8p1_tiny_192_down4_dwpw_pw_relu2_Relu_yolo_ra8p1_tiny_192_down4_dwpw_pw_bn2_FusedBatchNormV3_yolo_ra8p1_tiny_192_f12_refine_dw_depthwise_yolo_ra8p1_tiny_192_down4_dwpw_pw_Conv2D_70069_70125:b:n;
+graphFloatVecConstant_70017:out:s -> graphyolo_ra8p1_tiny_192_down5_dwpw_dw_relu_Relu_yolo_ra8p1_tiny_192_down5_dwpw_dw_bn_FusedBatchNormV3_yolo_ra8p1_tiny_192_f12_refine_dw_depthwise_yolo_ra8p1_tiny_192_down5_dwpw_dw_depthwise_70071_70128:b:n;
+graphFloatVecConstant_70018:out:s -> graphyolo_ra8p1_tiny_192_down5_dwpw_pw_relu2_Relu_yolo_ra8p1_tiny_192_down5_dwpw_pw_bn2_FusedBatchNormV3_yolo_ra8p1_tiny_192_f6_refine_pw_Conv2D_yolo_ra8p1_tiny_192_down5_dwpw_pw_Conv2D_70072_70130:b:n;
+graphFloatVecConstant_70019:out:s -> graphyolo_ra8p1_tiny_192_f6_refine_dw_relu_Relu_yolo_ra8p1_tiny_192_f6_refine_dw_bn_FusedBatchNormV3_yolo_ra8p1_tiny_192_f6_refine_pw_Conv2D_yolo_ra8p1_tiny_192_f6_refine_dw_depthwise_70074_70138:b:n;
+graphFloatVecConstant_70020:out:s -> graphyolo_ra8p1_tiny_192_f6_refine_pw_relu2_Relu_yolo_ra8p1_tiny_192_f6_refine_pw_bn2_FusedBatchNormV3_yolo_ra8p1_tiny_192_f6_refine_pw_Conv2D_70075_70140:b:n;
+graphFloatVecConstant_70021:out:s -> graphyolo_ra8p1_tiny_192_f12_refine_dw_relu_Relu_yolo_ra8p1_tiny_192_f12_refine_dw_bn_FusedBatchNormV3_yolo_ra8p1_tiny_192_f12_refine_dw_depthwise_70077_70133:b:n;
+graphFloatVecConstant_70022:out:s -> graphyolo_ra8p1_tiny_192_f12_refine_pw_relu2_Relu_yolo_ra8p1_tiny_192_f12_refine_pw_bn2_FusedBatchNormV3_yolo_ra8p1_tiny_192_f12_refine_pw_Conv2D_70078_70135:b:n;
+graphFloatVecConstant_70023_transposed_70087:out:s -> graphyolo_ra8p1_tiny_192_b1_dw_relu_Relu_yolo_ra8p1_tiny_192_b1_dw_bn_FusedBatchNormV3_yolo_ra8p1_tiny_192_b1_dw_depthwise_70051_70088:w:n;
+graphFloatVecConstant_70024_transposed_70107:out:s -> graphyolo_ra8p1_tiny_192_down1_dwpw_dw_relu_Relu_yolo_ra8p1_tiny_192_down1_dwpw_dw_bn_FusedBatchNormV3_yolo_ra8p1_tiny_192_det_12x12_conv_Conv2D_yolo_ra8p1_tiny_192_down1_dwpw_dw_depthwise_70053_70108:w:n;
+graphFloatVecConstant_70025_transposed_70092:out:s -> graphyolo_ra8p1_tiny_192_b2_dw_relu_Relu_yolo_ra8p1_tiny_192_b2_dw_bn_FusedBatchNormV3_yolo_ra8p1_tiny_192_det_12x12_conv_Conv2D_yolo_ra8p1_tiny_192_b2_dw_depthwise_70056_70093:w:n;
+graphFloatVecConstant_70026_transposed_70112:out:s -> graphyolo_ra8p1_tiny_192_down2_dwpw_dw_relu_Relu_yolo_ra8p1_tiny_192_down2_dwpw_dw_bn_FusedBatchNormV3_yolo_ra8p1_tiny_192_b3_dw_depthwise_yolo_ra8p1_tiny_192_down2_dwpw_dw_depthwise_70058_70113:w:n;
+graphFloatVecConstant_70027_transposed_70097:out:s -> graphyolo_ra8p1_tiny_192_b3_dw_relu_Relu_yolo_ra8p1_tiny_192_b3_dw_bn_FusedBatchNormV3_yolo_ra8p1_tiny_192_b3_dw_depthwise_70061_70098:w:n;
+graphFloatVecConstant_70028_transposed_70117:out:s -> graphyolo_ra8p1_tiny_192_down3_dwpw_dw_relu_Relu_yolo_ra8p1_tiny_192_down3_dwpw_dw_bn_FusedBatchNormV3_yolo_ra8p1_tiny_192_b4_dw_depthwise_yolo_ra8p1_tiny_192_down3_dwpw_dw_depthwise_70063_70118:w:n;
+graphFloatVecConstant_70029_transposed_70102:out:s -> graphyolo_ra8p1_tiny_192_b4_dw_relu_Relu_yolo_ra8p1_tiny_192_b4_dw_bn_FusedBatchNormV3_yolo_ra8p1_tiny_192_b4_dw_depthwise_70066_70103:w:n;
+graphFloatVecConstant_70030_transposed_70122:out:s -> graphyolo_ra8p1_tiny_192_down4_dwpw_dw_relu_Relu_yolo_ra8p1_tiny_192_down4_dwpw_dw_bn_FusedBatchNormV3_yolo_ra8p1_tiny_192_f12_refine_dw_depthwise_yolo_ra8p1_tiny_192_down4_dwpw_dw_depthwise_70068_70123:w:n;
+graphFloatVecConstant_70031_transposed_70127:out:s -> graphyolo_ra8p1_tiny_192_down5_dwpw_dw_relu_Relu_yolo_ra8p1_tiny_192_down5_dwpw_dw_bn_FusedBatchNormV3_yolo_ra8p1_tiny_192_f12_refine_dw_depthwise_yolo_ra8p1_tiny_192_down5_dwpw_dw_depthwise_70071_70128:w:n;
+graphFloatVecConstant_70032_transposed_70137:out:s -> graphyolo_ra8p1_tiny_192_f6_refine_dw_relu_Relu_yolo_ra8p1_tiny_192_f6_refine_dw_bn_FusedBatchNormV3_yolo_ra8p1_tiny_192_f6_refine_pw_Conv2D_yolo_ra8p1_tiny_192_f6_refine_dw_depthwise_70074_70138:w:n;
+graphFloatVecConstant_70033:out:s -> graphStatefulPartitionedCall_1_70076:b:n;
+graphFloatVecConstant_70034_transposed_70132:out:s -> graphyolo_ra8p1_tiny_192_f12_refine_dw_relu_Relu_yolo_ra8p1_tiny_192_f12_refine_dw_bn_FusedBatchNormV3_yolo_ra8p1_tiny_192_f12_refine_dw_depthwise_70077_70133:w:n;
+graphFloatVecConstant_70035:out:s -> graphStatefulPartitionedCall_0_70079:b:n;
+graphFloatVecConstant_70036:out:s -> graphyolo_ra8p1_tiny_192_stem_relu_Relu_yolo_ra8p1_tiny_192_stem_bn_FusedBatchNormV3_yolo_ra8p1_tiny_192_b1_dw_depthwise_yolo_ra8p1_tiny_192_stem_conv_Conv2D_70050_70142:w:n;
+graphFloatVecConstant_70037:out:s -> graphyolo_ra8p1_tiny_192_b1_pw_relu2_Relu_yolo_ra8p1_tiny_192_b1_pw_bn2_FusedBatchNormV3_yolo_ra8p1_tiny_192_det_12x12_conv_Conv2D_yolo_ra8p1_tiny_192_b1_pw_Conv2D_70052_70090:w:n;
+graphFloatVecConstant_70038:out:s -> graphyolo_ra8p1_tiny_192_down1_dwpw_pw_relu2_Relu_yolo_ra8p1_tiny_192_down1_dwpw_pw_bn2_FusedBatchNormV3_yolo_ra8p1_tiny_192_det_12x12_conv_Conv2D_yolo_ra8p1_tiny_192_down1_dwpw_pw_Conv2D_70054_70110:w:n;
+graphFloatVecConstant_70039:out:s -> graphyolo_ra8p1_tiny_192_b2_pw_relu2_Relu_yolo_ra8p1_tiny_192_b2_pw_bn2_FusedBatchNormV3_yolo_ra8p1_tiny_192_b3_dw_depthwise_yolo_ra8p1_tiny_192_b2_pw_Conv2D_70057_70095:w:n;
+graphFloatVecConstant_70040:out:s -> graphyolo_ra8p1_tiny_192_down2_dwpw_pw_relu2_Relu_yolo_ra8p1_tiny_192_down2_dwpw_pw_bn2_FusedBatchNormV3_yolo_ra8p1_tiny_192_b3_dw_depthwise_yolo_ra8p1_tiny_192_down2_dwpw_pw_Conv2D_70059_70115:w:n;
+graphFloatVecConstant_70041:out:s -> graphyolo_ra8p1_tiny_192_b3_pw_relu2_Relu_yolo_ra8p1_tiny_192_b3_pw_bn2_FusedBatchNormV3_yolo_ra8p1_tiny_192_b4_dw_depthwise_yolo_ra8p1_tiny_192_b3_pw_Conv2D_70062_70100:w:n;
+graphFloatVecConstant_70042:out:s -> graphyolo_ra8p1_tiny_192_down3_dwpw_pw_relu2_Relu_yolo_ra8p1_tiny_192_down3_dwpw_pw_bn2_FusedBatchNormV3_yolo_ra8p1_tiny_192_b4_dw_depthwise_yolo_ra8p1_tiny_192_down3_dwpw_pw_Conv2D_70064_70120:w:n;
+graphFloatVecConstant_70043:out:s -> graphyolo_ra8p1_tiny_192_b4_pw_relu2_Relu_yolo_ra8p1_tiny_192_b4_pw_bn2_FusedBatchNormV3_yolo_ra8p1_tiny_192_f12_refine_dw_depthwise_yolo_ra8p1_tiny_192_b4_pw_Conv2D_70067_70105:w:n;
+graphFloatVecConstant_70044:out:s -> graphyolo_ra8p1_tiny_192_down4_dwpw_pw_relu2_Relu_yolo_ra8p1_tiny_192_down4_dwpw_pw_bn2_FusedBatchNormV3_yolo_ra8p1_tiny_192_f12_refine_dw_depthwise_yolo_ra8p1_tiny_192_down4_dwpw_pw_Conv2D_70069_70125:w:n;
+graphFloatVecConstant_70045:out:s -> graphyolo_ra8p1_tiny_192_down5_dwpw_pw_relu2_Relu_yolo_ra8p1_tiny_192_down5_dwpw_pw_bn2_FusedBatchNormV3_yolo_ra8p1_tiny_192_f6_refine_pw_Conv2D_yolo_ra8p1_tiny_192_down5_dwpw_pw_Conv2D_70072_70130:w:n;
+graphFloatVecConstant_70046:out:s -> graphyolo_ra8p1_tiny_192_f6_refine_pw_relu2_Relu_yolo_ra8p1_tiny_192_f6_refine_pw_bn2_FusedBatchNormV3_yolo_ra8p1_tiny_192_f6_refine_pw_Conv2D_70075_70140:w:n;
+graphFloatVecConstant_70047:out:s -> graphStatefulPartitionedCall_1_70076:w:n;
+graphFloatVecConstant_70048:out:s -> graphyolo_ra8p1_tiny_192_f12_refine_pw_relu2_Relu_yolo_ra8p1_tiny_192_f12_refine_pw_bn2_FusedBatchNormV3_yolo_ra8p1_tiny_192_f12_refine_pw_Conv2D_70078_70135:w:n;
+graphFloatVecConstant_70049:out:s -> graphStatefulPartitionedCall_0_70079:w:n;
+graphStatefulPartitionedCall_0_70079:out:s -> graphGraphOutputs:StatefulPartitionedCall_0_70079:n;
+graphStatefulPartitionedCall_1_70076:out:s -> graphGraphOutputs:StatefulPartitionedCall_1_70076:n;
+graphserving_default_input_0:out:s -> graphyolo_ra8p1_tiny_192_stem_relu_Relu_yolo_ra8p1_tiny_192_stem_bn_FusedBatchNormV3_yolo_ra8p1_tiny_192_b1_dw_depthwise_yolo_ra8p1_tiny_192_stem_conv_Conv2D_70050_70142:x:n;
+graphyolo_ra8p1_tiny_192_b1_dw_relu_Relu_yolo_ra8p1_tiny_192_b1_dw_bn_FusedBatchNormV3_yolo_ra8p1_tiny_192_b1_dw_depthwise_70051:out:s -> graphyolo_ra8p1_tiny_192_b1_pw_relu2_Relu_yolo_ra8p1_tiny_192_b1_pw_bn2_FusedBatchNormV3_yolo_ra8p1_tiny_192_det_12x12_conv_Conv2D_yolo_ra8p1_tiny_192_b1_pw_Conv2D_70052_70090:x:n;
+graphyolo_ra8p1_tiny_192_b1_dw_relu_Relu_yolo_ra8p1_tiny_192_b1_dw_bn_FusedBatchNormV3_yolo_ra8p1_tiny_192_b1_dw_depthwise_70051_70088:out:s -> graphyolo_ra8p1_tiny_192_b1_dw_relu_Relu_yolo_ra8p1_tiny_192_b1_dw_bn_FusedBatchNormV3_yolo_ra8p1_tiny_192_b1_dw_depthwise_70051:input:n;
+graphyolo_ra8p1_tiny_192_b1_pw_relu2_Relu_yolo_ra8p1_tiny_192_b1_pw_bn2_FusedBatchNormV3_yolo_ra8p1_tiny_192_det_12x12_conv_Conv2D_yolo_ra8p1_tiny_192_b1_pw_Conv2D_70052:out:s -> graphyolo_ra8p1_tiny_192_down1_dwpw_dw_relu_Relu_yolo_ra8p1_tiny_192_down1_dwpw_dw_bn_FusedBatchNormV3_yolo_ra8p1_tiny_192_det_12x12_conv_Conv2D_yolo_ra8p1_tiny_192_down1_dwpw_dw_depthwise_70053_70108:x:n;
+graphyolo_ra8p1_tiny_192_b1_pw_relu2_Relu_yolo_ra8p1_tiny_192_b1_pw_bn2_FusedBatchNormV3_yolo_ra8p1_tiny_192_det_12x12_conv_Conv2D_yolo_ra8p1_tiny_192_b1_pw_Conv2D_70052_70090:out:s -> graphyolo_ra8p1_tiny_192_b1_pw_relu2_Relu_yolo_ra8p1_tiny_192_b1_pw_bn2_FusedBatchNormV3_yolo_ra8p1_tiny_192_det_12x12_conv_Conv2D_yolo_ra8p1_tiny_192_b1_pw_Conv2D_70052:input:n;
+graphyolo_ra8p1_tiny_192_b2_dw_relu_Relu_yolo_ra8p1_tiny_192_b2_dw_bn_FusedBatchNormV3_yolo_ra8p1_tiny_192_det_12x12_conv_Conv2D_yolo_ra8p1_tiny_192_b2_dw_depthwise_70056:out:s -> graphyolo_ra8p1_tiny_192_b2_pw_relu2_Relu_yolo_ra8p1_tiny_192_b2_pw_bn2_FusedBatchNormV3_yolo_ra8p1_tiny_192_b3_dw_depthwise_yolo_ra8p1_tiny_192_b2_pw_Conv2D_70057_70095:x:n;
+graphyolo_ra8p1_tiny_192_b2_dw_relu_Relu_yolo_ra8p1_tiny_192_b2_dw_bn_FusedBatchNormV3_yolo_ra8p1_tiny_192_det_12x12_conv_Conv2D_yolo_ra8p1_tiny_192_b2_dw_depthwise_70056_70093:out:s -> graphyolo_ra8p1_tiny_192_b2_dw_relu_Relu_yolo_ra8p1_tiny_192_b2_dw_bn_FusedBatchNormV3_yolo_ra8p1_tiny_192_det_12x12_conv_Conv2D_yolo_ra8p1_tiny_192_b2_dw_depthwise_70056:input:n;
+graphyolo_ra8p1_tiny_192_b2_pw_relu2_Relu_yolo_ra8p1_tiny_192_b2_pw_bn2_FusedBatchNormV3_yolo_ra8p1_tiny_192_b3_dw_depthwise_yolo_ra8p1_tiny_192_b2_pw_Conv2D_70057:out:s -> graphyolo_ra8p1_tiny_192_down2_dwpw_dw_relu_Relu_yolo_ra8p1_tiny_192_down2_dwpw_dw_bn_FusedBatchNormV3_yolo_ra8p1_tiny_192_b3_dw_depthwise_yolo_ra8p1_tiny_192_down2_dwpw_dw_depthwise_70058_70113:x:n;
+graphyolo_ra8p1_tiny_192_b2_pw_relu2_Relu_yolo_ra8p1_tiny_192_b2_pw_bn2_FusedBatchNormV3_yolo_ra8p1_tiny_192_b3_dw_depthwise_yolo_ra8p1_tiny_192_b2_pw_Conv2D_70057_70095:out:s -> graphyolo_ra8p1_tiny_192_b2_pw_relu2_Relu_yolo_ra8p1_tiny_192_b2_pw_bn2_FusedBatchNormV3_yolo_ra8p1_tiny_192_b3_dw_depthwise_yolo_ra8p1_tiny_192_b2_pw_Conv2D_70057:input:n;
+graphyolo_ra8p1_tiny_192_b3_dw_relu_Relu_yolo_ra8p1_tiny_192_b3_dw_bn_FusedBatchNormV3_yolo_ra8p1_tiny_192_b3_dw_depthwise_70061:out:s -> graphyolo_ra8p1_tiny_192_b3_pw_relu2_Relu_yolo_ra8p1_tiny_192_b3_pw_bn2_FusedBatchNormV3_yolo_ra8p1_tiny_192_b4_dw_depthwise_yolo_ra8p1_tiny_192_b3_pw_Conv2D_70062_70100:x:n;
+graphyolo_ra8p1_tiny_192_b3_dw_relu_Relu_yolo_ra8p1_tiny_192_b3_dw_bn_FusedBatchNormV3_yolo_ra8p1_tiny_192_b3_dw_depthwise_70061_70098:out:s -> graphyolo_ra8p1_tiny_192_b3_dw_relu_Relu_yolo_ra8p1_tiny_192_b3_dw_bn_FusedBatchNormV3_yolo_ra8p1_tiny_192_b3_dw_depthwise_70061:input:n;
+graphyolo_ra8p1_tiny_192_b3_pw_relu2_Relu_yolo_ra8p1_tiny_192_b3_pw_bn2_FusedBatchNormV3_yolo_ra8p1_tiny_192_b4_dw_depthwise_yolo_ra8p1_tiny_192_b3_pw_Conv2D_70062:out:s -> graphyolo_ra8p1_tiny_192_down3_dwpw_dw_relu_Relu_yolo_ra8p1_tiny_192_down3_dwpw_dw_bn_FusedBatchNormV3_yolo_ra8p1_tiny_192_b4_dw_depthwise_yolo_ra8p1_tiny_192_down3_dwpw_dw_depthwise_70063_70118:x:n;
+graphyolo_ra8p1_tiny_192_b3_pw_relu2_Relu_yolo_ra8p1_tiny_192_b3_pw_bn2_FusedBatchNormV3_yolo_ra8p1_tiny_192_b4_dw_depthwise_yolo_ra8p1_tiny_192_b3_pw_Conv2D_70062_70100:out:s -> graphyolo_ra8p1_tiny_192_b3_pw_relu2_Relu_yolo_ra8p1_tiny_192_b3_pw_bn2_FusedBatchNormV3_yolo_ra8p1_tiny_192_b4_dw_depthwise_yolo_ra8p1_tiny_192_b3_pw_Conv2D_70062:input:n;
+graphyolo_ra8p1_tiny_192_b4_dw_relu_Relu_yolo_ra8p1_tiny_192_b4_dw_bn_FusedBatchNormV3_yolo_ra8p1_tiny_192_b4_dw_depthwise_70066:out:s -> graphyolo_ra8p1_tiny_192_b4_pw_relu2_Relu_yolo_ra8p1_tiny_192_b4_pw_bn2_FusedBatchNormV3_yolo_ra8p1_tiny_192_f12_refine_dw_depthwise_yolo_ra8p1_tiny_192_b4_pw_Conv2D_70067_70105:x:n;
+graphyolo_ra8p1_tiny_192_b4_dw_relu_Relu_yolo_ra8p1_tiny_192_b4_dw_bn_FusedBatchNormV3_yolo_ra8p1_tiny_192_b4_dw_depthwise_70066_70103:out:s -> graphyolo_ra8p1_tiny_192_b4_dw_relu_Relu_yolo_ra8p1_tiny_192_b4_dw_bn_FusedBatchNormV3_yolo_ra8p1_tiny_192_b4_dw_depthwise_70066:input:n;
+graphyolo_ra8p1_tiny_192_b4_pw_relu2_Relu_yolo_ra8p1_tiny_192_b4_pw_bn2_FusedBatchNormV3_yolo_ra8p1_tiny_192_f12_refine_dw_depthwise_yolo_ra8p1_tiny_192_b4_pw_Conv2D_70067:out:s -> graphyolo_ra8p1_tiny_192_down4_dwpw_dw_relu_Relu_yolo_ra8p1_tiny_192_down4_dwpw_dw_bn_FusedBatchNormV3_yolo_ra8p1_tiny_192_f12_refine_dw_depthwise_yolo_ra8p1_tiny_192_down4_dwpw_dw_depthwise_70068_70123:x:n;
+graphyolo_ra8p1_tiny_192_b4_pw_relu2_Relu_yolo_ra8p1_tiny_192_b4_pw_bn2_FusedBatchNormV3_yolo_ra8p1_tiny_192_f12_refine_dw_depthwise_yolo_ra8p1_tiny_192_b4_pw_Conv2D_70067_70105:out:s -> graphyolo_ra8p1_tiny_192_b4_pw_relu2_Relu_yolo_ra8p1_tiny_192_b4_pw_bn2_FusedBatchNormV3_yolo_ra8p1_tiny_192_f12_refine_dw_depthwise_yolo_ra8p1_tiny_192_b4_pw_Conv2D_70067:input:n;
+graphyolo_ra8p1_tiny_192_down1_dwpw_dw_relu_Relu_yolo_ra8p1_tiny_192_down1_dwpw_dw_bn_FusedBatchNormV3_yolo_ra8p1_tiny_192_det_12x12_conv_Conv2D_yolo_ra8p1_tiny_192_down1_dwpw_dw_depthwise_70053:out:s -> graphyolo_ra8p1_tiny_192_down1_dwpw_pw_relu2_Relu_yolo_ra8p1_tiny_192_down1_dwpw_pw_bn2_FusedBatchNormV3_yolo_ra8p1_tiny_192_det_12x12_conv_Conv2D_yolo_ra8p1_tiny_192_down1_dwpw_pw_Conv2D_70054_70110:x:n;
+graphyolo_ra8p1_tiny_192_down1_dwpw_dw_relu_Relu_yolo_ra8p1_tiny_192_down1_dwpw_dw_bn_FusedBatchNormV3_yolo_ra8p1_tiny_192_det_12x12_conv_Conv2D_yolo_ra8p1_tiny_192_down1_dwpw_dw_depthwise_70053_70108:out:s -> graphyolo_ra8p1_tiny_192_down1_dwpw_dw_relu_Relu_yolo_ra8p1_tiny_192_down1_dwpw_dw_bn_FusedBatchNormV3_yolo_ra8p1_tiny_192_det_12x12_conv_Conv2D_yolo_ra8p1_tiny_192_down1_dwpw_dw_depthwise_70053:input:n;
+graphyolo_ra8p1_tiny_192_down1_dwpw_pw_relu2_Relu_yolo_ra8p1_tiny_192_down1_dwpw_pw_bn2_FusedBatchNormV3_yolo_ra8p1_tiny_192_det_12x12_conv_Conv2D_yolo_ra8p1_tiny_192_down1_dwpw_pw_Conv2D_70054:out:s -> graphyolo_ra8p1_tiny_192_down1_pool_MaxPool_70055:x:n;
+graphyolo_ra8p1_tiny_192_down1_dwpw_pw_relu2_Relu_yolo_ra8p1_tiny_192_down1_dwpw_pw_bn2_FusedBatchNormV3_yolo_ra8p1_tiny_192_det_12x12_conv_Conv2D_yolo_ra8p1_tiny_192_down1_dwpw_pw_Conv2D_70054_70110:out:s -> graphyolo_ra8p1_tiny_192_down1_dwpw_pw_relu2_Relu_yolo_ra8p1_tiny_192_down1_dwpw_pw_bn2_FusedBatchNormV3_yolo_ra8p1_tiny_192_det_12x12_conv_Conv2D_yolo_ra8p1_tiny_192_down1_dwpw_pw_Conv2D_70054:input:n;
+graphyolo_ra8p1_tiny_192_down1_pool_MaxPool_70055:out:s -> graphyolo_ra8p1_tiny_192_b2_dw_relu_Relu_yolo_ra8p1_tiny_192_b2_dw_bn_FusedBatchNormV3_yolo_ra8p1_tiny_192_det_12x12_conv_Conv2D_yolo_ra8p1_tiny_192_b2_dw_depthwise_70056_70093:x:n;
+graphyolo_ra8p1_tiny_192_down2_dwpw_dw_relu_Relu_yolo_ra8p1_tiny_192_down2_dwpw_dw_bn_FusedBatchNormV3_yolo_ra8p1_tiny_192_b3_dw_depthwise_yolo_ra8p1_tiny_192_down2_dwpw_dw_depthwise_70058:out:s -> graphyolo_ra8p1_tiny_192_down2_dwpw_pw_relu2_Relu_yolo_ra8p1_tiny_192_down2_dwpw_pw_bn2_FusedBatchNormV3_yolo_ra8p1_tiny_192_b3_dw_depthwise_yolo_ra8p1_tiny_192_down2_dwpw_pw_Conv2D_70059_70115:x:n;
+graphyolo_ra8p1_tiny_192_down2_dwpw_dw_relu_Relu_yolo_ra8p1_tiny_192_down2_dwpw_dw_bn_FusedBatchNormV3_yolo_ra8p1_tiny_192_b3_dw_depthwise_yolo_ra8p1_tiny_192_down2_dwpw_dw_depthwise_70058_70113:out:s -> graphyolo_ra8p1_tiny_192_down2_dwpw_dw_relu_Relu_yolo_ra8p1_tiny_192_down2_dwpw_dw_bn_FusedBatchNormV3_yolo_ra8p1_tiny_192_b3_dw_depthwise_yolo_ra8p1_tiny_192_down2_dwpw_dw_depthwise_70058:input:n;
+graphyolo_ra8p1_tiny_192_down2_dwpw_pw_relu2_Relu_yolo_ra8p1_tiny_192_down2_dwpw_pw_bn2_FusedBatchNormV3_yolo_ra8p1_tiny_192_b3_dw_depthwise_yolo_ra8p1_tiny_192_down2_dwpw_pw_Conv2D_70059:out:s -> graphyolo_ra8p1_tiny_192_down2_pool_MaxPool_70060:x:n;
+graphyolo_ra8p1_tiny_192_down2_dwpw_pw_relu2_Relu_yolo_ra8p1_tiny_192_down2_dwpw_pw_bn2_FusedBatchNormV3_yolo_ra8p1_tiny_192_b3_dw_depthwise_yolo_ra8p1_tiny_192_down2_dwpw_pw_Conv2D_70059_70115:out:s -> graphyolo_ra8p1_tiny_192_down2_dwpw_pw_relu2_Relu_yolo_ra8p1_tiny_192_down2_dwpw_pw_bn2_FusedBatchNormV3_yolo_ra8p1_tiny_192_b3_dw_depthwise_yolo_ra8p1_tiny_192_down2_dwpw_pw_Conv2D_70059:input:n;
+graphyolo_ra8p1_tiny_192_down2_pool_MaxPool_70060:out:s -> graphyolo_ra8p1_tiny_192_b3_dw_relu_Relu_yolo_ra8p1_tiny_192_b3_dw_bn_FusedBatchNormV3_yolo_ra8p1_tiny_192_b3_dw_depthwise_70061_70098:x:n;
+graphyolo_ra8p1_tiny_192_down3_dwpw_dw_relu_Relu_yolo_ra8p1_tiny_192_down3_dwpw_dw_bn_FusedBatchNormV3_yolo_ra8p1_tiny_192_b4_dw_depthwise_yolo_ra8p1_tiny_192_down3_dwpw_dw_depthwise_70063:out:s -> graphyolo_ra8p1_tiny_192_down3_dwpw_pw_relu2_Relu_yolo_ra8p1_tiny_192_down3_dwpw_pw_bn2_FusedBatchNormV3_yolo_ra8p1_tiny_192_b4_dw_depthwise_yolo_ra8p1_tiny_192_down3_dwpw_pw_Conv2D_70064_70120:x:n;
+graphyolo_ra8p1_tiny_192_down3_dwpw_dw_relu_Relu_yolo_ra8p1_tiny_192_down3_dwpw_dw_bn_FusedBatchNormV3_yolo_ra8p1_tiny_192_b4_dw_depthwise_yolo_ra8p1_tiny_192_down3_dwpw_dw_depthwise_70063_70118:out:s -> graphyolo_ra8p1_tiny_192_down3_dwpw_dw_relu_Relu_yolo_ra8p1_tiny_192_down3_dwpw_dw_bn_FusedBatchNormV3_yolo_ra8p1_tiny_192_b4_dw_depthwise_yolo_ra8p1_tiny_192_down3_dwpw_dw_depthwise_70063:input:n;
+graphyolo_ra8p1_tiny_192_down3_dwpw_pw_relu2_Relu_yolo_ra8p1_tiny_192_down3_dwpw_pw_bn2_FusedBatchNormV3_yolo_ra8p1_tiny_192_b4_dw_depthwise_yolo_ra8p1_tiny_192_down3_dwpw_pw_Conv2D_70064:out:s -> graphyolo_ra8p1_tiny_192_down3_pool_MaxPool_70065:x:n;
+graphyolo_ra8p1_tiny_192_down3_dwpw_pw_relu2_Relu_yolo_ra8p1_tiny_192_down3_dwpw_pw_bn2_FusedBatchNormV3_yolo_ra8p1_tiny_192_b4_dw_depthwise_yolo_ra8p1_tiny_192_down3_dwpw_pw_Conv2D_70064_70120:out:s -> graphyolo_ra8p1_tiny_192_down3_dwpw_pw_relu2_Relu_yolo_ra8p1_tiny_192_down3_dwpw_pw_bn2_FusedBatchNormV3_yolo_ra8p1_tiny_192_b4_dw_depthwise_yolo_ra8p1_tiny_192_down3_dwpw_pw_Conv2D_70064:input:n;
+graphyolo_ra8p1_tiny_192_down3_pool_MaxPool_70065:out:s -> graphyolo_ra8p1_tiny_192_b4_dw_relu_Relu_yolo_ra8p1_tiny_192_b4_dw_bn_FusedBatchNormV3_yolo_ra8p1_tiny_192_b4_dw_depthwise_70066_70103:x:n;
+graphyolo_ra8p1_tiny_192_down4_dwpw_dw_relu_Relu_yolo_ra8p1_tiny_192_down4_dwpw_dw_bn_FusedBatchNormV3_yolo_ra8p1_tiny_192_f12_refine_dw_depthwise_yolo_ra8p1_tiny_192_down4_dwpw_dw_depthwise_70068:out:s -> graphyolo_ra8p1_tiny_192_down4_dwpw_pw_relu2_Relu_yolo_ra8p1_tiny_192_down4_dwpw_pw_bn2_FusedBatchNormV3_yolo_ra8p1_tiny_192_f12_refine_dw_depthwise_yolo_ra8p1_tiny_192_down4_dwpw_pw_Conv2D_70069_70125:x:n;
+graphyolo_ra8p1_tiny_192_down4_dwpw_dw_relu_Relu_yolo_ra8p1_tiny_192_down4_dwpw_dw_bn_FusedBatchNormV3_yolo_ra8p1_tiny_192_f12_refine_dw_depthwise_yolo_ra8p1_tiny_192_down4_dwpw_dw_depthwise_70068_70123:out:s -> graphyolo_ra8p1_tiny_192_down4_dwpw_dw_relu_Relu_yolo_ra8p1_tiny_192_down4_dwpw_dw_bn_FusedBatchNormV3_yolo_ra8p1_tiny_192_f12_refine_dw_depthwise_yolo_ra8p1_tiny_192_down4_dwpw_dw_depthwise_70068:input:n;
+graphyolo_ra8p1_tiny_192_down4_dwpw_pw_relu2_Relu_yolo_ra8p1_tiny_192_down4_dwpw_pw_bn2_FusedBatchNormV3_yolo_ra8p1_tiny_192_f12_refine_dw_depthwise_yolo_ra8p1_tiny_192_down4_dwpw_pw_Conv2D_70069:out:s -> graphyolo_ra8p1_tiny_192_down4_pool_MaxPool_70070:x:n;
+graphyolo_ra8p1_tiny_192_down4_dwpw_pw_relu2_Relu_yolo_ra8p1_tiny_192_down4_dwpw_pw_bn2_FusedBatchNormV3_yolo_ra8p1_tiny_192_f12_refine_dw_depthwise_yolo_ra8p1_tiny_192_down4_dwpw_pw_Conv2D_70069_70125:out:s -> graphyolo_ra8p1_tiny_192_down4_dwpw_pw_relu2_Relu_yolo_ra8p1_tiny_192_down4_dwpw_pw_bn2_FusedBatchNormV3_yolo_ra8p1_tiny_192_f12_refine_dw_depthwise_yolo_ra8p1_tiny_192_down4_dwpw_pw_Conv2D_70069:input:n;
+graphyolo_ra8p1_tiny_192_down4_pool_MaxPool_70070:out:s -> graphyolo_ra8p1_tiny_192_down5_dwpw_dw_relu_Relu_yolo_ra8p1_tiny_192_down5_dwpw_dw_bn_FusedBatchNormV3_yolo_ra8p1_tiny_192_f12_refine_dw_depthwise_yolo_ra8p1_tiny_192_down5_dwpw_dw_depthwise_70071_70128:x:n;
+graphyolo_ra8p1_tiny_192_down4_pool_MaxPool_70070:out:s -> graphyolo_ra8p1_tiny_192_f12_refine_dw_relu_Relu_yolo_ra8p1_tiny_192_f12_refine_dw_bn_FusedBatchNormV3_yolo_ra8p1_tiny_192_f12_refine_dw_depthwise_70077_70133:x:n;
+graphyolo_ra8p1_tiny_192_down5_dwpw_dw_relu_Relu_yolo_ra8p1_tiny_192_down5_dwpw_dw_bn_FusedBatchNormV3_yolo_ra8p1_tiny_192_f12_refine_dw_depthwise_yolo_ra8p1_tiny_192_down5_dwpw_dw_depthwise_70071:out:s -> graphyolo_ra8p1_tiny_192_down5_dwpw_pw_relu2_Relu_yolo_ra8p1_tiny_192_down5_dwpw_pw_bn2_FusedBatchNormV3_yolo_ra8p1_tiny_192_f6_refine_pw_Conv2D_yolo_ra8p1_tiny_192_down5_dwpw_pw_Conv2D_70072_70130:x:n;
+graphyolo_ra8p1_tiny_192_down5_dwpw_dw_relu_Relu_yolo_ra8p1_tiny_192_down5_dwpw_dw_bn_FusedBatchNormV3_yolo_ra8p1_tiny_192_f12_refine_dw_depthwise_yolo_ra8p1_tiny_192_down5_dwpw_dw_depthwise_70071_70128:out:s -> graphyolo_ra8p1_tiny_192_down5_dwpw_dw_relu_Relu_yolo_ra8p1_tiny_192_down5_dwpw_dw_bn_FusedBatchNormV3_yolo_ra8p1_tiny_192_f12_refine_dw_depthwise_yolo_ra8p1_tiny_192_down5_dwpw_dw_depthwise_70071:input:n;
+graphyolo_ra8p1_tiny_192_down5_dwpw_pw_relu2_Relu_yolo_ra8p1_tiny_192_down5_dwpw_pw_bn2_FusedBatchNormV3_yolo_ra8p1_tiny_192_f6_refine_pw_Conv2D_yolo_ra8p1_tiny_192_down5_dwpw_pw_Conv2D_70072:out:s -> graphyolo_ra8p1_tiny_192_down5_pool_MaxPool_70073:x:n;
+graphyolo_ra8p1_tiny_192_down5_dwpw_pw_relu2_Relu_yolo_ra8p1_tiny_192_down5_dwpw_pw_bn2_FusedBatchNormV3_yolo_ra8p1_tiny_192_f6_refine_pw_Conv2D_yolo_ra8p1_tiny_192_down5_dwpw_pw_Conv2D_70072_70130:out:s -> graphyolo_ra8p1_tiny_192_down5_dwpw_pw_relu2_Relu_yolo_ra8p1_tiny_192_down5_dwpw_pw_bn2_FusedBatchNormV3_yolo_ra8p1_tiny_192_f6_refine_pw_Conv2D_yolo_ra8p1_tiny_192_down5_dwpw_pw_Conv2D_70072:input:n;
+graphyolo_ra8p1_tiny_192_down5_pool_MaxPool_70073:out:s -> graphyolo_ra8p1_tiny_192_f6_refine_dw_relu_Relu_yolo_ra8p1_tiny_192_f6_refine_dw_bn_FusedBatchNormV3_yolo_ra8p1_tiny_192_f6_refine_pw_Conv2D_yolo_ra8p1_tiny_192_f6_refine_dw_depthwise_70074_70138:x:n;
+graphyolo_ra8p1_tiny_192_f12_refine_dw_relu_Relu_yolo_ra8p1_tiny_192_f12_refine_dw_bn_FusedBatchNormV3_yolo_ra8p1_tiny_192_f12_refine_dw_depthwise_70077:out:s -> graphyolo_ra8p1_tiny_192_f12_refine_pw_relu2_Relu_yolo_ra8p1_tiny_192_f12_refine_pw_bn2_FusedBatchNormV3_yolo_ra8p1_tiny_192_f12_refine_pw_Conv2D_70078_70135:x:n;
+graphyolo_ra8p1_tiny_192_f12_refine_dw_relu_Relu_yolo_ra8p1_tiny_192_f12_refine_dw_bn_FusedBatchNormV3_yolo_ra8p1_tiny_192_f12_refine_dw_depthwise_70077_70133:out:s -> graphyolo_ra8p1_tiny_192_f12_refine_dw_relu_Relu_yolo_ra8p1_tiny_192_f12_refine_dw_bn_FusedBatchNormV3_yolo_ra8p1_tiny_192_f12_refine_dw_depthwise_70077:input:n;
+graphyolo_ra8p1_tiny_192_f12_refine_pw_relu2_Relu_yolo_ra8p1_tiny_192_f12_refine_pw_bn2_FusedBatchNormV3_yolo_ra8p1_tiny_192_f12_refine_pw_Conv2D_70078:out:s -> graphStatefulPartitionedCall_0_70079:x:n;
+graphyolo_ra8p1_tiny_192_f12_refine_pw_relu2_Relu_yolo_ra8p1_tiny_192_f12_refine_pw_bn2_FusedBatchNormV3_yolo_ra8p1_tiny_192_f12_refine_pw_Conv2D_70078_70135:out:s -> graphyolo_ra8p1_tiny_192_f12_refine_pw_relu2_Relu_yolo_ra8p1_tiny_192_f12_refine_pw_bn2_FusedBatchNormV3_yolo_ra8p1_tiny_192_f12_refine_pw_Conv2D_70078:input:n;
+graphyolo_ra8p1_tiny_192_f6_refine_dw_relu_Relu_yolo_ra8p1_tiny_192_f6_refine_dw_bn_FusedBatchNormV3_yolo_ra8p1_tiny_192_f6_refine_pw_Conv2D_yolo_ra8p1_tiny_192_f6_refine_dw_depthwise_70074:out:s -> graphyolo_ra8p1_tiny_192_f6_refine_pw_relu2_Relu_yolo_ra8p1_tiny_192_f6_refine_pw_bn2_FusedBatchNormV3_yolo_ra8p1_tiny_192_f6_refine_pw_Conv2D_70075_70140:x:n;
+graphyolo_ra8p1_tiny_192_f6_refine_dw_relu_Relu_yolo_ra8p1_tiny_192_f6_refine_dw_bn_FusedBatchNormV3_yolo_ra8p1_tiny_192_f6_refine_pw_Conv2D_yolo_ra8p1_tiny_192_f6_refine_dw_depthwise_70074_70138:out:s -> graphyolo_ra8p1_tiny_192_f6_refine_dw_relu_Relu_yolo_ra8p1_tiny_192_f6_refine_dw_bn_FusedBatchNormV3_yolo_ra8p1_tiny_192_f6_refine_pw_Conv2D_yolo_ra8p1_tiny_192_f6_refine_dw_depthwise_70074:input:n;
+graphyolo_ra8p1_tiny_192_f6_refine_pw_relu2_Relu_yolo_ra8p1_tiny_192_f6_refine_pw_bn2_FusedBatchNormV3_yolo_ra8p1_tiny_192_f6_refine_pw_Conv2D_70075:out:s -> graphStatefulPartitionedCall_1_70076:x:n;
+graphyolo_ra8p1_tiny_192_f6_refine_pw_relu2_Relu_yolo_ra8p1_tiny_192_f6_refine_pw_bn2_FusedBatchNormV3_yolo_ra8p1_tiny_192_f6_refine_pw_Conv2D_70075_70140:out:s -> graphyolo_ra8p1_tiny_192_f6_refine_pw_relu2_Relu_yolo_ra8p1_tiny_192_f6_refine_pw_bn2_FusedBatchNormV3_yolo_ra8p1_tiny_192_f6_refine_pw_Conv2D_70075:input:n;
+graphyolo_ra8p1_tiny_192_stem_relu_Relu_yolo_ra8p1_tiny_192_stem_bn_FusedBatchNormV3_yolo_ra8p1_tiny_192_b1_dw_depthwise_yolo_ra8p1_tiny_192_stem_conv_Conv2D_70050:out:s -> graphyolo_ra8p1_tiny_192_b1_dw_relu_Relu_yolo_ra8p1_tiny_192_b1_dw_bn_FusedBatchNormV3_yolo_ra8p1_tiny_192_b1_dw_depthwise_70051_70088:x:n;
+graphyolo_ra8p1_tiny_192_stem_relu_Relu_yolo_ra8p1_tiny_192_stem_bn_FusedBatchNormV3_yolo_ra8p1_tiny_192_b1_dw_depthwise_yolo_ra8p1_tiny_192_stem_conv_Conv2D_70050_70142:out:s -> graphyolo_ra8p1_tiny_192_stem_relu_Relu_yolo_ra8p1_tiny_192_stem_bn_FusedBatchNormV3_yolo_ra8p1_tiny_192_b1_dw_depthwise_yolo_ra8p1_tiny_192_stem_conv_Conv2D_70050:input:n;
+}}

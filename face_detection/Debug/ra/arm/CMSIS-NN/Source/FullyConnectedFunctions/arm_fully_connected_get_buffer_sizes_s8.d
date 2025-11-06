@@ -1,0 +1,8 @@
+ra/arm/CMSIS-NN/Source/FullyConnectedFunctions/arm_fully_connected_get_buffer_sizes_s8.o: \
+  ..\ra\arm\CMSIS-NN\Source\FullyConnectedFunctions\arm_fully_connected_get_buffer_sizes_s8.c \
+  C:\Users\Rajarajeswari\e2_studio\work\ruhmi-framework-mcu-release-2025-06-30\application_examples\face_detection\face_detection\ra\arm\CMSIS-NN\Include\arm_nnfunctions.h \
+  C:\Users\Rajarajeswari\e2_studio\work\ruhmi-framework-mcu-release-2025-06-30\application_examples\face_detection\face_detection\ra\arm\CMSIS-NN\Include\arm_nn_math_types.h \
+  C:\Users\Rajarajeswari\e2_studio\work\ruhmi-framework-mcu-release-2025-06-30\application_examples\face_detection\face_detection\ra\arm\CMSIS-NN\Include\arm_nn_types.h
+C:\Users\Rajarajeswari\e2_studio\work\ruhmi-framework-mcu-release-2025-06-30\application_examples\face_detection\face_detection\ra\arm\CMSIS-NN\Include\arm_nnfunctions.h:
+C:\Users\Rajarajeswari\e2_studio\work\ruhmi-framework-mcu-release-2025-06-30\application_examples\face_detection\face_detection\ra\arm\CMSIS-NN\Include\arm_nn_math_types.h:
+C:\Users\Rajarajeswari\e2_studio\work\ruhmi-framework-mcu-release-2025-06-30\application_examples\face_detection\face_detection\ra\arm\CMSIS-NN\Include\arm_nn_types.h:

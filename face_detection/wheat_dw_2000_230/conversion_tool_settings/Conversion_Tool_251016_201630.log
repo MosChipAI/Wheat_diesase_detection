@@ -1,0 +1,137 @@
+CMD:[C:/Users/Engineer/work/.metadata/.plugins/com.renesas.ai.translator/py.bat C:/Users/Engineer/work/ruhmi-framework-mcu-release-2025-06-30/application_examples/face_detection/face_detection/.settings/.plugin/com.renesas.ai.translator/drpai_tvm_plug_eng/cli.py comm get_model_info --framework tflite --input_model C:\Users\Engineer.SRIKRISHNA\Downloads\model_epoch230.tflite --output_shape_dict_jsonpath C:/Users/Engineer/work/ruhmi-framework-mcu-release-2025-06-30/application_examples/face_detection/face_detection/wheat_dw_2000_230/conversion_tool_settings/model_epoch230.tflite_input_shape.json --output_model_info_jsonpath C:/Users/Engineer/work/ruhmi-framework-mcu-release-2025-06-30/application_examples/face_detection/face_detection/wheat_dw_2000_230/conversion_tool_settings/model_epoch230.tflite_model_info.json --accelerator_type ethos-u55 ]
+2025-10-16 20:16:18,282 [INFO] (environment_check.py #245, exec_environment_check): Execute environment check ...
+2025-10-16 20:16:18,748 [DEBUG] (__init__.py #342, wrapper): matplotlib data path: C:\Users\Engineer\work\.venv\lib\site-packages\matplotlib\mpl-data
+2025-10-16 20:16:18,756 [DEBUG] (__init__.py #342, wrapper): CONFIGDIR=C:\Users\Engineer.SRIKRISHNA\.matplotlib
+2025-10-16 20:16:18,758 [DEBUG] (__init__.py #1560, <module>): interactive is False
+2025-10-16 20:16:18,758 [DEBUG] (__init__.py #1561, <module>): platform is win32
+2025-10-16 20:16:18,840 [DEBUG] (__init__.py #342, wrapper): CACHEDIR=C:\Users\Engineer.SRIKRISHNA\.matplotlib
+2025-10-16 20:16:18,844 [DEBUG] (font_manager.py #1635, _load_fontmanager): Using fontManager instance from C:\Users\Engineer.SRIKRISHNA\.matplotlib\fontlist-v390.json
+2025-10-16 20:16:19,725 [INFO] (environment_check.py #189, _check_python_deps_for_windows): mera version 2.4.0+pkg.179 released on 2025-06-20
+2025-10-16 20:16:19,739 [INFO] (environment_check.py #175, _check_python_package_and_version): 'mera' version 2.4.0+pkg.179 is installed.
+2025-10-16 20:16:19,741 [INFO] (environment_check.py #175, _check_python_package_and_version): 'ethos-u-vela' version 4.2.0 is installed.
+2025-10-16 20:16:19,743 [INFO] (environment_check.py #175, _check_python_package_and_version): 'tflite' version 2.18.0 is installed.
+2025-10-16 20:16:19,745 [INFO] (environment_check.py #175, _check_python_package_and_version): 'onnx' version 1.17.0 is installed.
+2025-10-16 20:16:19,747 [INFO] (environment_check.py #175, _check_python_package_and_version): 'typing_extensions' version 4.5.0 is installed.
+2025-10-16 20:16:19,793 [INFO] (get_model_info.py #468, main): [Parsing input model node start...]
+2025-10-16 20:16:19,793 [INFO] (get_model_info.py #379, make_shape_dict_from_model): Make shape_dict from model.
+2025-10-16 20:16:20,004 [INFO] (get_model_info.py #355, get_tflite_shape_dict): tflite_shape_dict: {'serving_default_input1:0': (1, 192, 192, 1)}
+2025-10-16 20:16:20,004 [INFO] (get_model_info.py #361, get_tflite_shape_dict): shape_dict: {'serving_default_input1:0': [1, 192, 192, 1]}
+2025-10-16 20:16:21,454 [DEBUG] (tpu_cluster_resolver.py #32, <module>): Falling back to TensorFlow client; we recommended you install the Cloud TPU client directly with pip install cloud-tpu-client.
+2025-10-16 20:16:21,751 [DEBUG] (__init__.py #47, <module>): Creating converter from 7 to 5
+2025-10-16 20:16:21,751 [DEBUG] (__init__.py #47, <module>): Creating converter from 5 to 7
+2025-10-16 20:16:21,751 [DEBUG] (__init__.py #47, <module>): Creating converter from 7 to 5
+2025-10-16 20:16:21,751 [DEBUG] (__init__.py #47, <module>): Creating converter from 5 to 7
+INFO: Created TensorFlow Lite XNNPACK delegate for CPU.
+2025-10-16 20:16:23,196 [INFO] (get_model_info.py #217, is_tflite_quantized): === Input Details ===
+2025-10-16 20:16:23,196 [INFO] (get_model_info.py #219, is_tflite_quantized): Input tensor 0:
+2025-10-16 20:16:23,196 [INFO] (get_model_info.py #220, is_tflite_quantized):   name: serving_default_input1:0
+2025-10-16 20:16:23,196 [INFO] (get_model_info.py #221, is_tflite_quantized):   index: 0
+2025-10-16 20:16:23,196 [INFO] (get_model_info.py #222, is_tflite_quantized):   shape: [  1 192 192   1]
+2025-10-16 20:16:23,197 [INFO] (get_model_info.py #223, is_tflite_quantized):   dtype: <class 'numpy.float32'>
+2025-10-16 20:16:23,197 [INFO] (get_model_info.py #225, is_tflite_quantized):   quantization (deprecated)_soon): (0.0, 0)
+2025-10-16 20:16:23,197 [INFO] (get_model_info.py #226, is_tflite_quantized):   quantization_parameters: {'scales': array([], dtype=float32), 'zero_points': array([], dtype=int32), 'quantized_dimension': 0}
+2025-10-16 20:16:23,197 [INFO] (get_model_info.py #227, is_tflite_quantized):   sparsity_parameters: {}
+2025-10-16 20:16:23,197 [INFO] (get_model_info.py #229, is_tflite_quantized): === Output Details ===
+2025-10-16 20:16:23,197 [INFO] (get_model_info.py #231, is_tflite_quantized): Output tensor 0:
+2025-10-16 20:16:23,197 [INFO] (get_model_info.py #232, is_tflite_quantized):   name: StatefulPartitionedCall:0
+2025-10-16 20:16:23,197 [INFO] (get_model_info.py #233, is_tflite_quantized):   index: 60
+2025-10-16 20:16:23,197 [INFO] (get_model_info.py #234, is_tflite_quantized):   shape: [ 1 12 12 30]
+2025-10-16 20:16:23,197 [INFO] (get_model_info.py #235, is_tflite_quantized):   dtype: <class 'numpy.float32'>
+2025-10-16 20:16:23,197 [INFO] (get_model_info.py #237, is_tflite_quantized):   quantization (deprecated_soon): (0.0, 0)
+2025-10-16 20:16:23,197 [INFO] (get_model_info.py #238, is_tflite_quantized):   quantization_parameters: {'scales': array([], dtype=float32), 'zero_points': array([], dtype=int32), 'quantized_dimension': 0}
+2025-10-16 20:16:23,197 [INFO] (get_model_info.py #239, is_tflite_quantized):   sparsity_parameters: {}
+2025-10-16 20:16:23,197 [INFO] (get_model_info.py #231, is_tflite_quantized): Output tensor 1:
+2025-10-16 20:16:23,197 [INFO] (get_model_info.py #232, is_tflite_quantized):   name: StatefulPartitionedCall:1
+2025-10-16 20:16:23,198 [INFO] (get_model_info.py #233, is_tflite_quantized):   index: 61
+2025-10-16 20:16:23,198 [INFO] (get_model_info.py #234, is_tflite_quantized):   shape: [ 1  6  6 30]
+2025-10-16 20:16:23,198 [INFO] (get_model_info.py #235, is_tflite_quantized):   dtype: <class 'numpy.float32'>
+2025-10-16 20:16:23,198 [INFO] (get_model_info.py #237, is_tflite_quantized):   quantization (deprecated_soon): (0.0, 0)
+2025-10-16 20:16:23,198 [INFO] (get_model_info.py #238, is_tflite_quantized):   quantization_parameters: {'scales': array([], dtype=float32), 'zero_points': array([], dtype=int32), 'quantized_dimension': 0}
+2025-10-16 20:16:23,198 [INFO] (get_model_info.py #239, is_tflite_quantized):   sparsity_parameters: {}
+2025-10-16 20:16:23,199 [INFO] (get_model_info.py #449, write_dict2json): Write dictionary to json file.
+2025-10-16 20:16:23,201 [INFO] (get_model_info.py #449, write_dict2json): Write dictionary to json file.
+2025-10-16 20:16:23,205 [INFO] (get_model_info.py #482, main): [Parsing input model node finished]
+Variable container does not have anything...
+[INFO] Success to execute the command
+CMD:[C:/Users/Engineer/work/.metadata/.plugins/com.renesas.ai.translator/py.bat C:/Users/Engineer/work/ruhmi-framework-mcu-release-2025-06-30/application_examples/face_detection/face_detection/.settings/.plugin/com.renesas.ai.translator/drpai_tvm_plug_eng/cli.py rumi quantize --framework tflite --input_model C:\Users\Engineer.SRIKRISHNA\Downloads\model_epoch230.tflite --output_dir C:/Users/Engineer/work/ruhmi-framework-mcu-release-2025-06-30/application_examples/face_detection/face_detection/wheat_dw_2000_230/quantized --quant_config_json C:/Users/Engineer/work/ruhmi-framework-mcu-release-2025-06-30/application_examples/face_detection/face_detection/wheat_dw_2000_230/conversion_tool_settings/model_epoch230.tflite_quant_config.json --shape_dict_json C:/Users/Engineer/work/ruhmi-framework-mcu-release-2025-06-30/application_examples/face_detection/face_detection/wheat_dw_2000_230/conversion_tool_settings/model_epoch230.tflite_input_shape.json ]
+2025-10-16 20:16:27,119 [INFO] (environment_check.py #245, exec_environment_check): Execute environment check ...
+2025-10-16 20:16:27,493 [DEBUG] (__init__.py #342, wrapper): matplotlib data path: C:\Users\Engineer\work\.venv\lib\site-packages\matplotlib\mpl-data
+2025-10-16 20:16:27,502 [DEBUG] (__init__.py #342, wrapper): CONFIGDIR=C:\Users\Engineer.SRIKRISHNA\.matplotlib
+2025-10-16 20:16:27,505 [DEBUG] (__init__.py #1560, <module>): interactive is False
+2025-10-16 20:16:27,505 [DEBUG] (__init__.py #1561, <module>): platform is win32
+2025-10-16 20:16:27,581 [DEBUG] (__init__.py #342, wrapper): CACHEDIR=C:\Users\Engineer.SRIKRISHNA\.matplotlib
+2025-10-16 20:16:27,585 [DEBUG] (font_manager.py #1635, _load_fontmanager): Using fontManager instance from C:\Users\Engineer.SRIKRISHNA\.matplotlib\fontlist-v390.json
+2025-10-16 20:16:28,394 [INFO] (environment_check.py #189, _check_python_deps_for_windows): mera version 2.4.0+pkg.179 released on 2025-06-20
+2025-10-16 20:16:28,405 [INFO] (environment_check.py #175, _check_python_package_and_version): 'mera' version 2.4.0+pkg.179 is installed.
+2025-10-16 20:16:28,407 [INFO] (environment_check.py #175, _check_python_package_and_version): 'ethos-u-vela' version 4.2.0 is installed.
+2025-10-16 20:16:28,408 [INFO] (environment_check.py #175, _check_python_package_and_version): 'tflite' version 2.18.0 is installed.
+2025-10-16 20:16:28,410 [INFO] (environment_check.py #175, _check_python_package_and_version): 'onnx' version 1.17.0 is installed.
+2025-10-16 20:16:28,412 [INFO] (environment_check.py #175, _check_python_package_and_version): 'typing_extensions' version 4.5.0 is installed.
+2025-10-16 20:16:28,421 [INFO] (quantize_model.py #456, main): Arguments: Namespace(framework='tflite', input_model='C:\\Users\\Engineer.SRIKRISHNA\\Downloads\\model_epoch230.tflite', output_dir='C:/Users/Engineer/work/ruhmi-framework-mcu-release-2025-06-30/application_examples/face_detection/face_detection/wheat_dw_2000_230/quantized', quant_config_json='C:/Users/Engineer/work/ruhmi-framework-mcu-release-2025-06-30/application_examples/face_detection/face_detection/wheat_dw_2000_230/conversion_tool_settings/model_epoch230.tflite_quant_config.json', shape_dict_json='C:/Users/Engineer/work/ruhmi-framework-mcu-release-2025-06-30/application_examples/face_detection/face_detection/wheat_dw_2000_230/conversion_tool_settings/model_epoch230.tflite_input_shape.json')
+Variable container does not have anything...
+2025-10-16 20:16:28,422 [INFO] (quantize_model.py #476, main): Using Device Platform: ALT2
+2025-10-16 20:16:28,422 [INFO] (quantize_model.py #385, quantize): Running MERA quantization ...
+2025-10-16 20:16:28,425 [DEBUG] (deploy_project.py #174, pushd): (pushd) Running in model
+2025-10-16 20:16:28,428 [DEBUG] (utils.py #21, cmd): Running command 'C:\Users\Engineer\work\.venv\Lib\site-packages\mera\bin_utils\fe_tflite_cli --io_desc_input C:\Users\Engineer.SRIKRISHNA\Downloads\model_epoch230.tflite --io_desc_result C:\Users\ENGINE~1.SRI\AppData\Local\Temp\tmp0u0lbpcz\tempfile'
+2025-10-16 20:16:29,285 [DEBUG] (deploy_project.py #147, save_artifact): Saved json artifact 'input_desc.json' into C:\Users\Engineer\work\ruhmi-framework-mcu-release-2025-06-30\application_examples\face_detection\face_detection\wheat_dw_2000_230\quantized\model
+2025-10-16 20:16:29,286 [DEBUG] (deploy_project.py #181, popd): (popd) cwd is now C:\Users\Engineer\work\ruhmi-framework-mcu-release-2025-06-30\application_examples\face_detection\face_detection\wheat_dw_2000_230\quantized
+2025-10-16 20:16:29,287 [INFO] (quantize_model.py #86, generate_random_data): Generate sample images with npy extension to temp_dir='C:\\Users\\ENGINE~1.SRI\\AppData\\Local\\Temp\\tmp8vnfk9bg'...
+2025-10-16 20:16:29,307 [INFO] (quantize_model.py #153, glob_calibration_data_file): Calibration data size: 5
+2025-10-16 20:16:29,309 [INFO] (quantize_model.py #163, glob_calibration_data_file): Updated: {'skip_preprocess': 'False', 'num_calibrate_samples': 5, 'calibrate_method': 'MinMax', 'percentile_value': 99.999, 'quant_options': '', 'drp_compiler_version': '100', 'cpu_data_type': 'float16', 'nodes': [{'name': 'serving_default_input1:0', 'calibrate_sample_dir': 'C:\\Users\\ENGINE~1.SRI\\AppData\\Local\\Temp\\tmp8vnfk9bg', 'mean': [0.0], 'std': [1.0], 'file_list': array([WindowsPath('C:/Users/ENGINE~1.SRI/AppData/Local/Temp/tmp8vnfk9bg/rand0.npy'),
+       WindowsPath('C:/Users/ENGINE~1.SRI/AppData/Local/Temp/tmp8vnfk9bg/rand3.npy'),
+       WindowsPath('C:/Users/ENGINE~1.SRI/AppData/Local/Temp/tmp8vnfk9bg/rand4.npy'),
+       WindowsPath('C:/Users/ENGINE~1.SRI/AppData/Local/Temp/tmp8vnfk9bg/rand1.npy'),
+       WindowsPath('C:/Users/ENGINE~1.SRI/AppData/Local/Temp/tmp8vnfk9bg/rand2.npy')],
+      dtype=object)}], 'node': [{'name': 'serving_default_input1:0', 'calibrate_sample_dir': 'C:\\Users\\ENGINE~1.SRI\\AppData\\Local\\Temp\\tmp8vnfk9bg', 'mean': [0.0], 'std': [1.0], 'file_list': array([WindowsPath('C:/Users/ENGINE~1.SRI/AppData/Local/Temp/tmp8vnfk9bg/rand0.npy'),
+       WindowsPath('C:/Users/ENGINE~1.SRI/AppData/Local/Temp/tmp8vnfk9bg/rand3.npy'),
+       WindowsPath('C:/Users/ENGINE~1.SRI/AppData/Local/Temp/tmp8vnfk9bg/rand4.npy'),
+       WindowsPath('C:/Users/ENGINE~1.SRI/AppData/Local/Temp/tmp8vnfk9bg/rand1.npy'),
+       WindowsPath('C:/Users/ENGINE~1.SRI/AppData/Local/Temp/tmp8vnfk9bg/rand2.npy')],
+      dtype=object)}]}
+2025-10-16 20:16:29,309 [INFO] (quantize_model.py #195, read_calibration_data): Load C:\Users\ENGINE~1.SRI\AppData\Local\Temp\tmp8vnfk9bg\rand0.npy...
+2025-10-16 20:16:29,309 [WARNING] (quantize_model.py #199, read_calibration_data): No preprocessing functions are applied to this file: C:\Users\ENGINE~1.SRI\AppData\Local\Temp\tmp8vnfk9bg\rand0.npy
+2025-10-16 20:16:29,311 [INFO] (quantize_model.py #195, read_calibration_data): Load C:\Users\ENGINE~1.SRI\AppData\Local\Temp\tmp8vnfk9bg\rand3.npy...
+2025-10-16 20:16:29,312 [WARNING] (quantize_model.py #199, read_calibration_data): No preprocessing functions are applied to this file: C:\Users\ENGINE~1.SRI\AppData\Local\Temp\tmp8vnfk9bg\rand3.npy
+2025-10-16 20:16:29,313 [INFO] (quantize_model.py #195, read_calibration_data): Load C:\Users\ENGINE~1.SRI\AppData\Local\Temp\tmp8vnfk9bg\rand4.npy...
+2025-10-16 20:16:29,313 [WARNING] (quantize_model.py #199, read_calibration_data): No preprocessing functions are applied to this file: C:\Users\ENGINE~1.SRI\AppData\Local\Temp\tmp8vnfk9bg\rand4.npy
+2025-10-16 20:16:29,314 [INFO] (quantize_model.py #195, read_calibration_data): Load C:\Users\ENGINE~1.SRI\AppData\Local\Temp\tmp8vnfk9bg\rand1.npy...
+2025-10-16 20:16:29,314 [WARNING] (quantize_model.py #199, read_calibration_data): No preprocessing functions are applied to this file: C:\Users\ENGINE~1.SRI\AppData\Local\Temp\tmp8vnfk9bg\rand1.npy
+2025-10-16 20:16:29,314 [INFO] (quantize_model.py #195, read_calibration_data): Load C:\Users\ENGINE~1.SRI\AppData\Local\Temp\tmp8vnfk9bg\rand2.npy...
+2025-10-16 20:16:29,314 [WARNING] (quantize_model.py #199, read_calibration_data): No preprocessing functions are applied to this file: C:\Users\ENGINE~1.SRI\AppData\Local\Temp\tmp8vnfk9bg\rand2.npy
+2025-10-16 20:16:29,316 [INFO] (deploy.py #236, deploy):  *** mera v2.4.0+pkg.179 ***
+2025-10-16 20:16:29,316 [INFO] (deploy.py #237, deploy): Starting deployment of model 'model_epoch230'...
+2025-10-16 20:16:29,316 [DEBUG] (deploy_project.py #174, pushd): (pushd) Running in build
+2025-10-16 20:16:29,316 [DEBUG] (deploy_project.py #174, pushd): (pushd) Running in MERAInterpreter
+2025-10-16 20:16:29,321 [DEBUG] (deploy_project.py #147, save_artifact): Saved json artifact 'deploy_cfg.json' into C:\Users\Engineer\work\ruhmi-framework-mcu-release-2025-06-30\application_examples\face_detection\face_detection\wheat_dw_2000_230\quantized\build\MERAInterpreter
+2025-10-16 20:16:29,321 [DEBUG] (utils.py #21, cmd): Running command 'C:\Users\Engineer\work\.venv\Lib\site-packages\mera\bin_utils\fe_tflite_cli C:\Users\Engineer\work\ruhmi-framework-mcu-release-2025-06-30\application_examples\face_detection\face_detection\wheat_dw_2000_230\quantized\build\MERAInterpreter\deploy_cfg.json'
+2025-10-16 20:16:29,553 [DEBUG] (deploy_project.py #147, save_artifact): Saved json artifact 'qtz_conf.json' into C:\Users\Engineer\work\ruhmi-framework-mcu-release-2025-06-30\application_examples\face_detection\face_detection\wheat_dw_2000_230\quantized\build\MERAInterpreter
+[2025-10-16 20:16:29.571] [info] Setting up observers
+[2025-10-16 20:16:29.571] [info] Quantizer Ready
+2025-10-16 20:16:29,571 [INFO] (mera_quantizer.py #618, __init__): Model ready for quantization
+2025-10-16 20:16:29,571 [INFO] (mera_quantizer.py #678, __run_samples_core): Running model calibration with 5 samples ...
+[2025-10-16 20:16:29.451] [info] Loading and converting TFLite model ... 
+[2025-10-16 20:16:29.452] [info] TFLite Model Version: 3
+[2025-10-16 20:16:29.481] [info] Converting to canonical ...
+[2025-10-16 20:16:29.524] [info] Converting to target IR ...
+
+Running calibration:   0%|[33m                                               [0m| 0/5 [00:00<?,? samples/s][0m
+Running calibration:  80%|[33m###############################2       [0m| 4/5 [00:00<00:00,31.62 samples/s][0m
+Running calibration: 100%|[33m#######################################[0m| 5/5 [00:00<00:00,32.38 samples/s][0m
+[2025-10-16 20:16:29.788] [info] All recipes applied successfully
+[2025-10-16 20:16:29.789] [info] All nodes checked and transformed
+2025-10-16 20:16:29,836 [INFO] (quantize_model.py #485, main): SUCCESS, saved at C:\Users\Engineer\work\ruhmi-framework-mcu-release-2025-06-30\application_examples\face_detection\face_detection\wheat_dw_2000_230\quantized\model.mera
+Model param post-quantization report:
+  Original size:    169.6KB (42.4K params)
+  Transformed size: 41.9KB (39.2K params)
+  Not transformed size: 12.7KB (3.2K)
+  Transform ratio: 3.74
+╒═══════════════════╤═════════════╤═════════════╕
+│ Node Class        │ # Int8      │ # Float32   │
+╞═══════════════════╪═════════════╪═════════════╡
+│ TFLiteQConv2dBias │ 20 (41.9KB) │ 0           │
+│ Var               │ 0           │ 1           │
+│ TFLiteMaxPool     │ 1           │ 0           │
+│ TFLiteRelu        │ 18          │ 0           │
+│ TOTAL             │ 39 (41.9KB) │ 1 (0.0B)    │
+╘═══════════════════╧═════════════╧═════════════╛
+[INFO] Success to execute the command

@@ -1,0 +1,81 @@
+CMD:[C:/Users/Rajarajeswari/e2_studio/work/.metadata/.plugins/com.renesas.ai.translator/py.bat C:/Users/Rajarajeswari/e2_studio/work/ruhmi-framework-mcu-release-2025-06-30/application_examples/face_detection/face_detection/.settings/.plugin/com.renesas.ai.translator/drpai_tvm_plug_eng/cli.py rumi deploy --framework quantized --input_model C:/Users/Rajarajeswari/e2_studio/work/ruhmi-framework-mcu-release-2025-06-30/application_examples/face_detection/face_detection/last1/quantized/model.mera --output_dir C:/Users/Rajarajeswari/e2_studio/work/ruhmi-framework-mcu-release-2025-06-30/application_examples/face_detection/face_detection/last1/converted --optimization_mode 1 --memory_mode 1 --mera_options  --vela_options  --shape_dict_json C:/Users/Rajarajeswari/e2_studio/work/ruhmi-framework-mcu-release-2025-06-30/application_examples/face_detection/face_detection/last1/conversion_tool_settings/100_bestmodel.tflite_input_shape.json ]
+2025-10-28 19:42:26,061 [INFO] (environment_check.py #245, exec_environment_check): Execute environment check ...
+2025-10-28 19:42:26,299 [DEBUG] (__init__.py #342, wrapper): matplotlib data path: C:\Users\Rajarajeswari\work\.venv\lib\site-packages\matplotlib\mpl-data
+2025-10-28 19:42:26,305 [DEBUG] (__init__.py #342, wrapper): CONFIGDIR=C:\Users\Rajarajeswari\.matplotlib
+2025-10-28 19:42:26,305 [DEBUG] (__init__.py #1557, <module>): interactive is False
+2025-10-28 19:42:26,305 [DEBUG] (__init__.py #1558, <module>): platform is win32
+2025-10-28 19:42:26,361 [DEBUG] (__init__.py #342, wrapper): CACHEDIR=C:\Users\Rajarajeswari\.matplotlib
+2025-10-28 19:42:26,364 [DEBUG] (font_manager.py #1635, _load_fontmanager): Using fontManager instance from C:\Users\Rajarajeswari\.matplotlib\fontlist-v390.json
+2025-10-28 19:42:26,956 [INFO] (environment_check.py #189, _check_python_deps_for_windows): mera version 2.4.0+pkg.179 released on 2025-06-20
+2025-10-28 19:42:26,965 [INFO] (environment_check.py #175, _check_python_package_and_version): 'mera' version 2.4.0+pkg.179 is installed.
+2025-10-28 19:42:26,966 [INFO] (environment_check.py #175, _check_python_package_and_version): 'ethos-u-vela' version 4.2.0 is installed.
+2025-10-28 19:42:26,967 [INFO] (environment_check.py #175, _check_python_package_and_version): 'tflite' version 2.18.0 is installed.
+2025-10-28 19:42:26,968 [INFO] (environment_check.py #175, _check_python_package_and_version): 'onnx' version 1.17.0 is installed.
+2025-10-28 19:42:26,969 [INFO] (environment_check.py #175, _check_python_package_and_version): 'typing_extensions' version 4.5.0 is installed.
+2025-10-28 19:42:26,975 [INFO] (deploy_model.py #325, main): Arguments: Namespace(framework='quantized', input_model='C:/Users/Rajarajeswari/e2_studio/work/ruhmi-framework-mcu-release-2025-06-30/application_examples/face_detection/face_detection/last1/quantized/model.mera', output_dir='C:/Users/Rajarajeswari/e2_studio/work/ruhmi-framework-mcu-release-2025-06-30/application_examples/face_detection/face_detection/last1/converted', shape_dict_json='C:/Users/Rajarajeswari/e2_studio/work/ruhmi-framework-mcu-release-2025-06-30/application_examples/face_detection/face_detection/last1/conversion_tool_settings/100_bestmodel.tflite_input_shape.json', optimization_mode=1, memory_mode=1, use_only_cpu=False, weight_loc=0, ethos_configuration_filepath=None, mera_options='', vela_options='')
+2025-10-28 19:42:26,975 [INFO] (deploy_model.py #326, main): Mera options: Namespace(target='mcu', enable_ospi=False, enable_ref_data=True, suffix='', use_x86=False, args=[])
+2025-10-28 19:42:26,975 [INFO] (deploy_model.py #327, main): Vela options: Namespace(sys_config='RA8P1', accel_config='ethos-u55-256', verbose_all=False, args=[])
+2025-10-28 19:42:26,975 [WARNING] (deploy_model.py #249, _validate_args): enable_ref_data can only be specified when using .tflite models. Therefore forcing enable_ref_data to False.
+Variable container does not have anything...
+2025-10-28 19:42:26,976 [INFO] (deploy_model.py #351, main): Targeting MCU on ALT2 
+2025-10-28 19:42:26,976 [INFO] (deploy_model.py #286, compile_mera): 
+Deploying MERA model ...
+2025-10-28 19:42:26,980 [DEBUG] (deploy_project.py #174, pushd): (pushd) Running in model
+2025-10-28 19:42:26,994 [DEBUG] (deploy_project.py #147, save_artifact): Saved json artifact 'input_desc.json' into C:\Users\Rajarajeswari\e2_studio\work\ruhmi-framework-mcu-release-2025-06-30\application_examples\face_detection\face_detection\last1\converted\model
+2025-10-28 19:42:26,994 [DEBUG] (deploy_project.py #181, popd): (popd) cwd is now C:\Users\Rajarajeswari\e2_studio\work\ruhmi-framework-mcu-release-2025-06-30\application_examples\face_detection\face_detection\last1\converted
+2025-10-28 19:42:26,994 [INFO] (deploy.py #236, deploy):  *** mera v2.4.0+pkg.179 ***
+2025-10-28 19:42:26,994 [INFO] (deploy.py #237, deploy): Starting deployment of model 'model'...
+2025-10-28 19:42:26,994 [DEBUG] (deploy_project.py #174, pushd): (pushd) Running in build
+2025-10-28 19:42:26,995 [DEBUG] (deploy_project.py #174, pushd): (pushd) Running in MCU
+2025-10-28 19:42:26,998 [DEBUG] (deploy_project.py #147, save_artifact): Saved json artifact 'deploy_cfg.json' into C:\Users\Rajarajeswari\e2_studio\work\ruhmi-framework-mcu-release-2025-06-30\application_examples\face_detection\face_detection\last1\converted\build\MCU
+2025-10-28 19:42:26,999 [DEBUG] (utils.py #21, cmd): Running command 'C:\Users\Rajarajeswari\work\.venv\Lib\site-packages\mera\bin_utils\fe_meraqtz_cli C:\Users\Rajarajeswari\e2_studio\work\ruhmi-framework-mcu-release-2025-06-30\application_examples\face_detection\face_detection\last1\converted\build\MCU\deploy_cfg.json'
+2025-10-28 19:42:27,267 [DEBUG] (utils.py #21, cmd): Running command 'C:\Users\Rajarajeswari\work\.venv\Lib\site-packages\mera\bin_utils\ccodegen\c_codegen C:\Users\Rajarajeswari\e2_studio\work\ruhmi-framework-mcu-release-2025-06-30\application_examples\face_detection\face_detection\last1\converted\build\MCU\compilation\sub_0000__CPU_C_CODEGEN\model.merair C:\Users\Rajarajeswari\work\.venv\Lib\site-packages\mera\bin_utils\ccodegen\templates C:\Users\Rajarajeswari\work\.venv\Lib\site-packages\mera\bin_utils\ccodegen\kernel_library sub_0000 C:\Users\Rajarajeswari\e2_studio\work\ruhmi-framework-mcu-release-2025-06-30\application_examples\face_detection\face_detection\last1\converted\build\MCU\compilation\src flash '
+2025-10-28 19:42:27,351 [DEBUG] (utils.py #21, cmd): Running command 'C:\Users\Rajarajeswari\work\.venv\Lib\site-packages\mera\bin_utils\ccodegen\c_codegen C:\Users\Rajarajeswari\e2_studio\work\ruhmi-framework-mcu-release-2025-06-30\application_examples\face_detection\face_detection\last1\converted\build\MCU\compilation\sub_0002__CPU_C_CODEGEN\model.merair C:\Users\Rajarajeswari\work\.venv\Lib\site-packages\mera\bin_utils\ccodegen\templates C:\Users\Rajarajeswari\work\.venv\Lib\site-packages\mera\bin_utils\ccodegen\kernel_library sub_0002 C:\Users\Rajarajeswari\e2_studio\work\ruhmi-framework-mcu-release-2025-06-30\application_examples\face_detection\face_detection\last1\converted\build\MCU\compilation\src flash '
+2025-10-28 19:42:27,428 [DEBUG] (utils.py #21, cmd): Running command 'vela --config C:\Users\Rajarajeswari\work\.venv\Lib\site-packages\mera\bin_utils\ccodegen\system_config.ini --system-config RA8P1 --memory-mode Shared_Sram --accelerator-config ethos-u55-256 --optimise Size --output-dir C:\Users\Rajarajeswari\e2_studio\work\ruhmi-framework-mcu-release-2025-06-30\application_examples\face_detection\face_detection\last1\converted\build\MCU\compilation\sub_0001__ARM_ETHOS_U55_C_CODEGEN  C:\Users\Rajarajeswari\e2_studio\work\ruhmi-framework-mcu-release-2025-06-30\application_examples\face_detection\face_detection\last1\converted\build\MCU\compilation\sub_0001__ARM_ETHOS_U55_C_CODEGEN/model.tflite'
+2025-10-28 19:42:29,179 [DEBUG] (utils.py #21, cmd): Running command 'C:\Users\Rajarajeswari\work\.venv\Lib\site-packages\mera\bin_utils\ccodegen\vela_optimized_to_source C:\Users\Rajarajeswari\e2_studio\work\ruhmi-framework-mcu-release-2025-06-30\application_examples\face_detection\face_detection\last1\converted\build\MCU '
+2025-10-28 19:42:29,361 [INFO] (deploy_model.py #368, main): SUCCESS, saved at C:/Users/Rajarajeswari/e2_studio/work/ruhmi-framework-mcu-release-2025-06-30/application_examples/face_detection/face_detection/last1/converted
+[2025-10-28 19:42:27.049] [info] Loading and converting MERAQtz model ... 
+[2025-10-28 19:42:27.068] [info] Converting to canonical ...
+[2025-10-28 19:42:27.114] [info] Converting to target IR ...
+[2025-10-28 19:42:27.123] [info] Dividing and exporting regions ...
+[2025-10-28 19:42:27.131] [info] Ethos-U support is enabled, matching patterns for target Ethos-U55
+[2025-10-28 19:42:27.217] [info]   [DivideByTarget] Assembled 3 final regions:
+[2025-10-28 19:42:27.217] [info]     + C_CODEGEN = 2 regions.
+[2025-10-28 19:42:27.217] [info]     + ARM_ETHOS_U55 = 1 regions.
+Loaded MERA IR
+Success
+Loaded MERA IR
+Success
+Warning: Input TensorFlow Lite network contains a zero length buffer (index = 0) which is semantically not empty. However, it will be treated as an empty buffer.
+
+Network summary for model
+Accelerator configuration               Ethos_U55_256
+System configuration                            RA8P1
+Memory mode                               Shared_Sram
+Accelerator clock                                 500 MHz
+Design peak SRAM bandwidth                       1.86 GB/s
+Design peak Off-chip Flash bandwidth             1.86 GB/s
+
+Total SRAM used                                280.50 KiB
+Total Off-chip Flash used                      231.20 KiB
+
+CPU operators = 0 (0.0%)
+NPU operators = 30 (100.0%)
+
+Average SRAM bandwidth                           1.81 GB/s
+Input   SRAM bandwidth                          10.18 MB/batch
+Weight  SRAM bandwidth                           0.18 MB/batch
+Output  SRAM bandwidth                           6.60 MB/batch
+Total   SRAM bandwidth                          16.96 MB/batch
+Total   SRAM bandwidth            per input     16.96 MB/inference (batch size 1)
+
+Average Off-chip Flash bandwidth                 0.11 GB/s
+Input   Off-chip Flash bandwidth                 0.00 MB/batch
+Weight  Off-chip Flash bandwidth                 0.99 MB/batch
+Output  Off-chip Flash bandwidth                 0.00 MB/batch
+Total   Off-chip Flash bandwidth                 0.99 MB/batch
+Total   Off-chip Flash bandwidth  per input      0.99 MB/inference (batch size 1)
+
+Neural network macs                          94993920 MACs/batch
+
+[INFO] Success to execute the command
