@@ -1,0 +1,4 @@
+ra/npu/ethos-u-core-software/lib/ethosu_profiler/src/ethosu_profiler.o: \
+  ..\ra\npu\ethos-u-core-software\lib\ethosu_profiler\src\ethosu_profiler.cpp \
+  C:\Users\Rajarajeswari\e2_studio\work\ruhmi-framework-mcu-release-2025-06-30\application_examples\Gopi2\ra\npu\ethos-u-core-software\lib\ethosu_profiler\include\ethosu_profiler.hpp
+C:\Users\Rajarajeswari\e2_studio\work\ruhmi-framework-mcu-release-2025-06-30\application_examples\Gopi2\ra\npu\ethos-u-core-software\lib\ethosu_profiler\include\ethosu_profiler.hpp:

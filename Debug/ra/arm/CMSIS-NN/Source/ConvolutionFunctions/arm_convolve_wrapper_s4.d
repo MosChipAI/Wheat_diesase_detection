@@ -1,0 +1,8 @@
+ra/arm/CMSIS-NN/Source/ConvolutionFunctions/arm_convolve_wrapper_s4.o: \
+  ..\ra\arm\CMSIS-NN\Source\ConvolutionFunctions\arm_convolve_wrapper_s4.c \
+  C:\Users\Rajarajeswari\e2_studio\work\ruhmi-framework-mcu-release-2025-06-30\application_examples\Gopi2\ra\arm\CMSIS-NN\Include\arm_nnfunctions.h \
+  C:\Users\Rajarajeswari\e2_studio\work\ruhmi-framework-mcu-release-2025-06-30\application_examples\Gopi2\ra\arm\CMSIS-NN\Include\arm_nn_math_types.h \
+  C:\Users\Rajarajeswari\e2_studio\work\ruhmi-framework-mcu-release-2025-06-30\application_examples\Gopi2\ra\arm\CMSIS-NN\Include\arm_nn_types.h
+C:\Users\Rajarajeswari\e2_studio\work\ruhmi-framework-mcu-release-2025-06-30\application_examples\Gopi2\ra\arm\CMSIS-NN\Include\arm_nnfunctions.h:
+C:\Users\Rajarajeswari\e2_studio\work\ruhmi-framework-mcu-release-2025-06-30\application_examples\Gopi2\ra\arm\CMSIS-NN\Include\arm_nn_math_types.h:
+C:\Users\Rajarajeswari\e2_studio\work\ruhmi-framework-mcu-release-2025-06-30\application_examples\Gopi2\ra\arm\CMSIS-NN\Include\arm_nn_types.h:
