@@ -73,6 +73,48 @@ DetectorPostProcess::DetectorPostProcess(
  *  for each class based on their probabilities and the specified IoU threshold.
 ***********************************************************************************************************************/
 static int count_track = -1;
+
+
+static int global_track_id_counter = 0;
+// The static map for stable detections from the *last* frame
+static std::map<int, object_detection::DetectionResult> lastStableDetections;
+
+// ASSUMING object_detection::DetectionResult has members m_x0 (top-left x), m_y0 (top-left y), m_w (width), m_h (height)
+float calculateIoU(const object_detection::DetectionResult& a, const object_detection::DetectionResult& b)
+{
+    // Determine the coordinates of the intersection rectangle
+    float xA = std::max(a.m_x0, b.m_x0);
+    float yA = std::max(a.m_y0, b.m_y0);
+    float xB = std::min(a.m_x0 + a.m_w, b.m_x0 + b.m_w);
+    float yB = std::min(a.m_y0 + a.m_h, b.m_y0 + b.m_h);
+
+    // Compute the area of intersection
+    float interWidth = xB - xA;
+    float interHeight = yB - yA;
+
+    // Check for non-overlap
+    if (interWidth <= 0 || interHeight <= 0) {
+        return 0.0f;
+    }
+
+    float intersectionArea = interWidth * interHeight;
+
+    // Compute the area of both the prediction and ground-truth rectangles
+    float boxAArea = a.m_w * a.m_h;
+    float boxBArea = b.m_w * b.m_h;
+
+    // Compute the area of union (Area A + Area B - Intersection Area)
+    float unionArea = boxAArea + boxBArea - intersectionArea;
+
+    // IoU = Intersection Area / Union Area
+    return intersectionArea / (unionArea + 1e-6f); // Add epsilon to prevent division by zero
+}
+
+// Add this structure definition near your existing object_detection structures
+struct StabilizedDetection : public object_detection::DetectionResult {
+    int m_age = 0; // Number of consecutive frames this track has been seen
+};
+
 bool DetectorPostProcess::DoPostProcess()
 {
     /* Start postprocessing */
@@ -80,84 +122,217 @@ bool DetectorPostProcess::DoPostProcess()
     int originalImageHeight = m_postProcessParams.originalImageSize;
 
     std::forward_list<image::Detection> detections;
+    // Get new detections from the network
     GetNetworkBoxes(this->m_net, originalImageWidth, originalImageHeight, m_postProcessParams.threshold, detections);
-    static std::map<int, object_detection::DetectionResult> lastStableDetections;
 
-    count_track++;
     /* Do nms */
     CalculateNMS(detections, this->m_net.numClasses, this->m_postProcessParams.nms);
 
+    // --- TRACKING/ASSOCIATION PARAMETERS (Adjust these for desired stability) ---
+    const float ASSOCIATION_IOU_THRESHOLD = 0.7f; // IoU threshold to consider a match
+    const float SMOOTHING_FACTOR = 0.9f;        // 0.0=no smoothing, 1.0=full smoothing
+    const float CONFIDENCE_THRESHOLD = 0.7f;      // Minimum confidence to consider a new detection
 
-    float min_box_w = 0.25f * originalImageWidth;   // minimum width: 2% of image width
-    float min_box_h = 0.25f * originalImageHeight;  // minimum height: 2% of image height
-    float max_box_w = 0.9f * originalImageWidth;    // max width
+    // Filter parameters (remain the same)
+    float min_box_w = 0.25f * originalImageWidth;
+    float min_box_h = 0.25f * originalImageHeight;
+    float max_box_w = 0.9f * originalImageWidth;
     float max_box_h = 0.9f * originalImageHeight;
 
+    // Temporary storage for the stable detections found in *this* frame
+    std::map<int, object_detection::DetectionResult> currentStableDetections;
+
+    // A list to hold the final *output* detections for this frame
+    std::vector<object_detection::DetectionResult> currentFrameOutput;
+
+    // --- Clear output from previous frame (important) ---
+    this->m_results.clear();
+
     for (auto& it: detections) {
-    float xMin = it.bbox.x - it.bbox.w / 2.0f;
-    float xMax = it.bbox.x + it.bbox.w / 2.0f;
-    float yMin = it.bbox.y - it.bbox.h / 2.0f;
-    float yMax = it.bbox.y + it.bbox.h / 2.0f;
+        // ... (Bounding box calculations and filtering remain the same) ...
+        float xMin = it.bbox.x - it.bbox.w / 2.0f;
+        float xMax = it.bbox.x + it.bbox.w / 2.0f;
+        float yMin = it.bbox.y - it.bbox.h / 2.0f;
+        float yMax = it.bbox.y + it.bbox.h / 2.0f;
 
-    xMin = std::max(0.0f, xMin);
-    yMin = std::max(0.0f, yMin);
-    xMax = std::min((float)originalImageWidth, xMax);
-    yMax = std::min((float)originalImageHeight, yMax);
+        xMin = std::max(0.0f, xMin);
+        yMin = std::max(0.0f, yMin);
+        xMax = std::min((float)originalImageWidth, xMax);
+        yMax = std::min((float)originalImageHeight, yMax);
 
-    float boxWidth  = xMax - xMin;
-    float boxHeight = yMax - yMin;
+        float boxWidth  = xMax - xMin;
+        float boxHeight = yMax - yMin;
 
-    float aspect = boxWidth / (boxHeight + 1e-6f); // avoid divide by zero
+        float aspect = boxWidth / (boxHeight + 1e-6f);
 
+        // ---- FILTERS ----
+        if (boxWidth  < min_box_w || boxHeight < min_box_h) continue;
+        if (boxWidth  > max_box_w || boxHeight > max_box_h) continue;
+        if (aspect < 0.1f || aspect > 10.0f) continue;
 
-    // pick class with max probability
-    float max_prob = 0.0f;
-    int max_class = -1;
-    for (int j = 0; j < this->m_net.numClasses; ++j) {
-        if (it.prob[j] > max_prob) {
-            max_prob = it.prob[j];
-            max_class = j;
+        // pick class with max probability
+        float max_prob = 0.0f;
+        int max_class = -1;
+        for (int j = 0; j < this->m_net.numClasses; ++j) {
+            if (it.prob[j] > max_prob) {
+                max_prob = it.prob[j];
+                max_class = j;
+            }
+        }
+
+        // Apply final confidence threshold
+        if (max_class >= 0 && max_prob > CONFIDENCE_THRESHOLD) {
+            object_detection::DetectionResult tmpResult = {};
+            tmpResult.m_normalisedVal = max_prob;
+            tmpResult.m_x0 = xMin;
+            tmpResult.m_y0 = yMin;
+            tmpResult.m_w  = boxWidth;
+            tmpResult.m_h  = boxHeight;
+            tmpResult.m_classid = max_class;
+
+            // --- STABILIZATION LOGIC ---
+
+            int best_match_id = -1;
+            float max_iou = 0.0f;
+
+            // 1. Try to associate with an existing stable detection
+            for (const auto& pair : lastStableDetections) {
+                // Check if the class matches to avoid tracking a wrong object
+                if (pair.second.m_classid != tmpResult.m_classid) continue;
+
+                float iou = calculateIoU(tmpResult, pair.second);
+
+                if (iou > max_iou && iou > ASSOCIATION_IOU_THRESHOLD) {
+                    max_iou = iou;
+                    best_match_id = pair.first; // The ID is the key in the map
+                }
+            }
+
+            int current_track_id;
+
+            if (best_match_id != -1) {
+                // MATCH FOUND: Apply temporal smoothing
+                object_detection::DetectionResult& lastStable = lastStableDetections.at(best_match_id);
+                current_track_id = best_match_id;
+
+                // Linearly interpolate the new box position/size with the last stable one
+                // new_value = old_value * (1 - alpha) + current_value * alpha
+                float alpha = SMOOTHING_FACTOR;
+                tmpResult.m_x0 = lastStable.m_x0 * (1.0f - alpha) + tmpResult.m_x0 * alpha;
+                tmpResult.m_y0 = lastStable.m_y0 * (1.0f - alpha) + tmpResult.m_y0 * alpha;
+                tmpResult.m_w  = lastStable.m_w  * (1.0f - alpha) + tmpResult.m_w  * alpha;
+                tmpResult.m_h  = lastStable.m_h  * (1.0f - alpha) + tmpResult.m_h  * alpha;
+
+                // The confidence can also be smoothed if desired, but often the current confidence is kept
+                // tmpResult.m_normalisedVal = lastStable.m_normalisedVal * (1.0f - alpha) + tmpResult.m_normalisedVal * alpha;
+
+            } else {
+                // NO MATCH: This is a new object. Assign a unique ID.
+                current_track_id = ++global_track_id_counter;
+            }
+
+            // Update the current stable list with the (potentially smoothed) result
+            currentStableDetections[current_track_id] = tmpResult;
+
+            // Add the stabilized result to the output list
+            currentFrameOutput.push_back(tmpResult);
         }
     }
 
+    // 2. Overwrite the last stable list with the current stable list for the next frame
+    lastStableDetections = std::move(currentStableDetections);
 
-    // ---- FILTERS ----
-        if (boxWidth  < min_box_w || boxHeight < min_box_h) continue; // tiny boxes
-        if (boxWidth  > max_box_w || boxHeight > max_box_h) continue; // huge boxes
-        if (aspect < 0.1f || aspect > 10.0f) continue;                 // extreme aspect ratios
+    // 3. Update the member results list
+    this->m_results = std::move(currentFrameOutput);
 
-
-//    char msg[200];
-//    snprintf(msg, sizeof(msg),
-//             "\r\n######################################## BEFORE Results:TRACK COUNT: %d  x=%.2f y=%.2f w=%.2f h=%.2f class=%d confidence=%.3f ############################\r\n",
-//             count_track, it.bbox.x, it.bbox.y, it.bbox.w, it.bbox.h, max_class, max_prob);
-//    print_to_console(msg);
-
-     if (max_class >= 0 && max_prob > 0.7f) {
-         object_detection::DetectionResult tmpResult = {};
-         tmpResult.m_normalisedVal = max_prob;
-         tmpResult.m_x0 = xMin;
-         tmpResult.m_y0 = yMin;
-         tmpResult.m_w  = boxWidth;
-         tmpResult.m_h  = boxHeight;
-         tmpResult.m_classid = max_class;
-//         char msg1[200];
-//         snprintf(msg1, sizeof(msg1),
-//                      "\r\n********************************** Results:TRACK COUNT: %d, x=%.2f y=%.2f w=%.2f h=%.2f class=%d confidence=%.3f *****************************\r\n",
-//                      count_track,tmpResult.m_x0, tmpResult.m_y0, tmpResult.m_w, tmpResult.m_h, tmpResult.m_classid, tmpResult.m_normalisedVal);
-//         print_to_console(msg1);
-
-         this->m_results.push_back(tmpResult);
-     }
-
-//    char msg1[128];
-//    snprintf(msg1, sizeof(msg1),
-//             "AFTER NMS: x=%.2f y=%.2f w=%.2f h=%.2f class=%d confidence=%.3f\n",
-//             it.bbox.x, it.bbox.y, it.bbox.w, it.bbox.h, max_class, max_prob);
-//    print_to_console(msg1);
+    return true;
 }
-return true;
-}
+
+//bool DetectorPostProcess::DoPostProcess()
+//{
+//    /* Start postprocessing */
+//    int originalImageWidth  = m_postProcessParams.originalImageSize;
+//    int originalImageHeight = m_postProcessParams.originalImageSize;
+//
+//    std::forward_list<image::Detection> detections;
+//    GetNetworkBoxes(this->m_net, originalImageWidth, originalImageHeight, m_postProcessParams.threshold, detections);
+//    static std::map<int, object_detection::DetectionResult> lastStableDetections;
+//
+//    count_track++;
+//    /* Do nms */
+//    CalculateNMS(detections, this->m_net.numClasses, this->m_postProcessParams.nms);
+//
+//
+//    float min_box_w = 0.25f * originalImageWidth;   // minimum width: 2% of image width
+//    float min_box_h = 0.25f * originalImageHeight;  // minimum height: 2% of image height
+//    float max_box_w = 0.9f * originalImageWidth;    // max width
+//    float max_box_h = 0.9f * originalImageHeight;
+//
+//    for (auto& it: detections) {
+//    float xMin = it.bbox.x - it.bbox.w / 2.0f;
+//    float xMax = it.bbox.x + it.bbox.w / 2.0f;
+//    float yMin = it.bbox.y - it.bbox.h / 2.0f;
+//    float yMax = it.bbox.y + it.bbox.h / 2.0f;
+//
+//    xMin = std::max(0.0f, xMin);
+//    yMin = std::max(0.0f, yMin);
+//    xMax = std::min((float)originalImageWidth, xMax);
+//    yMax = std::min((float)originalImageHeight, yMax);
+//
+//    float boxWidth  = xMax - xMin;
+//    float boxHeight = yMax - yMin;
+//
+//    float aspect = boxWidth / (boxHeight + 1e-6f); // avoid divide by zero
+//
+//
+//    // pick class with max probability
+//    float max_prob = 0.0f;
+//    int max_class = -1;
+//    for (int j = 0; j < this->m_net.numClasses; ++j) {
+//        if (it.prob[j] > max_prob) {
+//            max_prob = it.prob[j];
+//            max_class = j;
+//        }
+//    }
+//
+//
+//    // ---- FILTERS ----
+//        if (boxWidth  < min_box_w || boxHeight < min_box_h) continue; // tiny boxes
+//        if (boxWidth  > max_box_w || boxHeight > max_box_h) continue; // huge boxes
+//        if (aspect < 0.1f || aspect > 10.0f) continue;                 // extreme aspect ratios
+//
+//
+////    char msg[200];
+////    snprintf(msg, sizeof(msg),
+////             "\r\n######################################## BEFORE Results:TRACK COUNT: %d  x=%.2f y=%.2f w=%.2f h=%.2f class=%d confidence=%.3f ############################\r\n",
+////             count_track, it.bbox.x, it.bbox.y, it.bbox.w, it.bbox.h, max_class, max_prob);
+////    print_to_console(msg);
+//
+//     if (max_class >= 0 && max_prob > 0.7f) {
+//         object_detection::DetectionResult tmpResult = {};
+//         tmpResult.m_normalisedVal = max_prob;
+//         tmpResult.m_x0 = xMin;
+//         tmpResult.m_y0 = yMin;
+//         tmpResult.m_w  = boxWidth;
+//         tmpResult.m_h  = boxHeight;
+//         tmpResult.m_classid = max_class;
+////         char msg1[200];
+////         snprintf(msg1, sizeof(msg1),
+////                      "\r\n********************************** Results:TRACK COUNT: %d, x=%.2f y=%.2f w=%.2f h=%.2f class=%d confidence=%.3f *****************************\r\n",
+////                      count_track,tmpResult.m_x0, tmpResult.m_y0, tmpResult.m_w, tmpResult.m_h, tmpResult.m_classid, tmpResult.m_normalisedVal);
+////         print_to_console(msg1);
+//
+//         this->m_results.push_back(tmpResult);
+//     }
+//
+////    char msg1[128];
+////    snprintf(msg1, sizeof(msg1),
+////             "AFTER NMS: x=%.2f y=%.2f w=%.2f h=%.2f class=%d confidence=%.3f\n",
+////             it.bbox.x, it.bbox.y, it.bbox.w, it.bbox.h, max_class, max_prob);
+////    print_to_console(msg1);
+//}
+//return true;
+//}
 
 //bool DetectorPostProcess::DoPostProcess()
 //{
